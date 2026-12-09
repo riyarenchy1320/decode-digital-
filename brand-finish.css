@@ -1,0 +1,23 @@
+/* The About typography is the shared family throughout the site. */
+:root{--brand-font:Arial,Helvetica,sans-serif;--brand-lime:#e5ff52}
+body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{font-family:var(--brand-font)!important}
+/* Subtle texture belongs to each surface, behind its text and artwork. */
+.hero,.about,.marquee-section,.services-title-stage,.dd-sticky,.pf-stage,.di-section,.dp-stage,.dx-process-stage,.dx-why-panel,.dx-why-reveal,#menu{background-image:radial-gradient(circle,var(--surface-dot,rgba(16,18,12,.06)) .7px,transparent 1px)!important;background-size:24px 24px}
+.hero,.about,.marquee-section,.dx-process-stage,.dx-why-panel,.dx-why-reveal,#menu{--surface-dot:rgba(235,242,219,.065)}
+.di-section{--surface-dot:rgba(18,23,8,.085)}
+.dx-dotfield{display:none}
+.dx-why-intro .dx-why-copy{top:35%}
+.dx-why-intro h3{font-size:clamp(40px,6.5vw,108px);letter-spacing:-.06em}
+.dx-why-copy h3{letter-spacing:-.055em}
+.dx-process-words span{font-size:clamp(48px,6.5vw,104px);letter-spacing:-.055em;line-height:1.05}
+.dx-process-card h3{font-size:clamp(26px,2.5vw,34px);letter-spacing:-.045em;line-height:1.05}
+.dx-process-card p{font-size:15px}
+.dx-why-reveal{overflow:hidden}
+.dx-why-reveal::before{content:'';position:absolute;width:clamp(100px,18vw,250px);height:clamp(100px,18vw,250px);left:65%;top:60%;border-radius:50%;background:var(--brand-lime);opacity:.2;filter:blur(65px);animation:brand-drift 14s ease-in-out infinite alternate;pointer-events:none}
+.dx-why-reveal h2{position:relative;z-index:1;font-size:clamp(48px,6.4vw,108px);letter-spacing:-.065em}
+.dp-title{font-size:clamp(64px,9vw,140px);letter-spacing:-.065em}
+.dd-copy h3{font-size:clamp(28px,2.5vw,44px);letter-spacing:-.045em;line-height:1.05}
+@keyframes brand-drift{to{transform:translate(-45px,-35px)}}
+@media(max-width:700px){.dx-why-intro h3{font-size:7.8vw}.dx-why-copy h3{font-size:clamp(40px,11.5vw,76px)}.dx-why-intro h3{font-size:7.8vw}.dx-process-words span{font-size:9.5vw}.dx-process-card h3{font-size:27px}.dx-process-card p{font-size:13px}.dx-why-reveal h2{font-size:9vw}.dp-title{font-size:12vw}.dd-copy h3{font-size:29px}.dx-why-reveal::before{filter:blur(40px)}}
+@media(max-height:550px){.dx-process-words span{font-size:clamp(32px,5vw,62px)}.dx-process-card p{font-size:12px}.dx-process-card h3{font-size:26px}.dx-why-copy h3{font-size:clamp(36px,6vw,65px)}}
+@media(prefers-reduced-motion:reduce){.dx-why-reveal::before{animation:none}}
