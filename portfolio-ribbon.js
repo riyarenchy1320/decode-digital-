@@ -1,6 +1,7 @@
 import * as THREE from './vendor/three.module.js';
 const section=document.querySelector('#portfolio'),stage=section.querySelector('.pf-stage'),cards=[...section.querySelectorAll('.pf-card')];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=n=>Math.max(0,Math.min(1,n)),ease=n=>n*n*(3-2*n),mix=(a,b,t)=>a+(b-a)*t;
+const scrollNote=section.querySelector('.pf-scroll-note');
 let renderer,scene,camera,meshes=[],w=0,h=0,value=0,raf=0;
 try{
  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0xffffff,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.domElement.className='pf-ribbon-canvas';renderer.domElement.setAttribute('aria-hidden','true');stage.append(renderer.domElement);
@@ -15,7 +16,7 @@ function draw(p){
  const design=section.querySelector('.pf-design'),motion=section.querySelector('.pf-motion');
  design.style.transform=`translateX(${mix(-w*.56,w*.95,text)}px)`;motion.style.transform=`translateX(${mix(w*.56,-w*.95,text)}px)`;
  section.querySelector('.pf-intro').style.opacity=String(1-ease(clamp((p-.55)/.13)));
- section.querySelector('.pf-scroll-note').style.opacity=String(1-ease(clamp((p-.65)/.15)));
+ if(scrollNote)scrollNote.style.opacity=String(1-ease(clamp((p-.65)/.15)));
  const flight=clamp((p-.12)/.58),frozenFlight=clamp((Math.min(p,.70)-.12)/.58),rotation=1.1-frozenFlight*Math.PI*2.05;
  const scale=.62+.38*Math.sin(Math.PI*frozenFlight),radius=w*(mobile?.69:.32)*scale,stripHeight=w*(mobile?.36:.155)*scale;
  const yCenter=mix(-h*1.12,h*1.12,ease(frozenFlight)),roll=.06+Math.sin(frozenFlight*Math.PI*2)*.08;

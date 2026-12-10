@@ -2,13 +2,13 @@
  const industry=document.querySelector('.di-section'),stage=industry.querySelector('.di-stage'),panel=industry.querySelector('.di-panel'),inner=industry.querySelector('.di-inner'),windowEl=industry.querySelector('.di-window'),track=industry.querySelector('.di-list');
  const partners=industry.querySelector('.dp-section'),title=partners.querySelector('.dp-title'),grid=partners.querySelector('.dp-grid');
  const sides=[...industry.querySelectorAll('.di-side')],copy=industry.querySelector('.di-copy'),origin=industry.querySelector('.di-origin'),bridge=industry.querySelector('.di-partner-bridge'),from=bridge.querySelector('.di-bridge-from'),to=bridge.querySelector('.di-bridge-to');
- const details=[industry.querySelector('.di-label'),copy,industry.querySelector('.di-pause')],pause=industry.querySelector('.di-pause');
+ const pause=industry.querySelector('.di-pause'),details=[industry.querySelector('.di-label'),copy,pause].filter(Boolean);
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),clamp=n=>Math.max(0,Math.min(1,n)),smooth=n=>{n=clamp(n);return n*n*(3-2*n)},mix=(a,b,t)=>a+(b-a)*t;
  let paused=false,visible=false,phase=0,last=0,frame=0,pending=false,w=0,h=0,source={x:0,y:0,font:32},titleFont=100;
  function tick(time){frame=0;if(visible&&!paused&&!reduce.matches&&!document.hidden){phase=(phase+Math.min(time-(last||time),50)*.000023)%1;windowEl.style.setProperty('--di-y',`${-phase*track.offsetHeight}px`);frame=requestAnimationFrame(tick);}last=time;}
  function start(){last=0;if(!frame)frame=requestAnimationFrame(tick);}
  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)start();}).observe(industry);
- pause.addEventListener('click',()=>{paused=!paused;pause.setAttribute('aria-pressed',String(paused));pause.innerHTML=paused?'Resume motion <span aria-hidden="true">▷</span>':'Pause motion <span aria-hidden="true">Ⅱ</span>';start();});
+ if(pause)pause.addEventListener('click',()=>{paused=!paused;pause.setAttribute('aria-pressed',String(paused));pause.innerHTML=paused?'Resume motion <span aria-hidden="true">▷</span>':'Pause motion <span aria-hidden="true">Ⅱ</span>';start();});
  windowEl.addEventListener('pointermove',e=>{const r=windowEl.getBoundingClientRect();windowEl.style.setProperty('--reveal-x',`${e.clientX-r.left}px`);windowEl.style.setProperty('--reveal-y',`${e.clientY-r.top}px`);windowEl.style.setProperty('--reveal-alpha','1');});
  windowEl.addEventListener('pointerleave',()=>windowEl.style.setProperty('--reveal-alpha','0'));
  function render(){
