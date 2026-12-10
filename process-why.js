@@ -2,7 +2,7 @@
  const process=document.querySelector('.dx-process'),ps=process.querySelector('.dx-process-stage');
  const words=process.querySelector('.dx-process-words'),labels=[...words.children],cards=[...process.querySelectorAll('.dx-process-card')];
  const why=document.querySelector('.dx-why'),ws=why.querySelector('.dx-why-stage'),track=why.querySelector('.dx-why-track'),panels=[...track.querySelectorAll('.dx-why-panel')];
- const line=why.querySelector('.dx-line-draw'),reveal=why.querySelector('.dx-why-reveal');
+ const line=why.querySelector('.dx-line-draw'),reveal=why.querySelector('.dx-why-reveal'),whyChrome=[...ws.querySelectorAll('.dx-section-top,.dx-section-bottom')];
  const chrome=[...ps.children].filter(e=>e.classList.contains('dx-section-top')||e.classList.contains('dx-section-bottom'));
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),clamp=n=>Math.max(0,Math.min(1,n)),smooth=n=>{n=clamp(n);return n*n*(3-2*n)};
  let queued=false,travel=0,run=0,lineLengths=[],totalLength=1;
@@ -36,6 +36,7 @@
   why.querySelector('.dx-why-progress i').style.transform=`scaleX(${clamp(x/travel)})`;
   panels.forEach((panel,i)=>panel.inert=!started||(i+1)*w<=x||i*w>=x+w);
   const uncover=clamp((x-(panels.length-1)*w)/w);reveal.inert=uncover<.9;
+  whyChrome.forEach(e=>e.style.visibility=uncover>.05?'hidden':'visible');
   why.querySelector('.dx-why-count').textContent=uncover>.99?'WHAT’S NEXT':x<w*.55?'SCROLL TO DISCOVER':`0${Math.min(5,Math.max(1,Math.floor(x/w+.45)))} / 05`;
  }
  function schedule(){if(!queued){queued=true;requestAnimationFrame(render);}}
