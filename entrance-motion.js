@@ -6,8 +6,8 @@
  const shape=new Path2D('M161.422 0L196.293 34.871L151.827 151.827L34.871 196.294L0 161.422L44.465 44.466Z M77.77 77.771L146.1 50.2L118.146 118.674L50.2 146.1Z');
  let raf=0,start=performance.now(),ready=false,closing=false,stopped=false,w=0,h=0,dpr=1;
  const reset=()=>{if(window.ddStartAtHome)window.scrollTo({top:0,left:0,behavior:'instant'});};
- reset();addEventListener('load',reset,{once:true});
- function finish(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);clearTimeout(window.ddIntroFailsafe);overlay.hidden=true;root.classList.remove('dd-entering','dd-intro-revealing');root.style.removeProperty('--de-hero-scale');root.style.removeProperty('--de-copy-opacity');window.ddIntroFinishedAt=performance.now();reset();}
+ reset();
+ function finish(){if(stopped)return;stopped=true;cancelAnimationFrame(raf);clearTimeout(window.ddIntroFailsafe);overlay.hidden=true;root.classList.remove('dd-entering','dd-intro-revealing');root.style.removeProperty('--de-hero-scale');root.style.removeProperty('--de-copy-opacity');window.ddIntroFinishedAt=performance.now();}
  function close(){if(closing||stopped)return;closing=true;root.classList.add('dd-intro-revealing');overlay.classList.add('de-closing');setTimeout(finish,320);}
  overlay.querySelector('.de-skip').addEventListener('click',close);
  if(!root.classList.contains('dd-entering')||!ctx){finish();return;}
