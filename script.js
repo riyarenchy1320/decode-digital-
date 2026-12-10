@@ -25,9 +25,9 @@ if(!paused){
  const marqueeTop=marquee.getBoundingClientRect().top;
  const join=clamp((height*1.3-marqueeTop)/(height*.65));
  const easeJoin=join*join*(3-2*join);
- const spread=(clamp((p-.3)*1.8)*240+blast*280)*(1-easeJoin);
+ const spread=(clamp((p-.3)*.85)*240+blast*280)*(1-easeJoin);
  const rx=(-12+Math.sin(time*.31)*18+my*6)*(1-easeJoin);
- const ry=(time*17+p*150+(mx-.5)*15)*(1-easeJoin)+easeJoin*12;
+ const freeAngle=time*7+p*30;const alignedAngle=12+Math.ceil((freeAngle-12)/180)*180;const ry=freeAngle+(alignedAngle-freeAngle)*easeJoin;
  object.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${(-12+p*38)*(1-easeJoin)}deg)`;
  sculpture.style.marginTop='0';
  const size=sculpture.getBoundingClientRect().width;
@@ -48,7 +48,7 @@ function renderServices(){const rect=serviceIntro.getBoundingClientRect(),h=inne
 let servicesQueued=false;function queueServices(){if(!servicesQueued){servicesQueued=true;requestAnimationFrame(()=>{renderServices();servicesQueued=false})}}addEventListener('scroll',queueServices,{passive:true});addEventListener('resize',queueServices);renderServices();document.fonts.ready.then(renderServices);
 
 // Staggered letter replacement in the last headline word.
-const changingWord=document.querySelector('#changing-word');const headlineWords=['growth.','impact.','future.'];let headlineIndex=0;function paintHeadline(){changingWord.classList.remove('out');changingWord.replaceChildren(...[...headlineWords[headlineIndex]].map((char,i)=>{const span=document.createElement('span');span.className='letter';span.style.setProperty('--letter',i);span.textContent=char;return span}))}paintHeadline();if(!reduced)setInterval(()=>{if(document.hidden||document.body.classList.contains('paused'))return;changingWord.classList.add('out');setTimeout(()=>{headlineIndex=(headlineIndex+1)%headlineWords.length;paintHeadline()},600)},3700);
+const changingWord=document.querySelector('#changing-word');const headlineWords=['growth.','impact.','future.'];let headlineIndex=0;function paintHeadline(){changingWord.classList.remove('out');changingWord.replaceChildren(...[...headlineWords[headlineIndex]].map((char,i)=>{const span=document.createElement('span');span.className='letter';span.style.setProperty('--letter',i);span.textContent=char;return span}))}paintHeadline();if(!reduced)setInterval(()=>{if(document.hidden||document.documentElement.classList.contains('dd-entering')||performance.now()-(window.ddIntroFinishedAt||0)<2000||document.body.classList.contains('paused'))return;changingWord.classList.add('out');setTimeout(()=>{headlineIndex=(headlineIndex+1)%headlineWords.length;paintHeadline()},600)},3700);
 
 // A single pinned viewport; each scroll segment selects a complete service story.
 const ddSection=document.querySelector('.dd-services');
