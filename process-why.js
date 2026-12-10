@@ -36,7 +36,7 @@
   why.querySelector('.dx-why-progress i').style.transform=`scaleX(${clamp(x/travel)})`;
   panels.forEach((panel,i)=>panel.inert=!started||(i+1)*w<=x||i*w>=x+w);
   const uncover=clamp((x-(panels.length-1)*w)/w);reveal.inert=uncover<.9;
-  whyChrome.forEach(e=>e.style.visibility=uncover>.05?'hidden':'visible');
+  whyChrome.forEach(e=>e.style.visibility=started&&uncover<=.05?'visible':'hidden');
   why.querySelector('.dx-why-count').textContent=uncover>.99?'WHAT’S NEXT':x<w*.55?'SCROLL TO DISCOVER':`0${Math.min(5,Math.max(1,Math.floor(x/w+.45)))} / 05`;
  }
  function schedule(){if(!queued){queued=true;requestAnimationFrame(render);}}

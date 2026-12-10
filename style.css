@@ -102,3 +102,7 @@ body{background:var(--flow-bg,#0c0d0c)}
 .pf-design{left:22%!important;top:35%!important}.pf-motion{right:22%!important;top:52%!important}
 .pf-grid-heading{display:none!important}
 @media(max-width:700px){.pf-headline{font-size:15vw!important}.pf-design{left:8%!important}.pf-motion{right:8%!important}}
+
+/* Keep service glyphs separate while preserving the measured centred fit. */
+.services-title-stage h2{letter-spacing:.012em}
+.hero-bottom .hero-proof{grid-column:-2/-1}

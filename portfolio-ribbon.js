@@ -2,7 +2,7 @@ import * as THREE from './vendor/three.module.js';
 const section=document.querySelector('#portfolio'),stage=section.querySelector('.pf-stage'),cards=[...section.querySelectorAll('.pf-card')];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=n=>Math.max(0,Math.min(1,n)),ease=n=>n*n*(3-2*n),mix=(a,b,t)=>a+(b-a)*t;
 const scrollNote=section.querySelector('.pf-scroll-note');
-let renderer,scene,camera,meshes=[],w=0,h=0,value=0,raf=0;
+let renderer,scene,camera,meshes=[],w=0,h=0,value=0,raf=0,ribbonFit=1;
 try{
  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0xffffff,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.domElement.className='pf-ribbon-canvas';renderer.domElement.setAttribute('aria-hidden','true');stage.append(renderer.domElement);
  scene=new THREE.Scene();camera=new THREE.OrthographicCamera();camera.position.z=3000;camera.near=.1;camera.far=6000;
@@ -17,9 +17,11 @@ function draw(p){
  design.style.transform=`translateX(${mix(-w*.56,w*.95,text)}px)`;motion.style.transform=`translateX(${mix(w*.56,-w*.95,text)}px)`;
  section.querySelector('.pf-intro').style.opacity=String(1-ease(clamp((p-.55)/.13)));
  if(scrollNote)scrollNote.style.opacity=String(1-ease(clamp((p-.65)/.15)));
- const flight=clamp((p-.12)/.58),frozenFlight=clamp((Math.min(p,.70)-.12)/.58),rotation=1.1-frozenFlight*Math.PI*2.05;
- const scale=.62+.38*Math.sin(Math.PI*frozenFlight),radius=w*(mobile?.69:.32)*scale,stripHeight=w*(mobile?.36:.155)*scale;
- const yCenter=mix(-h*1.12,h*1.12,ease(frozenFlight)),roll=.06+Math.sin(frozenFlight*Math.PI*2)*.08;
+ // The strip enters once, then stays centred while its cards circulate.
+ const entry=ease(clamp((p-.12)/.18)),frozenFlight=clamp((Math.min(p,.70)-.12)/.58),rotation=1.1-frozenFlight*Math.PI*2.05;
+ const scale=mix(.62,1,entry),radius=w*(mobile?.69:.32)*scale,stripHeight=w*(mobile?.36:.155)*scale;
+ const yCenter=mix(-h*1.12,0,entry),roll=.06;
+ section.dataset.ribbonAnchor=entry===1?'center':'entering';
  let complete=true;
  meshes.forEach((mesh,i)=>{
   const isMain=i<6,local=clamp((p-(.69+(i%6)*.024))/.14),settle=isMain?ease(local):0;
@@ -32,8 +34,8 @@ function draw(p){
    // The depth tilt separates near and far portions without closing into a ring.
    const x=Math.sin(angle)*radius,z=Math.cos(angle)*radius;
    const y=ly*stripHeight+(i+lx-5.5)*h*.027-z*.22;
-   const c=Math.cos(roll),s=Math.sin(roll),rx=x*c-y*s,ry=x*s+y*c+yCenter;
-   const perspective=1600/(1600-z),px=rx*perspective,py=ry*perspective;
+   const c=Math.cos(roll),s=Math.sin(roll),rx=x*c-y*s,ry=x*s+y*c;
+   const perspective=1600/(1600-z),px=rx*perspective*ribbonFit,py=ry*perspective*ribbonFit+yCenter;
    // At the end of the rotation, each card untwists and lands independently.
    pos.setXYZ(j,mix(px,gx+lx*cw,settle),mix(py,gy+ly*ch,settle),mix(z,0,settle));
   }pos.needsUpdate=true;
@@ -44,5 +46,18 @@ function draw(p){
 }
 function tick(){raf=0;const target=progress();value=reduce?target:mix(value,target,.14);if(Math.abs(target-value)<.00005)value=target;draw(value);if(value!==target)raf=requestAnimationFrame(tick)}
 function queue(){if(!raf)raf=requestAnimationFrame(tick)}
-function resize(){w=stage.clientWidth;h=stage.clientHeight;if(renderer){renderer.setSize(w,h,false);camera.left=-w/2;camera.right=w/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix()}queue()}
+function resize(){w=stage.clientWidth;h=stage.clientHeight;
+ // Fit the entire rotating strip once per viewport, avoiding scroll-time resizing.
+ const mobile=w<701,radius=w*(mobile?.69:.32),stripHeight=w*(mobile?.36:.155);
+ let boundX=0,boundY=0;
+ for(let a=0;a<Math.PI*2;a+=Math.PI/180){
+  const x=Math.sin(a)*radius,z=Math.cos(a)*radius,perspective=1600/(1600-z);
+  for(const edge of [-1,1])for(const end of [-1,1]){
+   const y=edge*stripHeight/2+end*6*h*.027-z*.22;
+   boundX=Math.max(boundX,Math.abs((x*Math.cos(.06)-y*Math.sin(.06))*perspective));
+   boundY=Math.max(boundY,Math.abs((x*Math.sin(.06)+y*Math.cos(.06))*perspective));
+  }
+ }
+ ribbonFit=Math.min(1,w*.44/boundX,h*.36/boundY);
+if(renderer){renderer.setSize(w,h,false);camera.left=-w/2;camera.right=w/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix()}queue()}
 addEventListener('scroll',queue,{passive:true});addEventListener('resize',resize);resize();value=progress();draw(value);
