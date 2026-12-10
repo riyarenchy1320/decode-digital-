@@ -31,8 +31,8 @@
   const width=mix(short,full,out((t-3.04)/.28)),gap=22*scale,enter=out(t/.58),merge=smooth((t-4.54)/.95);
   const left=mix(-40,cx-width/2-gap,enter),right=mix(w+40,cx+width/2+gap,enter);
   ctx.textAlign='center';ctx.fillStyle=paper;ctx.globalAlpha=1-merge;ctx.fillText('<',mix(left,cx-mark*.36,merge),cy);ctx.fillText('>',mix(right,cx+mark*.36,merge),cy);ctx.globalAlpha=1;
-  if(merge>0&&t<5.54){const offset=(1-merge)*Math.max(40,width*.55);logo(cx-offset,cy,mark,-45,merge,-1);logo(cx+offset,cy,mark,-45,merge,1);}
-  if(t>=5.54)logo(cx,cy,mark,mix(-45,0,smooth((t-5.54)/.62)));
+  if(merge>0&&t<5.54){const offset=(1-merge)*Math.max(40,width*.55);logo(cx-offset,cy,mark,45,merge,-1);logo(cx+offset,cy,mark,45,merge,1);}
+  if(t>=5.54)logo(cx,cy,mark,mix(45,0,smooth((t-5.54)/.62)));
   if(word){ctx.fillStyle=paper;ctx.fillText(word,cx,cy);if(Math.floor(t*8)%2===0){ctx.fillStyle=lime;ctx.fillRect(cx+ctx.measureText(word).width/2+6,cy-fs*.5,2,fs);}}
   bar.style.transform=`scaleX(${.55*clamp(t/6.24)})`;
  }
