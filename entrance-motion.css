@@ -37,12 +37,14 @@
 .dx-process-stage{isolation:isolate}.dx-why{position:absolute;inset:0;height:100%!important;margin:0;background:transparent;z-index:3}
 .dx-why-stage{position:absolute;inset:0;height:100%;background:transparent}
 .dx-process-words{transform-origin:center;will-change:transform,opacity}
-/* Ambient green blobs are replaced by the pointer-driven trail. */
+/* Keep ambient artwork clear for the brand-colored pointer ring. */
 .hero::after,.about::after,.marquee-section::after,.dx-process-stage::after,.dx-why-entry::after,.dx-why-reveal::before{content:none!important;animation:none!important}
-#brand-cursor-fluid{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8;mix-blend-mode:screen}
-.dd-entering #brand-cursor-fluid{visibility:hidden}
+#brand-cursor{position:fixed;left:0;top:0;width:28px;height:28px;border:1.5px solid var(--brand-lime,#e5ff52);border-radius:50%;pointer-events:none;z-index:9999;opacity:0;transform:translate3d(var(--cursor-x,-100px),var(--cursor-y,-100px),0) translate(-50%,-50%);scale:var(--cursor-scale,1);background:transparent;transition:opacity .14s ease,scale .16s cubic-bezier(.2,.7,.2,1),background-color .16s ease}
+#brand-cursor.is-visible{opacity:1}
+#brand-cursor.is-hovering{--cursor-scale:1.15;background-color:#e5ff5214}
+html.has-brand-cursor,html.has-brand-cursor *{cursor:none!important}
 @media(max-width:700px){.de-symbol{width:140px;height:140px}.de-tagline{top:calc(50% + 90px)}}
-@media(prefers-reduced-motion:reduce){.dx-why,.dx-why-stage{position:relative;inset:auto;height:auto!important}.dx-process-words{transform:none!important;opacity:1!important}.dx-why-reveal{visibility:visible!important}#brand-cursor-fluid{display:none}}
+@media(prefers-reduced-motion:reduce){.dx-why,.dx-why-stage{position:relative;inset:auto;height:auto!important}.dx-process-words{transform:none!important;opacity:1!important}.dx-why-reveal{visibility:visible!important}#brand-cursor{display:none}}
 
 /* Text stays within its layout while the central mark pulls back. */
 .dd-entering .hero{transform:none;will-change:auto}
