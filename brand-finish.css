@@ -21,3 +21,11 @@ body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{fon
 @media(max-width:700px){.dx-why-intro h3{font-size:7.8vw}.dx-why-copy h3{font-size:clamp(40px,11.5vw,76px)}.dx-why-intro h3{font-size:7.8vw}.dx-process-words span{font-size:9.5vw}.dx-process-card h3{font-size:27px}.dx-process-card p{font-size:13px}.dx-why-reveal h2{font-size:9vw}.dp-title{font-size:12vw}.dd-copy h3{font-size:29px}.dx-why-reveal::before{filter:blur(40px)}}
 @media(max-height:550px){.dx-process-words span{font-size:clamp(32px,5vw,62px)}.dx-process-card p{font-size:12px}.dx-process-card h3{font-size:26px}.dx-why-copy h3{font-size:clamp(36px,6vw,65px)}}
 @media(prefers-reduced-motion:reduce){.dx-why-reveal::before{animation:none}}
+
+/* Selective lime accents on dark surfaces. */
+#changing-word,#changing-word .letter,.hero .text-link,.about .text-link,.hero .established>span,.hero .established small,.about h2 .word.brand-word,.marquee .track i{color:var(--brand-lime)}
+.hero .text-link,.about .text-link{border-color:var(--brand-lime);transition:color .25s,border-color .25s}
+.hero .text-link:hover,.about .text-link:hover{color:#fff;border-color:#fff}
+.hero .text-link span,.about .text-link span{color:inherit}
+.dx-connected-line .dx-line-draw,.dx-line-spine{stroke:var(--brand-lime)!important;stroke-width:2.2;filter:drop-shadow(0 0 .45px #65711b)}
+.dx-why-progress i{background:var(--brand-lime)}
