@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="style.css?v=spacing-5">
     <link rel="stylesheet" href="industries-partners.css?v=8">
 <link rel="stylesheet" href="process-why.css?v=28">
-<link rel="stylesheet" href="brand-finish.css?v=lime-2">
+<link rel="stylesheet" href="brand-finish.css?v=lime-4">
 <link rel="stylesheet" href="entrance-motion.css?v=9">
 <link rel="stylesheet" href="services-motion.css?v=8">
 <script>
@@ -41,9 +41,32 @@ if(window.ddStartAtHome){
         <div class="nav-right"><a class="talk" href="mailto:hello@decodedigital.com">LET’S TALK</a><button
                 id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
     </header>
-    <nav id="menu" hidden><a href="#home">Home</a><a href="#about">Who we are</a><a href="#capabilities">What’s
-            next</a><a href="#services">Services</a><a href="mailto:hello@decodedigital.com">Let’s talk</a>
-        <p>hello@decodedigital.com</p>
+    <nav id="menu" aria-label="Main navigation" hidden>
+        <div class="menu-drawer-top">
+            <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
+        </div>
+        <div class="menu-primary">
+            <a href="#portfolio">Work</a>
+            <div class="menu-services">
+                <button type="button" id="menu-services-toggle" class="menu-services-toggle" aria-expanded="false" aria-controls="menu-services-list">
+                    Services <span aria-hidden="true">＋</span>
+                </button>
+                <div class="menu-services-list" id="menu-services-list" hidden>
+                    <a href="#services" data-menu-service="0">Web Development</a>
+                    <a href="#services" data-menu-service="1">Digital Marketing</a>
+                    <a href="#services" data-menu-service="2">Automation &amp; AI</a>
+                    <a href="#services" data-menu-service="3">Website Care (AMC)</a>
+                    <a href="#services" data-menu-service="4">IPO Website Audit &amp; Revamp</a>
+                </div>
+            </div>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="menu-contact">
+            <span class="menu-contact-label">BUSINESS ENQUIRY</span>
+            <div><span>E.</span><a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a></div>
+            <div><span>P.</span><a href="tel:+919833263344">+91 9833263344</a></div>
+        </div>
     </nav>
     <main>
         <section id="home" class="hero">
@@ -382,7 +405,7 @@ if(window.ddStartAtHome){
  </div>
 </section>
     </main>
-    <script src="script.js?v=dark-services-12"></script>
+    <script src="script.js?v=dark-services-14"></script>
     <script type="module" src="scene.js?v=scatter-5"></script>
 <script type="module" src="portfolio-ribbon.js?v=centered-8"></script>
 <script src="motion-refinement.js?v=dark-3"></script>
@@ -390,7 +413,7 @@ if(window.ddStartAtHome){
 <script src="process-why.js?v=8"></script>
 <script src="services-motion.js?v=16"></script>
 <script src="entrance-motion.js?v=9"></script>
-<script src="cursor-fluid.js?v=dots-spread-3"></script>
+<script src="cursor-fluid.js?v=dots-spread-4"></script>
 </body>
 
 </html>
