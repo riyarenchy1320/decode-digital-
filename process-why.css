@@ -80,3 +80,18 @@
 @media(max-width:1000px) and (min-width:701px){.dd-footer-top{grid-template-columns:minmax(155px,.8fr) minmax(0,2fr) minmax(150px,.8fr);gap:16px}.dd-footer-service-links{display:flex;flex-wrap:wrap;gap:6px}.dd-footer-service-links a{padding:5px 4px;font-size:10px;white-space:nowrap}}
 @media(max-width:700px){.dd-footer-quicklinks h3,.dd-footer-contact h3{font-size:11px}.dd-footer-pills a{min-height:28px;padding:5px 6px;font-size:10px}.dd-footer-service-links a{padding:4px 3px;font-size:9px;white-space:nowrap}.dd-footer-contact a{font-size:10px}.dd-footer-wordmark{font-size:clamp(58px,20vw,82px)}.dd-footer-wordmark-digital{right:auto;font-size:inherit}}
 @media(prefers-reduced-motion:reduce){.dd-footer-wordmark-track{animation:none!important}.dd-footer-wordmark{font-size:clamp(36px,10vw,130px);letter-spacing:-.12em}}
+
+@media(max-width:700px){
+ .dx-process-stage{height:100dvh}
+ body.why-white-header .dx-process{background:#fff}
+ body.why-footer-active .dx-process{background:#000}
+ .dx-section-top,.dx-section-bottom{font-size:12px}
+ .dx-why-copy p{font-size:14px}
+ .dx-kicker,.dx-card-step,.dx-process-card .dx-card-details{font-size:12px}
+ .dd-footer{justify-content:space-between;padding:calc(96px + env(safe-area-inset-top)) 6% 16px}
+ .dd-footer-eyebrow{font-size:12px}
+ .dd-footer-quicklinks h3,.dd-footer-contact h3{font-size:14px}
+ .dd-footer-pills a,.dd-footer-service-links a,.dd-footer-contact a{font-size:12px}
+ .dd-footer-pills a{min-height:32px}
+ .dd-footer-bottom,.dd-footer-bottom>a{font-size:12px}
+}

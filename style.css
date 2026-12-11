@@ -78,6 +78,14 @@ body.why-footer-active header{background:#000}
 @media(prefers-reduced-motion:reduce){.dd-art *{animation:none!important}.dd-service{transition:none}}
 @media(max-width:700px) and (max-height:740px){.dd-sticky{min-height:100svh;padding-block:18px;gap:15px}.dd-art svg{max-height:150px}.dd-service{gap:10px}.dd-copy h3{font-size:30px;margin-bottom:9px}.dd-copy p{font-size:13px;margin-bottom:12px}.dd-copy ul{margin-bottom:13px}.dd-copy h4{margin-bottom:6px}}
 
+@media(max-width:760px){
+ .talk,header button{font-size:12px}
+ .hero-copy>.eyebrow,.hero-links .text-link,.scroll-link{font-size:12px}
+}
+@media(max-width:700px){
+ .dd-nav button,.dd-copy h4,.dd-copy li{font-size:12px}
+}
+
 /* Fifth service keeps the same scroll duration per story. */
 .dd-services{height:525svh}.ink-audit{animation:ink-audit 5s ease-in-out infinite;transform-origin:359px 250px}@keyframes ink-audit{50%{transform:translate(-8px,5px) rotate(-3deg)}}
 @media(max-width:700px){.dd-nav{flex-wrap:wrap;justify-content:flex-start;column-gap:18px;row-gap:10px}.dd-nav button{max-width:110px;flex:0 1 auto}.dd-nav button:last-child{max-width:none}.dd-copy h3{max-width:340px}}
