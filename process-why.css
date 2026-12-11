@@ -128,3 +128,6 @@
 }
 
 @media(max-width:360px){.dd-footer-contact a{font-size:10px;white-space:nowrap}.dd-footer-bottom,.dd-footer-bottom>a{font-size:9px}}
+
+.dx-section-top,.dx-section-bottom{left:var(--site-gutter);right:var(--site-gutter)}
+.dd-footer{padding-left:var(--site-gutter);padding-right:var(--site-gutter)}

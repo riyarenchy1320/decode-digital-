@@ -124,3 +124,9 @@ body{background:var(--flow-bg,#0c0d0c)}
 /* Keep service glyphs separate while preserving the measured centred fit. */
 .services-title-stage h2{letter-spacing:.012em}
 .hero-bottom .hero-proof{grid-column:-2/-1}
+
+:root{--site-gutter:32px}
+@media(max-width:760px){:root{--site-gutter:24px}}
+header,.hero-copy,.about{padding-inline:var(--site-gutter)}
+.hero-bottom,.marquee-footer{left:var(--site-gutter);right:var(--site-gutter)}
+.dd-sticky{padding-inline:var(--site-gutter)}

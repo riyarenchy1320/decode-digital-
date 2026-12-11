@@ -57,3 +57,5 @@
 @media(max-width:700px) and (max-height:700px){
  .ds-stage{min-height:100dvh}
 }
+
+.ds-top{left:var(--site-gutter);right:var(--site-gutter)}
