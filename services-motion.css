@@ -45,5 +45,3 @@
 /* Original illustration geometry; one neutral grey palette. */
 .ds-visual svg *{animation:none!important}
 .ds-visual svg [fill="white"]{fill:#0c0d0c}
-
-body.services-exiting>header{opacity:0;pointer-events:none}

@@ -8,7 +8,7 @@
  let queued=false,travel=0,run=0,lineLengths=[],totalLength=1;
  function render(){
   queued=false;
-  if(reduce.matches){ws.style.visibility='visible';cards.forEach(c=>c.inert=false);panels.forEach(p=>p.inert=false);reveal.inert=false;return;}
+  if(reduce.matches){document.body.classList.remove('why-white-header','why-footer-active');ws.style.visibility='visible';cards.forEach(c=>c.inert=false);panels.forEach(p=>p.inert=false);reveal.inert=false;return;}
   const distance=Math.max(0,-process.getBoundingClientRect().top),h=ps.offsetHeight,p=clamp(distance/run),phase=p*6;
   let active=0;
   cards.forEach((card,i)=>{
@@ -24,6 +24,7 @@
   labels.forEach((label,i)=>label.classList.toggle('is-active',p<1&&i===Math.floor(active/2)));
   process.querySelector('.dx-process-count').textContent=`0${Math.min(6,Math.floor(phase)+1)} / 06`;
   const w=ws.clientWidth,x=Math.min(travel,Math.max(0,distance-run)-w),started=distance>=run;
+  const whyHeaderWhite=started&&process.getBoundingClientRect().bottom>0;
   ws.style.visibility=started?'visible':'hidden';why.style.pointerEvents=started?'auto':'none';
   track.style.transform=`translate3d(${-x}px,0,0)`;
   const step=clamp((x/w+.85)/panels.length)*panels.length,index=Math.min(lineLengths.length-1,Math.floor(step));
@@ -35,7 +36,10 @@
   reveal.style.visibility=x>=0?'visible':'hidden';
   why.querySelector('.dx-why-progress i').style.transform=`scaleX(${clamp(x/travel)})`;
   panels.forEach((panel,i)=>panel.inert=!started||(i+1)*w<=x||i*w>=x+w);
-  const uncover=clamp((x-(panels.length-1)*w)/w);reveal.inert=uncover<.9;
+  const uncover=clamp((x-(panels.length-1)*w)/w);
+  document.body.classList.toggle('why-white-header',whyHeaderWhite&&uncover<=.05);
+  document.body.classList.toggle('why-footer-active',whyHeaderWhite&&uncover>.05);
+  reveal.inert=uncover<.9;
   whyChrome.forEach(e=>e.style.visibility=started&&uncover<=.05?'visible':'hidden');
   why.querySelector('.dx-why-count').textContent=uncover>.99?'WHAT’S NEXT':x<w*.55?'SCROLL TO DISCOVER':`0${Math.min(5,Math.max(1,Math.floor(x/w+.45)))} / 05`;
  }

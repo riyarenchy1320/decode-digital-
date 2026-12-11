@@ -25,6 +25,7 @@
   }
  }
  function render(p){
+  if(reduce.matches)document.body.classList.remove('services-white');
   if(reduce.matches){resetHeadingZoom();visual.style.opacity='';section.classList.remove('ds-portfolio-handoff');panels.forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden')});return;}
   const raw=Math.max(0,p)/1.1,base=Math.floor(raw),u=Math.min(4,base+ease((raw-base-.45)/.55)),exit=ease((p-5.3)/1),index=Math.round(u),mobile=w<=700;
   if(index!==active){active=index;counter.textContent=`0${index+1} / 05`;panels.forEach((e,i)=>{e.inert=i!==index;e.setAttribute('aria-hidden',String(i!==index))});buttons.forEach((e,i)=>e.setAttribute('aria-current',String(i===index)));}
@@ -35,13 +36,15 @@
   section.querySelector('.ds-top').style.opacity=String(1-ease(exit/.3));
   svgs.forEach((e,i)=>e.style.opacity=i===index?'1':'0');draw(u,exit);
   visual.style.opacity=String(1-ease(exit/.16));
+  const white=ease((exit-.72)/.28);
+  document.body.classList.toggle('services-white',white>.05&&section.getBoundingClientRect().bottom>0);
   if(exit===0){resetHeadingZoom();}else{
    if(!headingZoom){
     const rect=exitHeading.getBoundingClientRect(),stageRect=stage.getBoundingClientRect(),centerX=rect.left+rect.width/2-stageRect.left,centerY=rect.top+rect.height/2-stageRect.top;
     headingZoom={left:exitHeading.offsetLeft,top:exitHeading.offsetTop,width:exitHeading.offsetWidth,height:exitHeading.offsetHeight,fontSize:parseFloat(getComputedStyle(exitHeading).fontSize),centerX,centerY};
     headingZoom.coverScale=Math.max(centerX/(headingZoom.width/2),(w-centerX)/(headingZoom.width/2),centerY/(headingZoom.height/2),(h-centerY)/(headingZoom.height/2))*1.03;
    }
-   const zoom=1+ease(exit)*(headingZoom.coverScale-1),white=ease((exit-.72)/.28);
+   const zoom=1+ease(exit)*(headingZoom.coverScale-1);
    exitHeading.style.position='absolute';
    exitHeading.style.left=`${headingZoom.left-(zoom-1)*headingZoom.width/2}px`;
    exitHeading.style.top=`${headingZoom.top-(zoom-1)*headingZoom.height/2}px`;

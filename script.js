@@ -49,8 +49,8 @@ document.querySelector('.hero-copy').style.opacity=String(clamp(1-p*1.7));docume
 ctx.clearRect(0,0,width,height);for(let i=0;i<6;i++){const offset=i*height*.11;ctx.beginPath();ctx.moveTo(-60,height*.9-offset*.25);ctx.quadraticCurveTo(width*mx,height*(.5+Math.sin(time*.2+i)*.08)+(my-.5)*70,width+60,offset-height*.15);ctx.strokeStyle=`rgba(133,147,156,${.075+i*.008})`;ctx.lineWidth=.7;ctx.stroke();const t=(time*.035+i*.17)%1;const px=width*t,py=height*.9*(1-t)+offset*t-height*.15*t;ctx.fillStyle=i===2?'#b4bc75':'#626d77';ctx.fillRect(px,py,1.5,1.5)}requestAnimationFrame(frame)}requestAnimationFrame(frame);
 
 // Fade the hero sculpture before the pinned dark services begin.
-const serviceIntro=document.querySelector('#services');
-function renderServices(){const rect=serviceIntro.getBoundingClientRect(),fade=clamp(rect.top/innerHeight);sculpture.style.visibility=fade<=0?'hidden':'visible';canvas.style.opacity=String(fade);document.body.classList.toggle('white-services',document.querySelector('#portfolio').getBoundingClientRect().top<90)}
+const serviceIntro=document.querySelector('#services'),portfolioSection=document.querySelector('#portfolio'),processSection=document.querySelector('#process');
+function renderServices(){const rect=serviceIntro.getBoundingClientRect(),fade=clamp(rect.top/innerHeight);sculpture.style.visibility=fade<=0?'hidden':'visible';canvas.style.opacity=String(fade);const whiteSurface=portfolioSection.getBoundingClientRect().top<90&&processSection.getBoundingClientRect().top>90;document.body.classList.toggle('white-services',whiteSurface)}
 let servicesQueued=false;function queueServices(){if(!servicesQueued){servicesQueued=true;requestAnimationFrame(()=>{renderServices();servicesQueued=false})}}addEventListener('scroll',queueServices,{passive:true});addEventListener('resize',queueServices);renderServices();
 
 // Staggered letter replacement in the last headline word.
