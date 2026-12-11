@@ -24,8 +24,8 @@ body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{fon
 
 /* Selective lime accents on dark surfaces. */
 #changing-word,#changing-word .letter,.hero .text-link,.about .text-link,.hero .established>span,.hero .established small,.about h2 .word.brand-word,.marquee .track i{color:var(--brand-lime)}
-.hero .text-link,.about .text-link{border-color:var(--brand-lime);transition:color .25s,border-color .25s}
-.hero .text-link:hover,.about .text-link:hover{color:#fff;border-color:#fff}
+.hero .text-link,.about .text-link{border-color:#64655e;transition:color .25s,border-color .25s}
+.hero .text-link:hover,.about .text-link:hover{color:#fff;border-color:#64655e}
 .hero .text-link span,.about .text-link span{color:inherit}
 .dx-connected-line .dx-line-draw,.dx-line-spine{stroke:var(--brand-lime)!important;stroke-width:2.2;filter:drop-shadow(0 0 .45px #65711b)}
 .dx-why-progress i{background:var(--brand-lime)}
