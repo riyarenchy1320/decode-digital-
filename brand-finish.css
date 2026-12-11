@@ -58,3 +58,8 @@ body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{fon
 .hero .text-link span,.about .text-link span{color:inherit}
 .dx-connected-line .dx-line-draw,.dx-line-spine{stroke:var(--brand-lime)!important;stroke-width:2.2;filter:drop-shadow(0 0 .45px #65711b)}
 .dx-why-progress i{background:var(--brand-lime)}
+
+/* Breathing room in flowing content, without gaps in pinned handoffs. */
+.about{padding-block:clamp(140px,11vw,176px)}
+.about-details{column-gap:64px;row-gap:32px}
+@media(max-width:760px){.about{padding-block:124px}.about-details{gap:32px;padding-top:36px}}

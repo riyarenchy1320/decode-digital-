@@ -32,7 +32,7 @@ main{max-width:none;overflow:clip}header{width:100%;max-width:none;padding:26px 
 .services-title-stage{position:sticky;top:0;height:100svh;min-height:0;background:#fff;display:grid;place-items:center;overflow:hidden}
 .services-title-stage h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(90px,23vw,400px);font-weight:400;line-height:1.15;letter-spacing:-.025em;text-transform:none;color:#20261b;margin:0;padding:.15em;transform-origin:center;will-change:transform;white-space:nowrap}
 .services-title-stage h2 span{display:inline-block;color:inherit;will-change:opacity,transform,filter}
-.white-services header{background:#fff}.white-services header button{color:#20261b;border-color:#20261b}.white-services .talk{background:#20261b;color:#fff;border-color:#20261b}.white-services .logo{filter:brightness(.6)}
+.white-services header{background:#fff}.white-services header button{color:#20261b;border-color:#20261b}.white-services .talk{background:#20261b;color:#fff;border-color:#20261b}.white-services .logo{filter:none}
 .white-services.menu-open header{background:#fff}.white-services.menu-open header button{color:#20261b}
 @media(prefers-reduced-motion:reduce){.services-intro{height:100svh}.services-title-stage{height:100svh}.services-title-stage h2{transform:none!important}.services-title-stage h2 span{opacity:1!important;filter:none!important;transform:none!important}}
 
@@ -48,12 +48,12 @@ main{max-width:none;overflow:clip}header{width:100%;max-width:none;padding:26px 
 
 body header,body.services-active header{background:#0c0d0c}
 body.white-services header,body.services-white header{background:#fff}
-.services-white header button{color:#20261b;border-color:#20261b}.services-white .talk{background:#20261b;color:#fff;border-color:#20261b}.services-white .logo{filter:brightness(.6)}
+.services-white header button{color:#20261b;border-color:#20261b}.services-white .talk{background:#20261b;color:#fff;border-color:#20261b}.services-white .logo{filter:none}
 .services-white.menu-open header button{color:#20261b}
 body.why-white-header header{background:#fff}
 body.why-white-header header button{color:#20261b;border-color:#20261b}
 body.why-white-header .talk{background:#20261b;color:#fff;border-color:#20261b}
-body.why-white-header .logo{filter:brightness(.6)}
+body.why-white-header .logo{filter:none}
 body.why-footer-active header{background:#000}
 @media(prefers-reduced-motion:reduce){.services-title-stage h2{left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important}}
 
