@@ -27,7 +27,7 @@
  function render(p){
   if(reduce.matches)document.body.classList.remove('services-white');
   if(reduce.matches){resetHeadingZoom();visual.style.opacity='';section.classList.remove('ds-portfolio-handoff');panels.forEach(e=>{e.inert=false;e.removeAttribute('aria-hidden')});return;}
-  const raw=Math.max(0,p)/1.1,base=Math.floor(raw),u=Math.min(4,base+ease((raw-base-.45)/.55)),exit=ease((p-5.3)/1),index=Math.round(u),mobile=w<=700;
+  const raw=Math.max(0,p)/1.1,base=Math.floor(raw),u=Math.min(4,base+ease((raw-base-.45)/.55)),exit=ease((p-5.6)/.7),index=Math.round(u),mobile=w<=700;
   if(index!==active){active=index;counter.textContent=`0${index+1} / 05`;panels.forEach((e,i)=>{e.inert=i!==index;e.setAttribute('aria-hidden',String(i!==index))});buttons.forEach((e,i)=>e.setAttribute('aria-current',String(i===index)));}
   panels.forEach((e,i)=>{const distance=i-u,opacity=clamp(1-Math.abs(distance)*1.65)*(i===4?1:1-ease(exit/.3));e.style.visibility=Math.abs(distance)<1.2?'visible':'hidden';e.style.opacity=String(opacity);e.style.transform=`translateY(calc(-50% + ${distance*h*(mobile?.48:.62)}px))`;e.style.filter=`blur(${Math.min(10,Math.abs(distance)*10)}px)`;e.style.pointerEvents=i===index&&exit===0?'auto':'none';});
   const radius=Math.max(h*.65,w*.35),cx=w*.15-radius,cy=h*.54;
