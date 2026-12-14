@@ -1,0 +1,107 @@
+/* The last Why panel slides away to uncover the call invitation. */
+.dx-why-reveal.dd-call{
+ background-color:#000; color:#f6f6f2; text-align:center;
+ padding:clamp(68px,10svh,98px) 0 3svh; overflow:clip;
+}
+.dd-call-inner{width:100%;isolation:isolate}
+.dd-call .dd-call-title{
+ margin:0 auto;width:100%;max-width:none;font-size:min(10.6vw,13svh,150px);
+ font-weight:400;line-height:1.055;letter-spacing:-.068em;color:inherit;
+}
+.dd-call h2.dd-call-title span{display:inline;padding:0;color:inherit;white-space:nowrap}
+.dd-call .dd-call-title .dd-call-line{display:block}
+.dd-call .dd-call-title .dd-dim{color:#777974}
+.dd-call .dd-call-title .dd-mid{color:#b5b7b0}
+.dd-call .dd-call-title .dd-call-work{
+ display:inline-flex;position:relative;vertical-align:.01em;overflow:hidden;
+ width:1.35em;height:.72em;border-radius:.16em;background:#222;
+ margin-inline:.025em;box-shadow:0 0 0 1px #ffffff20;
+}
+.dd-call-work img{position:absolute;width:60%;height:140%;top:-20%;object-fit:cover;transform:rotate(-22deg);border:1px solid #171717}
+.dd-call-work img:nth-child(1){left:-13%}
+.dd-call-work img:nth-child(2){left:26%;z-index:1}
+.dd-call-work img:nth-child(3){left:67%}
+.dd-call .dd-call-title .dd-call-edit{display:grid;position:relative;place-items:center;line-height:1.1}
+.dd-call .dd-call-title .dd-take{position:relative;grid-area:1/1;display:block;opacity:0;animation:var(--take) 10s linear infinite}
+.dd-idea{--take:dd-idea-take}.dd-plan{--take:dd-plan-take}.dd-team{--take:dd-team-take}.dd-chat{--take:dd-chat-take}
+.dd-pick,.dd-select,.dd-ring{position:relative}
+.dd-call .dd-call-title .dd-pick{padding:0 .055em .015em;animation:dd-swatch 10s linear infinite}
+.dd-call .dd-call-title .dd-handles{position:absolute;inset:.035em -.025em .015em;border:1.5px solid var(--brand-lime);animation:dd-handles 10s linear infinite}
+.dd-handles::before,.dd-handles::after{content:'';position:absolute;top:-3px;bottom:-3px;width:6px;background:linear-gradient(#fff 6px,transparent 6px calc(100% - 6px),#fff 0)}
+.dd-handles::before{left:-3px}.dd-handles::after{right:-3px}
+.dd-call .dd-call-title .dd-palette,.dd-call .dd-call-title .dd-tools{
+ position:absolute;top:106%;left:50%;display:flex;align-items:center;justify-content:center;
+ gap:.48em;padding:.6em .7em;border:1px solid #ffffff35;border-radius:.55em;
+ background:#252624;color:#fff;box-shadow:0 5px 18px #0008;letter-spacing:0;
+ font:500 clamp(11px,1.05vw,16px)/1 Arial,sans-serif;transform:translateX(-50%);
+ animation:dd-palette 10s ease-in-out infinite;
+}
+.dd-palette i{height:1em;width:1em;border-radius:50%;background:#f3f3ed}
+.dd-palette i:nth-child(2){background:#999d8f}.dd-palette i:nth-child(3){background:#e5ff52;animation:dd-chosen 10s linear infinite}
+.dd-palette i:nth-child(4){background:#b9d63a}.dd-palette i:nth-child(5){background:#768238}
+.dd-call .dd-call-title .dd-select{animation:dd-select 10s linear infinite}
+.dd-call .dd-call-title .dd-tools{animation-name:dd-tools;gap:.9em;padding:.6em .95em}
+.dd-tools b{color:var(--brand-lime)}
+.dd-ring svg{position:absolute;width:127%;height:112%;left:-12%;top:-2%;overflow:visible;stroke:var(--brand-lime);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;animation:dd-circle 10s ease-in-out infinite}
+.dd-call .dd-call-title .dd-chat>span:first-child{color:var(--brand-lime)}
+.dd-call .dd-call-title .dd-pointer{
+ position:absolute;z-index:2;display:block;width:max-content;pointer-events:none;
+ background:var(--pointer,var(--brand-lime));border-radius:.34em;padding:.32em .55em;
+ color:#111;letter-spacing:-.02em;font:600 clamp(10px,1vw,15px)/1 Arial,sans-serif;
+}
+.dd-pointer::before{content:'';position:absolute;right:calc(100% - 1px);bottom:calc(100% - 1px);width:1.08em;height:1.2em;background:inherit;clip-path:polygon(0 0,100% 40%,58% 58%,39% 100%)}
+.dd-designer{animation:dd-design-move 10s ease-in-out infinite}
+.dd-planner{--pointer:#f4f5ef;animation:dd-plan-move 10s ease-in-out infinite}
+.dd-maker{animation:dd-build-move 10s ease-in-out infinite}
+.dd-chat .dd-pointer{top:122%;animation:dd-gather 10s ease-out infinite}
+.dd-collab-one{left:13%}.dd-collab-two{left:47%;--pointer:#fff}.dd-collab-three{left:79%}
+.dd-call .dd-book{display:inline-flex;align-items:center;justify-content:center;gap:28px;padding:16px 24px;margin-top:clamp(70px,10svh,116px);border-radius:50px;background:var(--brand-lime);color:#10110d;font-size:clamp(16px,1.35vw,21px);letter-spacing:-.035em}
+.dd-book svg{width:1.12em;height:1.12em;transition:transform .25s}
+.dd-call .dd-book:is(:hover,:focus-visible){background:#fff;color:#111}
+.dd-book:is(:hover,:focus-visible) svg{transform:translate(2px,-2px)}
+/* Leave the footer in normal flow so it follows the pinned sequence. */
+main>.dx-why-reveal.dd-footer{position:relative;inset:auto;z-index:7;min-height:0;overflow:clip;border-top:1px solid #ffffff1c}
+@media(max-width:700px){
+ .dd-call .dd-call-title{font-size:min(11.4vw,12svh);line-height:1.12}
+ .dd-call .dd-book{margin-top:76px;padding:14px 22px}
+ main>.dx-why-reveal.dd-footer{padding-top:48px}
+}
+@media(max-height:480px){
+ .dx-why-reveal.dd-call{padding:68px 0 10px}
+ .dd-call .dd-call-title{font-size:min(10vw,12svh)}
+ .dd-call .dd-book{margin-top:48px;padding:10px 18px;font-size:14px}
+}
+@keyframes dd-idea-take{0%,37%{opacity:1;transform:none}40%,98%{opacity:0;transform:translateY(-.1em)}99%{opacity:0;transform:translateY(.12em)}}
+@keyframes dd-plan-take{0%,38%,63%,100%{opacity:0;transform:skewX(-12deg) translateY(.09em)}41%,60%{opacity:1;transform:none}}
+@keyframes dd-team-take{0%,61%,82%,100%{opacity:0;transform:scale(.92)}64%,79%{opacity:1;transform:none}}
+@keyframes dd-chat-take{0%,80%,100%{opacity:0;transform:translateY(.08em)}84%,97%{opacity:1;transform:none}}
+@keyframes dd-swatch{
+ 0%,10%,40%,100%{background:transparent;color:#f6f6f2}
+ 12%,18%{background:#f6f6f2;color:#0a0a0a;border-radius:0}
+ 22%,30%{background:#f6f6f2;color:#0a0a0a;border-radius:.16em}
+ 32%,38%{background:#e5ff52;color:#0a0a0a;border-radius:.16em}
+}
+@keyframes dd-handles{0%,9%,21%,100%{opacity:0}11%,18%{opacity:1}}
+@keyframes dd-palette{0%,19%,37%,100%{opacity:0;transform:translate(-50%,6px) scale(.9)}22%,35%{opacity:1;transform:translate(-50%,0)}}
+@keyframes dd-chosen{0%,28%,38%,100%{outline:0 solid transparent}30%,36%{outline:1px solid white;outline-offset:2px}}
+@keyframes dd-design-move{
+ 0%{left:10%;top:145%}10%,14%{left:105%;top:24%}18%{left:100%;top:88%}
+ 24%{left:80%;top:131%}30%,39%,100%{left:55%;top:133%}
+}
+@keyframes dd-select{0%,43%,62%,100%{background:transparent}47%,60%{background:#e5ff5245;color:#e5ff52}56%,60%{text-shadow:.024em 0 currentColor}}
+@keyframes dd-plan-move{0%,43%{left:0;top:125%}49%,51%{left:98%;top:99%}56%,100%{left:37%;top:145%}}
+@keyframes dd-tools{0%,49%,62%,100%{opacity:0}51%,60%{opacity:1}}
+@keyframes dd-circle{0%,66%{stroke-dashoffset:1}78%,100%{stroke-dashoffset:0}}
+@keyframes dd-build-move{
+ 0%,66%{left:85%;top:10%}69%{left:6%;top:25%}71%{left:-5%;top:76%}
+ 74%{left:59%;top:123%}76%{left:116%;top:64%}79%,100%{left:40%;top:25%}
+}
+@keyframes dd-gather{0%,81%,100%{opacity:0;transform:translateY(12px)}86%,97%{opacity:1;transform:translateY(0)}}
+.dd-call[inert] .dd-call-title *{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+ .dd-call .dd-call-title *{animation:none!important}
+ .dd-call .dd-call-title .dd-take:not(.dd-chat),.dd-call .dd-call-title .dd-pointer{display:none}
+ .dd-call .dd-call-title .dd-chat{opacity:1}
+ .dx-why-reveal.dd-call{min-height:65svh;padding-block:65px}
+ .dd-call .dd-book{margin-top:36px}
+}
