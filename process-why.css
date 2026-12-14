@@ -137,6 +137,7 @@
  .dd-footer-top{row-gap:32px}
  .dd-footer-wordmark{margin-top:32px}
  .dd-footer-bottom{margin-top:28px}
+ .dd-footer{overscroll-behavior-y:auto}
 }
 @media(max-width:700px) and (max-height:740px){
  .dd-footer-top{row-gap:28px}
