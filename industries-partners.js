@@ -20,7 +20,8 @@
   panel.style.width=`${bw}px`;panel.style.height=`${bh}px`;panel.style.left=`${(w-bw)/2}px`;panel.style.top=`${(h-bh)/2-h*handoff}px`;
   inner.style.width=`${bw}px`;inner.style.height=`${bh}px`;
   const settle=smooth((grow-.7)/.3),show=smooth((grow-.82)/.18),font=mix(13,mobile?Math.min(58,w*.087):Math.min(76,Math.max(46,w*.051)),grow);
-  windowEl.style.left=`${(mobile?7:50)*settle}%`;windowEl.style.top=`${mobile?16*settle:0}%`;windowEl.style.height=`${mobile?100-57*settle:100}%`;windowEl.style.setProperty('--di-type',`${font}px`);
+  const listTop=mobile?Math.max(20,156/h*100):0;
+  windowEl.style.left=`${(mobile?7:50)*settle}%`;windowEl.style.top=`${listTop*settle}%`;windowEl.style.height=`${mobile?100-(41+listTop)*settle:100}%`;windowEl.style.setProperty('--di-type',`${font}px`);
   details.forEach(e=>{e.style.opacity=String(show);e.style.visibility=show===0?'hidden':'visible';});
   const reveal=smooth((p-.18)/.38),leave=smooth((p-1.03)/.48),sideAlpha=1-leave;sides.forEach((e,i)=>{e.style.opacity=String(sideAlpha);e.style.clipPath=`inset(${(1-reveal)*100}% 0 0 0)`;e.style.transform=`translate(${(i?1:-1)*leave*w*.12}px,calc(-50% + ${(1-reveal)*24}px))`;});
   const overlap=Math.min(mobile?w*.04:90,bw*.1);

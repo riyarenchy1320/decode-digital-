@@ -59,3 +59,19 @@
 }
 
 .ds-top{left:var(--site-gutter);right:var(--site-gutter)}
+
+/* Mobile header clearance and two intact rows of service points. */
+@media(max-width:700px){
+ .ds-top{top:90px;gap:10px}
+ .ds-top>span:first-child,.ds-count{flex-shrink:0;white-space:nowrap}
+ .ds-top p{min-width:0}
+ .ds-orbit{height:180px}
+ .ds-orbit button{top:144px!important}
+ .ds-visual{top:23%;height:26%}
+ .ds-copy{left:var(--site-gutter);width:calc(100% - 2 * var(--site-gutter));top:73%}
+ .ds-point-row{gap:4px}
+ .ds-point-row span{font-size:clamp(10px,3vw,12px);padding:5px 6px}
+}
+@media(max-width:360px){.ds-service p{font-size:13px}.ds-service h3{font-size:28px}}
+
+@media(max-width:700px){#ds-service-4 h3{transform-origin:50% 50%;will-change:transform,background-color}}

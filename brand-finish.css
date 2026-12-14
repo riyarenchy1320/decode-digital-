@@ -55,7 +55,8 @@ body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{fon
 #changing-word,#changing-word .letter,.about .text-link,.hero .established>span,.hero .established small,.about h2 .word.brand-word,.marquee .track i{color:var(--brand-lime)}
 .hero .text-link{color:#fff}
 .hero .text-link,.about .text-link{border-color:#64655e;transition:color .25s,border-color .25s}
-.hero .text-link:hover,.about .text-link:hover{color:#fff;border-color:#64655e}
+.hero .text-link:hover,.hero .text-link:focus-visible,.hero .text-link:active{color:var(--brand-lime);border-color:var(--brand-lime)}
+.about .text-link:hover{color:#fff;border-color:#64655e}
 .hero .text-link span{color:var(--brand-lime)}
 .about .text-link span{color:inherit}
 .dx-connected-line .dx-line-draw,.dx-line-spine{stroke:var(--brand-lime)!important;stroke-width:2.2;filter:drop-shadow(0 0 .45px #65711b)}

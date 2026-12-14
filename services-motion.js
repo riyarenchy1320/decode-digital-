@@ -45,11 +45,16 @@
     headingZoom.coverScale=Math.max(centerX/(headingZoom.width/2),(w-centerX)/(headingZoom.width/2),centerY/(headingZoom.height/2),(h-centerY)/(headingZoom.height/2))*1.03;
    }
    const zoom=1+ease(exit)*(headingZoom.coverScale-1);
+   if(mobile){
+    // Keep the heading in flow: its original line breaks and anchor must not move.
+    exitHeading.style.transform=`scale(${zoom})`;
+   }else{
    exitHeading.style.position='absolute';
    exitHeading.style.left=`${headingZoom.left-(zoom-1)*headingZoom.width/2}px`;
    exitHeading.style.top=`${headingZoom.top-(zoom-1)*headingZoom.height/2}px`;
    exitHeading.style.width=`${headingZoom.width*zoom}px`;
    exitHeading.style.fontSize=`${headingZoom.fontSize*zoom}px`;
+   }
    exitHeading.style.backgroundColor=`rgba(255,255,255,${white})`;
   }
   panels[4].querySelectorAll(':scope > *:not(h3)').forEach(e=>e.style.opacity=String(1-ease(exit/.22)));

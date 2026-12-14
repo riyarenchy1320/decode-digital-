@@ -34,3 +34,6 @@
 .di-copy h2 .di-origin{color:inherit}
 
 .dp-foot{left:var(--site-gutter);right:var(--site-gutter)}
+
+/* Reserve a separate label row above the mobile industry list. */
+@media(max-width:700px){.di-label{top:104px;left:var(--site-gutter);font-size:9px}.di-copy{left:var(--site-gutter);width:calc(100% - 2 * var(--site-gutter))}}
