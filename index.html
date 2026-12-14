@@ -14,6 +14,25 @@
 <link rel="stylesheet" href="entrance-motion.css?v=9">
 <link rel="stylesheet" href="services-motion.css?v=mobile-zoom-13">
 <link rel="stylesheet" href="call.css?v=1">
+<style>
+/* Native cursor with a centred hotspot and a contrasting edge over imagery. */
+@media (any-hover: hover) and (any-pointer: fine) and (forced-colors: none) {
+  :root {
+    --dd-on-dark: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%20viewBox=%220%200%2024%2024%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%2310110e%22%20stroke-opacity=%22.8%22%20stroke-width=%223%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23f7f7f4%22%20stroke-width=%221.8%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%225.1%22%20fill=%22%23e5ff52%22%20stroke=%22%23141510%22%20stroke-width=%221.1%22/%3E%3C/svg%3E") 12 12;
+    --dd-on-light: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%20viewBox=%220%200%2024%2024%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23ffffff%22%20stroke-opacity=%22.8%22%20stroke-width=%223%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23141510%22%20stroke-width=%221.8%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%225.1%22%20fill=%22%23000000%22%20stroke=%22%23141510%22%20stroke-width=%221.1%22/%3E%3C/svg%3E") 12 12;
+    --dd-cursor: var(--dd-on-dark);
+  }
+  :is(.pf-section, .pf-dialog, .di-section, .dx-why-track, #menu, .dd-book, .talk),
+  :is(.white-services, .services-white, .why-white-header) header {
+    --dd-cursor: var(--dd-on-light);
+  }
+  :is(.white-services, .services-white, .why-white-header) header .talk {
+    --dd-cursor: var(--dd-on-dark);
+  }
+  html, body, body * { cursor: var(--dd-cursor), auto !important; }
+  .pf-dialog::backdrop { cursor: var(--dd-on-dark), auto; }
+}
+</style>
 <script>
 // Reload always starts the brand introduction and hero, even from a deep anchor.
 history.scrollRestoration='manual';
