@@ -2,13 +2,14 @@
  const process=document.querySelector('.dx-process'),ps=process.querySelector('.dx-process-stage');
  const words=process.querySelector('.dx-process-words'),labels=[...words.children],cards=[...process.querySelectorAll('.dx-process-card')];
  const why=document.querySelector('.dx-why'),ws=why.querySelector('.dx-why-stage'),track=why.querySelector('.dx-why-track'),panels=[...track.querySelectorAll('.dx-why-panel')];
+ const digital=why.querySelector('.dx-why-intro h3 mark');
  const line=why.querySelector('.dx-line-draw'),reveal=why.querySelector('.dx-why-reveal'),whyChrome=[...ws.querySelectorAll('.dx-section-top,.dx-section-bottom')];
  const chrome=[...ps.children].filter(e=>e.classList.contains('dx-section-top')||e.classList.contains('dx-section-bottom'));
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),clamp=n=>Math.max(0,Math.min(1,n)),smooth=n=>{n=clamp(n);return n*n*(3-2*n)};
  let queued=false,travel=0,run=0,lineLengths=[],totalLength=1;
  function render(){
   queued=false;
-  if(reduce.matches){document.body.classList.remove('why-white-header','why-footer-active');ws.style.visibility='visible';cards.forEach(c=>c.inert=false);panels.forEach(p=>p.inert=false);reveal.inert=false;return;}
+  if(reduce.matches){digital.style.removeProperty('--underline');document.body.classList.remove('why-white-header','why-footer-active');ws.style.visibility='visible';cards.forEach(c=>c.inert=false);panels.forEach(p=>p.inert=false);reveal.inert=false;return;}
   const distance=Math.max(0,-process.getBoundingClientRect().top),h=ps.offsetHeight,p=clamp(distance/run),phase=p*6;
   let active=0;
   cards.forEach((card,i)=>{
@@ -27,6 +28,9 @@
   const whyHeaderWhite=started&&process.getBoundingClientRect().bottom>0;
   ws.style.visibility=started?'visible':'hidden';why.style.pointerEvents=started?'auto':'none';
   track.style.transform=`translate3d(${-x}px,0,0)`;
+  // Draw the accent as the opening panel slides into place.
+  const underline=smooth(clamp((x/w+.55)/.5));
+  digital.style.setProperty('--underline',underline*100+'%');
   const step=clamp((x/w+.85)/panels.length)*panels.length,index=Math.min(lineLengths.length-1,Math.floor(step));
   const drawn=lineLengths.slice(0,index).reduce((a,b)=>a+b,0)+(lineLengths[index]||0)*Math.min(1,step-index);
   line.style.strokeDashoffset=String(1-clamp(drawn/totalLength));
