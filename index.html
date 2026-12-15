@@ -15,22 +15,19 @@
 <link rel="stylesheet" href="services-motion.css?v=mobile-zoom-13">
 <link rel="stylesheet" href="call.css?v=1">
 <style>
-/* Native cursor with a centred hotspot and a contrasting edge over imagery. */
-@media (any-hover: hover) and (any-pointer: fine) and (forced-colors: none) {
-  :root {
-    --dd-on-dark: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%20viewBox=%220%200%2024%2024%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%2310110e%22%20stroke-opacity=%22.8%22%20stroke-width=%223%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23f7f7f4%22%20stroke-width=%221.8%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%225.1%22%20fill=%22%23e5ff52%22%20stroke=%22%23141510%22%20stroke-width=%221.1%22/%3E%3C/svg%3E") 12 12;
-    --dd-on-light: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2224%22%20height=%2224%22%20viewBox=%220%200%2024%2024%22%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23ffffff%22%20stroke-opacity=%22.8%22%20stroke-width=%223%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%2210%22%20fill=%22none%22%20stroke=%22%23141510%22%20stroke-width=%221.8%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2212%22%20r=%225.1%22%20fill=%22%23000000%22%20stroke=%22%23141510%22%20stroke-width=%221.1%22/%3E%3C/svg%3E") 12 12;
-    --dd-cursor: var(--dd-on-dark);
-  }
-  :is(.pf-section, .pf-dialog, .di-section, .dx-why-track, #menu, .dd-book, .talk),
-  :is(.white-services, .services-white, .why-white-header) header {
-    --dd-cursor: var(--dd-on-light);
-  }
-  :is(.white-services, .services-white, .why-white-header) header .talk {
-    --dd-cursor: var(--dd-on-dark);
-  }
-  html, body, body * { cursor: var(--dd-cursor), auto !important; }
-  .pf-dialog::backdrop { cursor: var(--dd-on-dark), auto; }
+/* Keep the native pointer and let a separate dot follow its tip. */
+:root { --dd-dot: var(--brand-lime, #e5ff52); }
+:is(.pf-section, .pf-dialog, .di-section, .dx-why-track, #menu, .dd-book, .talk, .dx-process-card),
+:is(.white-services, .services-white, .why-white-header) header,
+.dd-footer :is(.dd-footer-pills, .dd-footer-socials) a:hover { --dd-dot: #000; }
+:is(.white-services, .services-white, .why-white-header) header .talk { --dd-dot: var(--brand-lime); }
+#dd-pointer-dot {
+  position: fixed; top: 0; left: 0; z-index: 10000;
+  width: 14px; height: 14px; border-radius: 50%;
+  transform: translate(-100%,-100%); pointer-events: none; user-select: none; will-change: transform;
+}
+@media (any-hover: hover) and (any-pointer: fine) {
+  body { cursor: default; }
 }
 </style>
 <script>
@@ -450,6 +447,67 @@ if(window.ddStartAtHome){
 <script src="services-motion.js?v=mobile-zoom-18"></script>
 <script src="entrance-motion.js?v=9"></script>
 <script src="cursor-fluid.js?v=dots-spread-4"></script>
+<script>
+(() => {
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (forced-colors: none)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const dot = document.createElement('div');
+  dot.id = 'dd-pointer-dot';
+  dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = true;
+  document.body.append(dot);
+
+  let x, y, targetX, targetY, frame = 0, last = 0;
+  function hide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    dot.hidden = true;
+  }
+  function update(now) {
+    frame = 0;
+    const dt = Math.min(64, now - last);
+    last = now;
+    const follow = reduce.matches ? 1 : 1 - Math.exp(-dt / 65);
+    x += (targetX - x) * follow;
+    y += (targetY - y) * follow;
+    if (Math.hypot(targetX - x, targetY - y) < .25) {
+      x = targetX;
+      y = targetY;
+    } else {
+      frame = requestAnimationFrame(update);
+    }
+    const under = document.elementFromPoint(x, y);
+    if (!under) return hide();
+    const layer = under.closest('dialog[open]') || document.body;
+    if (dot.parentNode !== layer) layer.append(dot);
+    dot.style.backgroundColor = getComputedStyle(under).getPropertyValue('--dd-dot');
+    dot.style.transform = 'translate3d(' + (x - 7) + 'px,' + (y - 7) + 'px,0)';
+  }
+  function schedule() {
+    if (frame || dot.hidden) return;
+    last = performance.now();
+    frame = requestAnimationFrame(update);
+  }
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || !enabled.matches) return hide();
+    targetX = e.clientX;
+    targetY = e.clientY;
+    if (dot.hidden) {
+      x = targetX;
+      y = targetY;
+      dot.hidden = false;
+    }
+    schedule();
+  }, {passive:true});
+  addEventListener('scroll', schedule, {passive:true, capture:true});
+  addEventListener('pointerout', e => { if (!e.relatedTarget) hide(); });
+  addEventListener('blur', hide);
+  addEventListener('pointercancel', hide);
+  document.addEventListener('visibilitychange', hide);
+  document.addEventListener('close', hide, true);
+  enabled.addEventListener('change', hide);
+})();
+</script>
 </body>
 
 </html>
