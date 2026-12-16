@@ -1,0 +1,72 @@
+/* About only. The canvas adds grain and responds to pointer movement. */
+.inside-about {
+  position:relative;
+  display:grid;
+  place-items:center;
+  isolation:isolate;
+  overflow:hidden;
+  height:500px;
+  padding-top:74px;
+  background:radial-gradient(ellipse at top left,#d3e85e,transparent 70%),#10110d;
+}
+.inside-about canvas,.inside-about::before {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:-2;
+  pointer-events:none;
+}
+.inside-about::before {
+  content:"";
+  z-index:-1;
+  background:linear-gradient(#0009,transparent 36%,transparent 77%,#0002);
+}
+/* Keep the fine grain independent of the moving colour underneath. */
+.inside-about::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  background:var(--about-grain);
+  opacity:.085;
+}
+body.at-about-hero header {
+  background:transparent;
+  border-color:transparent;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+}
+body.at-about-hero header .talk { color:#000; background:var(--brand-lime); border-color:transparent; }
+body.at-about-hero header .talk:hover { background:#fff; }
+body.at-about-hero #menu-toggle { border-color:#fff9; color:white; background:#0002; }
+.inside-about h1 {
+  --travel:0px;
+  font:400 clamp(60px,8vw,104px)/1 var(--brand-font);
+  letter-spacing:-.06em;
+  white-space:nowrap;
+  color:white;
+}
+.inside-about h1 span,.inside-about h1 em {
+  display:inline-block;
+  font-style:normal;
+  animation:about-in .9s cubic-bezier(.18,.7,.17,1) both;
+}
+.inside-about h1 span { translate:calc(-1 * var(--travel)) 0; }
+.inside-about h1 em { translate:var(--travel) 0; color:var(--brand-lime); animation-delay:.1s; }
+@keyframes about-in {
+  from { opacity:0; transform:translateY(23px); filter:blur(9px); }
+  to { opacity:1; transform:none; filter:none; }
+}
+@media(max-width:760px) {
+  .inside-about { height:clamp(350px,54svh,460px); padding-top:68px; }
+  .inside-about h1 { font-size:clamp(52px,15vw,76px); }
+  .inside-about::before {
+    background:linear-gradient(#000a,transparent 35%,transparent 74%,#0003),
+      radial-gradient(ellipse 59% 40% at 50% 58%,#050604a6 38%,transparent);
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .inside-about h1 span,.inside-about h1 em { animation:none; translate:none; }
+}
