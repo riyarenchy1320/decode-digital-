@@ -135,9 +135,9 @@
       step = 0;
       current = -1;
     } else {
-      // Reserve a full screen of scrolling for every service, including the first and last.
-      step = stage.offsetHeight;
-      area.style.setProperty('--travel', (step * panels.length) + 'px');
+      // The stage follows the mobile toolbar, but each scroll step stays one small viewport tall.
+      area.style.setProperty('--travel', (100 * panels.length) + 'svh');
+      step = (area.getBoundingClientRect().height - stage.getBoundingClientRect().height) / panels.length;
     }
     queue();
   }
