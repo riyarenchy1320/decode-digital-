@@ -160,7 +160,6 @@ main > .dx-why-reveal.dd-footer { border-top:0; }
   .wd-quote { justify-self:start; }
   .wd-card { min-height:415px; }
   .wd-head { gap:8px; }
-  .wd-panel .wd-picture { order:-1; }
   .wd-info li,.wd-info li:last-child { font-size:clamp(12px,3.45vw,13px); }
   .is-pinned .wd-controls { gap:6px; }
   .wd-controls output { font-size:11px; }
