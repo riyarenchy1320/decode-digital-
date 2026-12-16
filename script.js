@@ -13,12 +13,20 @@ for(let i=0;i<18;i++){const layer=document.createElement('div');layer.className=
 
 const menu=document.querySelector('#menu'),toggle=document.querySelector('#menu-toggle'),closeButton=document.querySelector('#menu-close'),servicesToggle=document.querySelector('#menu-services-toggle'),servicesList=document.querySelector('#menu-services-list');
 function closeMenu(){menu.hidden=true;toggle.setAttribute('aria-expanded','false');servicesToggle.setAttribute('aria-expanded','false');servicesList.hidden=true;document.body.classList.remove('menu-open')}
-toggle.addEventListener('click',()=>{if(menu.hidden){menu.hidden=false;toggle.setAttribute('aria-expanded','true');document.body.classList.add('menu-open')}else closeMenu()});
+toggle.addEventListener('click',()=>{if(menu.hidden){menu.hidden=false;toggle.setAttribute('aria-expanded','true');document.body.classList.add('menu-open');closeButton.focus()}else closeMenu()});
 closeButton.addEventListener('click',()=>{closeMenu();toggle.focus()});
 servicesToggle.addEventListener('click',()=>{const open=servicesToggle.getAttribute('aria-expanded')==='true';servicesToggle.setAttribute('aria-expanded',String(!open));servicesList.hidden=open});
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{if(a.hasAttribute('data-menu-service')){e.preventDefault();document.querySelector(`.ds-orbit [data-service="${a.dataset.menuService}"]`)?.click()}closeMenu()}));
 document.addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!toggle.contains(e.target))closeMenu()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();toggle.focus()}});
+document.addEventListener('keydown', e => {
+  if (menu.hidden) return;
+  if (e.key === 'Escape') closeButton.click();
+  if (e.key === 'Tab') {
+    const last = menu.querySelector('.menu-social a:last-child');
+    if (e.shiftKey && document.activeElement === closeButton) { e.preventDefault(); last.focus(); }
+    if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); closeButton.focus(); }
+  }
+});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let paused=reduced;const motion=document.querySelector('#motion');function labelMotion(){if(motion){motion.setAttribute('aria-pressed',String(paused));motion.innerHTML=paused?'PLAY MOTION <span>▷</span>':'PAUSE MOTION <span>Ⅱ</span>'}document.body.classList.toggle('paused',paused)}labelMotion();if(motion)motion.addEventListener('click',()=>{paused=!paused;labelMotion()});
 const heading=document.querySelector('.about h2');const text=heading.textContent;heading.textContent='';heading.setAttribute('aria-label',text);text.trim().split(/\s+/).forEach(w=>{let span=document.createElement('span');span.className='word'+(['digital','agency.'].includes(w)?' brand-word':'');span.textContent=w+' ';span.setAttribute('aria-hidden','true');heading.append(span)});const words=[...heading.children];
 const canvas=document.createElement('canvas');canvas.id='threads';canvas.setAttribute('aria-hidden','true');document.body.prepend(canvas);const ctx=canvas.getContext('2d');let width=innerWidth,height=innerHeight,dpr=Math.min(devicePixelRatio,2);function resize(){width=innerWidth;height=innerHeight;canvas.width=width*dpr;canvas.height=height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}resize();addEventListener('resize',resize);

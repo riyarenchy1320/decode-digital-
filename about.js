@@ -26,7 +26,7 @@
     if (menu.hidden) return;
     if (e.key === 'Escape') close.click();
     if (e.key === 'Tab') {
-      const last = menu.querySelector('a[href^="tel:"]');
+      const last = menu.querySelector('.menu-social a:last-child');
       if (e.shiftKey && document.activeElement === close) { e.preventDefault(); last.focus(); }
       if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); close.focus(); }
     }
