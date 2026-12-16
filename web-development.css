@@ -130,7 +130,11 @@ main > .dx-why-reveal.dd-footer { border-top:0; }
   .wd-controls { flex:none; }
   .wd-controls output { margin-right:4px; white-space:nowrap; }
   .wd-controls button { width:38px; height:38px; }
-  .wd-services { --service-gap:clamp(14px,5dvh - 16px,34px); }
+  .wd-services {
+    /* Size for the larger viewport and reserve copy space with the toolbar visible. */
+    --preview-size:clamp(110px,min(55lvh - 148px,100svh - 410px),460px);
+    --service-gap:clamp(12px,(100dvh - var(--preview-size) - 350px) / 5,34px);
+  }
   .is-pinned .wd-stage { padding:86px 0 max(12px,env(safe-area-inset-bottom)); }
   .is-pinned .wd-browser { display:block; padding-top:var(--service-gap); }
   .is-pinned .wd-index { display:none; }
@@ -140,7 +144,7 @@ main > .dx-why-reveal.dd-footer { border-top:0; }
   /* Keep the preview square and stable when mobile browser controls slide in and out. */
   .is-pinned .wd-picture {
     flex:none;
-    width:min(100%,clamp(110px,min(100svh - 435px,57svh - 148px),460px));
+    width:min(100%,var(--preview-size));
   }
   .wd-info { width:100%; flex:1; display:flex; flex-direction:column; align-items:start; }
   .wd-info ul { flex-direction:row; flex-wrap:wrap; gap:6px clamp(8px,3vw,16px); margin-top:auto; padding-top:max(12px,var(--service-gap) * .72); }
