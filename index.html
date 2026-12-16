@@ -80,10 +80,10 @@ if(window.ddStartAtHome){
                 </button>
                 <div class="menu-services-list" id="menu-services-list" hidden>
                     <a href="web-development.html">Web Development</a>
-                    <a href="#services" data-menu-service="1">Digital Marketing</a>
-                    <a href="#services" data-menu-service="2">Automation &amp; AI</a>
-                    <a href="#services" data-menu-service="3">Website Care (AMC)</a>
-                    <a href="#services" data-menu-service="4">IPO Website Audit &amp; Revamp</a>
+                    <a href="#service-1">Digital Marketing</a>
+                    <a href="#service-2">Automation &amp; AI</a>
+                    <a href="#service-3">Website Care (AMC)</a>
+                    <a href="#service-4">IPO Website Audit &amp; Revamp</a>
                 </div>
             </div>
             <a href="about.html">About</a>
@@ -423,10 +423,10 @@ if(window.ddStartAtHome){
       </div>
       <div class="dd-footer-pill-row dd-footer-service-links">
        <a href="web-development.html">Web Development</a>
-       <a href="https://new.decode.digital/digital-marketing/">Digital Marketing</a>
-       <a href="https://new.decode.digital/automation-and-ai/">Automation &amp; AI</a>
-       <a href="https://new.decode.digital/website-care-and-amc/">Website Care (AMC)</a>
-       <a href="https://new.decode.digital/ipo-website-audits-revamp/">IPO Audits &amp; Revamp</a>
+       <a href="#service-1">Digital Marketing</a>
+       <a href="#service-2">Automation &amp; AI</a>
+       <a href="#service-3">Website Care (AMC)</a>
+       <a href="#service-4">IPO Audits &amp; Revamp</a>
       </div>
      </div>
     </nav>
@@ -456,10 +456,26 @@ if(window.ddStartAtHome){
 <script src="process-why.js?v=12"></script>
 <script src="services-motion.js?v=mobile-zoom-18"></script>
 <script>
-// Open the matching service when navigating from an inner page.
-const linkedService = /^#service-([0-4])$/.exec(location.hash);
-if (linkedService) addEventListener('load', () => {
-  document.querySelector('.ds-orbit [data-service="' + linkedService[1] + '"]')?.click();
+// The animated services share a single stage. Route menu and footer links to its controls.
+function openLinkedService() {
+  const match = /^#service-([0-4])$/.exec(location.hash);
+  if (!match) return;
+  const index = match[1];
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.getElementById('ds-service-' + index).scrollIntoView({block:'center', behavior:'instant'});
+  } else {
+    document.querySelector('.ds-orbit [data-service="' + index + '"]').click();
+  }
+}
+addEventListener('load', openLinkedService);
+addEventListener('hashchange', openLinkedService);
+// A second click after scrolling away does not fire hashchange.
+document.querySelectorAll('a[href^="#service-"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (link.hash !== location.hash || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openLinkedService();
+  });
 });
 </script>
 <script src="entrance-motion.js?v=9"></script>
