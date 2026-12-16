@@ -62,6 +62,43 @@
   const code = find('.wd-code');
   const mark = find('.wd-intro mark');
   const ease = n => n*n*(3-2*n);
+  const processSection = find('.wd-process');
+  const processFrame = find('.wd-process-frame');
+  const processTitle = find('#process-title');
+  const steps = [...processSection.querySelectorAll('.wd-steps li')];
+  const stackSteps = matchMedia('(max-width:760px)');
+
+  function measureProcess() {
+    processSection.classList.remove('is-tracing');
+    if (!stackSteps.matches && !reduced.matches && processFrame.offsetHeight <= innerHeight) {
+      processSection.classList.add('is-tracing');
+    }
+  }
+  function drawProcess() {
+    const rect = processSection.getBoundingClientRect();
+    if (!reduced.matches && (rect.bottom < 0 || rect.top > innerHeight)) return;
+    const pinned = processSection.classList.contains('is-tracing');
+    const progress = pinned ? -rect.top / (rect.height - processFrame.offsetHeight) : 0;
+    const underline = reduced.matches ? 1 : ease(clamp((.9 - processTitle.getBoundingClientRect().top / innerHeight) / .45));
+    processSection.style.setProperty('--underline',underline*100+'%');
+    const positions = steps.map((step,i) => {
+      if (reduced.matches) return 1;
+      if (pinned) return clamp(progress * 3.3 + .04 - i);
+      const row = step.getBoundingClientRect();
+      return clamp((innerHeight * .88 - row.top) / row.height);
+    });
+    steps.forEach((step,i) => {
+      const amount = positions[i];
+      const line = ease(amount);
+      const style = step.style;
+      style.setProperty('--number',ease(clamp(amount / .27)));
+      style.setProperty('--title',ease(clamp((amount - .16) / .52)));
+      style.setProperty('--copy',ease(clamp((amount - .29) / .55)));
+      style.setProperty('--line',line);
+      style.setProperty('--marker',clamp(amount * 15));
+      style.setProperty('--turn',line * 270 + 'deg');
+    });
+  }
   function animatePage() {
     const h = innerHeight;
     if (reduced.matches) return;
@@ -112,6 +149,7 @@
   }
   function render() {
     animatePage();
+    drawProcess();
     frame = 0;
     document.body.classList.toggle('white-services',light.some(el=>{
       const rect = el.getBoundingClientRect();
@@ -126,6 +164,7 @@
     if (!frame) frame = requestAnimationFrame(render);
   }
   function measure() {
+    measureProcess();
     // Leave short viewports in normal document flow if a full service won't fit.
     area.classList.toggle('is-pinned',!reduced.matches);
     if (reduced.matches || stage.scrollHeight > stage.clientHeight+2 ||
