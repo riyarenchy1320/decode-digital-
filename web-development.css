@@ -137,7 +137,11 @@ main > .dx-why-reveal.dd-footer { border-top:0; }
   .wd-panel,.is-pinned .wd-panel { display:flex; flex-direction:column; gap:var(--service-gap); align-items:start; }
   .is-pinned .wd-panel h3,.wd-panel h3 { display:block; font-size:clamp(22px,7vw,36px); line-height:1.1; align-self:start; }
   .wd-picture { width:min(100%,365px); align-self:center; }
-  .is-pinned .wd-picture { width:min(100%,clamp(116px,55dvh - 148px,460px)); }
+  /* Keep the preview square and stable when mobile browser controls slide in and out. */
+  .is-pinned .wd-picture {
+    flex:none;
+    width:min(100%,clamp(110px,min(100svh - 435px,57svh - 148px),460px));
+  }
   .wd-info { width:100%; flex:1; display:flex; flex-direction:column; align-items:start; }
   .wd-info ul { flex-direction:row; flex-wrap:wrap; gap:6px clamp(8px,3vw,16px); margin-top:auto; padding-top:max(12px,var(--service-gap) * .72); }
   .wd-info li,.wd-info li:last-child { border:0; font-size:13px; color:#bbb; padding:0; }
@@ -172,7 +176,6 @@ main > .dx-why-reveal.dd-footer { border-top:0; }
   .wd-controls output { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 }
 @media(max-width:900px) and (max-height:630px) {
-  .is-pinned .wd-picture { width:min(100%,clamp(110px,100dvh - 435px,200px)); }
   .wd-head { padding-bottom:12px; }
 }
 @media(prefers-reduced-motion:reduce) {
