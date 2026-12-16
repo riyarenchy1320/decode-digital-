@@ -85,7 +85,7 @@
 .ab-pinned .ab-values { display:grid; align-items:center; height:100%; padding:80px 0 0; }
 /* Full-bleed portrait across the black/white divide. */
 @font-face { font-family:FounderDisplay; src:url(assets/squada-one.ttf) format('truetype'); font-display:swap; }
-.ab-founder { position:relative; isolation:isolate; border-top:1px solid #0002; background:linear-gradient(90deg,#000 52%,white 52%); overflow:hidden; }
+.ab-founder { position:relative; isolation:isolate; border-top:1px solid #0002; background:linear-gradient(90deg,#000 52%,transparent 52%), white var(--paper-dots) 0 0 / 24px 24px; overflow:hidden; }
 .ab-founder .ab-wrap {
   display:grid; grid-template-columns:40% 29% 31%; align-items:center;
   min-height:clamp(570px,52vw,740px); position:relative;
@@ -104,9 +104,9 @@
 .ab-bio h3 { font-size:var(--section-title-size); text-wrap:balance; }
 .ab-bio p { margin-top:1.1em; color:rgb(0 0 0 / 76%); }
 @media(max-width:960px) {
-  .ab-founder { background:white; }
+  .ab-founder { background:white var(--paper-dots) 0 0 / 24px 24px; }
   .ab-founder .ab-wrap { width:100%; display:grid; grid-template-columns:1fr; min-height:0; }
-  .ab-profile { position:relative; overflow:hidden; background:linear-gradient(90deg,#000 68%,white 68%); padding:10vw 0 10vw var(--site-gutter); min-height:70vw; display:flex; flex-direction:column; justify-content:center; }
+  .ab-profile { position:relative; overflow:hidden; background:linear-gradient(90deg,#000 68%,transparent 68%); padding:10vw 0 10vw var(--site-gutter); min-height:70vw; display:flex; flex-direction:column; justify-content:center; }
   .ab-profile h2 { font-size:min(var(--section-title-size),12vw); margin-bottom:4vw; }
   .ab-profile p:last-of-type { font-size:clamp(12px,2.5vw,18px); }
   .ab-founder img { width:auto; left:42%; transform:none; height:96%; max-width:63%; }

@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Web Development — Decode Digital</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=2">
+    <meta name="description"
+        content="Explore corporate websites, online stores, investor sites, landing pages, web apps and headless development by Decode Digital in Mumbai.">
+    <link rel="stylesheet" href="style.css?v=shared-type-1">
+<link rel="stylesheet" href="process-why.css?v=mobile-footer-37">
+<link rel="stylesheet" href="brand-finish.css?v=hero-hover-8">
+<link rel="stylesheet" href="entrance-motion.css?v=9">
+<link rel="stylesheet" href="call.css?v=1">
+<style>
+/* Keep the native pointer and let a separate dot follow its tip. */
+:root { --dd-dot: var(--brand-lime, #e5ff52); }
+:is(.pf-section, .pf-dialog, .di-section, .dx-why-track, #menu, .dd-book, .talk, .dx-process-card),
+:is(.white-services, .services-white, .why-white-header) header,
+.dd-footer :is(.dd-footer-pills, .dd-footer-socials) a:hover { --dd-dot: #000; }
+:is(.white-services, .services-white, .why-white-header) header .talk { --dd-dot: var(--brand-lime); }
+#dd-pointer-dot {
+  position: fixed; top: 0; left: 0; z-index: 10000;
+  width: 14px; height: 14px; border-radius: 50%;
+  transform: translate(-100%,-100%); pointer-events: none; user-select: none; will-change: transform;
+}
+@media (any-hover: hover) and (any-pointer: fine) {
+  body { cursor: default; }
+}
+</style>
+<link rel="stylesheet" href="about.css?v=9">
+<link rel="stylesheet" href="web-development.css?v=2">
+</head>
+<body>
+    <header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+                alt="Decode Digital"></a>
+        <div class="nav-right"><a class="talk" href="mailto:hello@decodedigital.com">LET’S TALK</a><button
+                id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
+    </header>
+    <nav id="menu" aria-label="Main navigation" hidden>
+        <div class="menu-drawer-top">
+            <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
+        </div>
+        <div class="menu-primary">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#portfolio">Work</a>
+            <div class="menu-services">
+                <button type="button" id="menu-services-toggle" class="menu-services-toggle" aria-expanded="false" aria-controls="menu-services-list">
+                    Services <span aria-hidden="true">＋</span>
+                </button>
+                <div class="menu-services-list" id="menu-services-list" hidden>
+                    <a href="#top" aria-current="page">Web Development</a>
+                    <a href="index.html#service-1">Digital Marketing</a>
+                    <a href="index.html#service-2">Automation &amp; AI</a>
+                    <a href="index.html#service-3">Website Care (AMC)</a>
+                    <a href="index.html#service-4">IPO Website Audit &amp; Revamp</a>
+                </div>
+            </div>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="menu-contact">
+            <span class="menu-contact-label">BUSINESS ENQUIRY</span>
+            <div><span>E.</span><a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a></div>
+            <div><span>P.</span><a href="tel:+919833263344">+91 9833263344</a></div>
+        </div>
+    </nav>
+<main>
+  <section class="hero ab-hero" id="top" aria-labelledby="page-title">
+    <h1 class="ab-wrap" id="page-title">Web <em>Development</em></h1>
+  </section>
+  <section class="ab-light wd-intro" aria-labelledby="approach">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6 2 12l6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>Our approach</p>
+      <h2 id="approach">We build websites around <span>what your business needs</span> and what your visitors <mark>came to do.</mark></h2>
+      <div class="wd-intro-row">
+        <svg class="wd-code" viewBox="0 0 240 120" aria-hidden="true"><path pathLength="1" d="M75 18 19 60l56 42M165 18l56 42-56 42M136 4l-32 112"/></svg>
+        <div><p>A customer looking for a product, an investor reading your results and a candidate exploring careers all need different things from your website.</p>
+          <p>Before we design a page, we map those journeys. Then we build a fast, search-friendly site that makes the next step clear and gives your team control over updates.</p>
+          <a class="wd-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="services" class="wd-services" data-fluid aria-labelledby="services-title">
+    <div class="wd-stage">
+      <div class="ab-wrap">
+        <div class="wd-head">
+          <h2 id="services-title">Services<em>.</em></h2>
+          <div class="wd-controls">
+            <output aria-live="polite">01 / 06</output>
+            <button type="button" aria-label="Previous service">↑</button>
+            <button type="button" aria-label="Next service">↓</button>
+          </div>
+        </div>
+        <div class="wd-browser">
+          <nav class="wd-index" aria-label="Web development services">
+            <button type="button" aria-controls="offering-0" aria-pressed="true">Corporate &amp; brand websites</button>
+            <button type="button" aria-controls="offering-1" aria-pressed="false">E-commerce websites</button>
+            <button type="button" aria-controls="offering-2" aria-pressed="false">Investor &amp; IPO websites</button>
+            <button type="button" aria-controls="offering-3" aria-pressed="false">Landing pages &amp; microsites</button>
+            <button type="button" aria-controls="offering-4" aria-pressed="false">Web apps &amp; portals</button>
+            <button type="button" aria-controls="offering-5" aria-pressed="false">Headless &amp; API front ends</button>
+          </nav>
+          <div class="wd-panels">
+            <article id="offering-0" class="wd-panel is-active" aria-labelledby="name-0">
+              <h3 id="name-0">Corporate &amp; brand websites</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">forma.example</text>
+                  <g class="wd-screen">
+                    <defs>
+                      <linearGradient id="dusk-0" x1="0" y1="0" x2="0" y2="1">
+                        <stop stop-color="#111" stop-opacity="1"/>
+                        <stop offset=".26" stop-color="#111" stop-opacity=".58"/>
+                        <stop offset=".55" stop-color="#090909" stop-opacity=".05"/>
+                        <stop offset="1" stop-color="#090909" stop-opacity=".72"/>
+                      </linearGradient>
+                    </defs>
+                    <g id="photo-0">
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="#131313"/>
+                                    <svg x="0" y="34" width="400" height="366" overflow="hidden">
+                                    <image href="assets/web-development/services.jpg" x="0" y="-17.0" width="1200" height="800"/>
+                                    </svg>
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="url(#dusk-0)"/>
+                                    </g>
+                    <text x="20" y="67" fill="#fff" font-size="19" font-weight="700" letter-spacing="-1">Forma</text>
+                                    <text x="253" y="66" fill="#fff" font-size="12" font-weight="400" letter-spacing="0">Projects</text>
+                                    <path d="M360 57h20m-20 6h20" fill="none" stroke="#fff" stroke-width="1.6"/>
+                                    <defs>
+                      <clipPath id="frost-0">
+                                    <rect x="18" y="196" width="311" height="185" rx="19"/>
+                                    </clipPath>
+                      <filter id="soft-0" color-interpolation-filters="sRGB">
+                                    <feGaussianBlur stdDeviation="9"/>
+                                    </filter>
+                      <linearGradient id="glass-0" x1="0" y1="0" x2="1" y2="1">
+                        <stop stop-color="#575757" stop-opacity=".64"/>
+                        <stop offset=".48" stop-color="#202020" stop-opacity=".8"/>
+                        <stop offset="1" stop-color="#121212" stop-opacity=".66"/>
+                      </linearGradient>
+                      <linearGradient id="edge-0" x1="0" y1="0" x2=".84" y2="1">
+                        <stop stop-color="white" stop-opacity=".62"/>
+                        <stop offset=".55" stop-color="white" stop-opacity=".08"/>
+                        <stop offset="1" stop-color="white" stop-opacity=".35"/>
+                      </linearGradient>
+                    </defs>
+                    <g clip-path="url(#frost-0)">
+                      <use href="#photo-0" filter="url(#soft-0)"/>
+                      <rect x="18" y="196" width="311" height="185" rx="19" fill="#000" opacity=".46"/>
+                    </g>
+                    <rect x="18" y="196" width="311" height="185" rx="19" fill="url(#glass-0)" stroke="url(#edge-0)"/>
+                    <text x="38" y="225" fill="#e5ff52" font-size="11.5" font-weight="600" letter-spacing="1">ARCHITECTURE STUDIO</text>
+                                    <text x="37" y="265" fill="white" font-size="38" font-weight="500" letter-spacing="-1.71">Spaces for</text>
+                                    <text x="37" y="301" fill="white" font-size="38" font-weight="500" letter-spacing="-1.71">modern life.</text>
+                                    <rect x="38" y="325" width="146" height="36" rx="18" fill="#e5ff52"/>
+                                    <text x="54" y="348" fill="#111" font-size="13" font-weight="600" letter-spacing="0">Our projects</text>
+                                    <path d="M159 347l9 -9m-9 0h9v9" fill="none" stroke="#111" stroke-width="1.5"/>
+                                    <text x="269" y="348" fill="#ccc" font-size="13" font-weight="400" letter-spacing="0">1 / 5</text>
+                                    <path d="M367 285v89" fill="none" stroke="#ffffff66" stroke-width="2"/>
+                                    <path d="M367 285v21" fill="none" stroke="#e5ff52" stroke-width="2.5"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Show prospective clients what you do, who you work with and why they can trust you. Give your team a simple way to keep case studies, people and news up to date.</p>
+                <ul><li>Brand storytelling</li><li>Content management</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="0">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+            <article id="offering-1" class="wd-panel" aria-labelledby="name-1">
+              <h3 id="name-1">E-commerce websites</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">objects.example</text>
+                  <g class="wd-screen">
+                    <defs>
+                      <linearGradient id="dusk-1" x1="0" y1="0" x2="0" y2="1">
+                        <stop stop-color="#111" stop-opacity="1"/>
+                        <stop offset=".26" stop-color="#111" stop-opacity=".15"/>
+                        <stop offset=".55" stop-color="#090909" stop-opacity=".05"/>
+                        <stop offset="1" stop-color="#090909" stop-opacity=".72"/>
+                      </linearGradient>
+                    </defs>
+                    <g id="photo-1">
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="#131313"/>
+                                    <svg x="0" y="34" width="400" height="313" overflow="hidden">
+                                    <image href="assets/web-development/services.jpg" x="-400" y="-86" width="1200" height="800"/>
+                                    </svg>
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="url(#dusk-1)"/>
+                                    </g>
+                    <text x="20" y="67" fill="#fff" font-size="19" font-weight="700" letter-spacing="-1">Objects</text>
+                                    <text x="253" y="66" fill="#fff" font-size="12" font-weight="400" letter-spacing="0">Shop</text>
+                                    <path d="M360 57h20m-20 6h20" fill="none" stroke="#fff" stroke-width="1.6"/>
+                                    <circle cx="355" cy="119" r="20" fill="#222"/>
+                                    <path d="M355 128c-4-4-11-8-10-14q4-8 10-1 6-7 10 1c1 6-6 10-10 14Z" fill="none" stroke="white" stroke-width="1.7"/>
+                                    <defs>
+                      <clipPath id="frost-1">
+                                    <rect x="16" y="250" width="368" height="133" rx="19"/>
+                                    </clipPath>
+                      <filter id="soft-1" color-interpolation-filters="sRGB">
+                                    <feGaussianBlur stdDeviation="9"/>
+                                    </filter>
+                      <linearGradient id="glass-1" x1="0" y1="0" x2="1" y2="1">
+                        <stop stop-color="#575757" stop-opacity=".64"/>
+                        <stop offset=".48" stop-color="#202020" stop-opacity=".8"/>
+                        <stop offset="1" stop-color="#121212" stop-opacity=".66"/>
+                      </linearGradient>
+                      <linearGradient id="edge-1" x1="0" y1="0" x2=".84" y2="1">
+                        <stop stop-color="white" stop-opacity=".62"/>
+                        <stop offset=".55" stop-color="white" stop-opacity=".08"/>
+                        <stop offset="1" stop-color="white" stop-opacity=".35"/>
+                      </linearGradient>
+                    </defs>
+                    <g clip-path="url(#frost-1)">
+                      <use href="#photo-1" filter="url(#soft-1)"/>
+                      <rect x="16" y="250" width="368" height="133" rx="19" fill="#000" opacity=".46"/>
+                    </g>
+                    <rect x="16" y="250" width="368" height="133" rx="19" fill="url(#glass-1)" stroke="url(#edge-1)"/>
+                    <text x="35" y="292" fill="white" font-size="29" font-weight="500" letter-spacing="-1.305">Studio set</text>
+                                    <text x="298" y="291" fill="white" font-size="18" font-weight="400" letter-spacing="0">₹2,490</text>
+                                    <path d="M36 307H364" fill="none" stroke="#ffffff44" stroke-width="1"/>
+                                    <circle cx="50" cy="344" r="14" fill="white"/>
+                                    <circle cx="50" cy="344" r="12" fill="#222"/>
+                                    <circle cx="50" cy="344" r="9" fill="#e5ff52"/>
+                                    <circle cx="83" cy="344" r="10" fill="#ccc"/>
+                                    <circle cx="116" cy="344" r="10" fill="#131313"/>
+                                    <rect x="195" y="324" width="170" height="40" rx="20" fill="#e5ff52"/>
+                                    <text x="214" y="349" fill="#111" font-size="15" font-weight="600" letter-spacing="0">Add to bag</text>
+                                    <path d="M332 344h13m-6.5 -6.5v13" fill="none" stroke="#111" stroke-width="2"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Make it easy to find a product, compare options and check out on any device. We build Shopify and WooCommerce stores that your team can manage day to day.</p>
+                <ul><li>Shopify</li><li>WooCommerce</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="1">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+            <article id="offering-2" class="wd-panel" aria-labelledby="name-2">
+              <h3 id="name-2">Investor &amp; IPO websites</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">vertex.example</text>
+                  <g class="wd-screen">
+                    <defs>
+                      <linearGradient id="dusk-2" x1="0" y1="0" x2="0" y2="1">
+                        <stop stop-color="#111" stop-opacity="1"/>
+                        <stop offset=".26" stop-color="#111" stop-opacity=".15"/>
+                        <stop offset=".55" stop-color="#090909" stop-opacity=".05"/>
+                        <stop offset="1" stop-color="#090909" stop-opacity=".72"/>
+                      </linearGradient>
+                    </defs>
+                    <g id="photo-2">
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="#131313"/>
+                                    <svg x="0" y="34" width="400" height="366" overflow="hidden">
+                                    <image href="assets/web-development/services.jpg" x="-800" y="-17.0" width="1200" height="800"/>
+                                    </svg>
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="url(#dusk-2)"/>
+                                    </g>
+                    <text x="20" y="67" fill="#fff" font-size="19" font-weight="700" letter-spacing="-1">Vertex</text>
+                                    <text x="253" y="66" fill="#fff" font-size="12" font-weight="400" letter-spacing="0">Company</text>
+                                    <path d="M360 57h20m-20 6h20" fill="none" stroke="#fff" stroke-width="1.6"/>
+                                    <text x="19" y="125" fill="white" font-size="35" font-weight="500" letter-spacing="-1.575">Investor</text>
+                                    <text x="19" y="161" fill="white" font-size="35" font-weight="500" letter-spacing="-1.575">relations</text>
+                                    <defs>
+                      <clipPath id="frost-2">
+                                    <rect x="15" y="220" width="370" height="163" rx="19"/>
+                                    </clipPath>
+                      <filter id="soft-2" color-interpolation-filters="sRGB">
+                                    <feGaussianBlur stdDeviation="9"/>
+                                    </filter>
+                      <linearGradient id="glass-2" x1="0" y1="0" x2="1" y2="1">
+                        <stop stop-color="#575757" stop-opacity=".64"/>
+                        <stop offset=".48" stop-color="#202020" stop-opacity=".8"/>
+                        <stop offset="1" stop-color="#121212" stop-opacity=".66"/>
+                      </linearGradient>
+                      <linearGradient id="edge-2" x1="0" y1="0" x2=".84" y2="1">
+                        <stop stop-color="white" stop-opacity=".62"/>
+                        <stop offset=".55" stop-color="white" stop-opacity=".08"/>
+                        <stop offset="1" stop-color="white" stop-opacity=".35"/>
+                      </linearGradient>
+                    </defs>
+                    <g clip-path="url(#frost-2)">
+                      <use href="#photo-2" filter="url(#soft-2)"/>
+                      <rect x="15" y="220" width="370" height="163" rx="19" fill="#000" opacity=".46"/>
+                    </g>
+                    <rect x="15" y="220" width="370" height="163" rx="19" fill="url(#glass-2)" stroke="url(#edge-2)"/>
+                    <text x="35" y="249" fill="#e5ff52" font-size="11.5" font-weight="600" letter-spacing="1">FINANCIAL DISCLOSURES</text>
+                                    <path d="M35 265H365" fill="none" stroke="#ffffff38" stroke-width="1"/>
+                                    <text x="36" y="290" fill="#fff" font-size="16" font-weight="400" letter-spacing="-0.42">Annual report</text>
+                                    <text x="286" y="289" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">PDF</text>
+                                    <path d="M351 276v12m-5-5 5 5 5-5m-13 9h16" fill="none" stroke="#e5ff52" stroke-width="1.7"/>
+                                    <path d="M35 304H365" fill="none" stroke="#ffffff38" stroke-width="1"/>
+                                    <text x="36" y="329" fill="#fff" font-size="16" font-weight="400" letter-spacing="-0.42">Quarterly results</text>
+                                    <text x="286" y="328" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">PDF</text>
+                                    <path d="M351 315v12m-5-5 5 5 5-5m-13 9h16" fill="none" stroke="#e5ff52" stroke-width="1.7"/>
+                                    <path d="M35 343H365" fill="none" stroke="#ffffff38" stroke-width="1"/>
+                                    <text x="36" y="368" fill="#fff" font-size="16" font-weight="400" letter-spacing="-0.42">IPO prospectus</text>
+                                    <text x="286" y="367" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">PDF</text>
+                                    <path d="M351 354v12m-5-5 5 5 5-5m-13 9h16" fill="none" stroke="#e5ff52" stroke-width="1.7"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Put disclosures, financial results and governance documents where investors can find them. We organise content for companies preparing to list and those already on the market.</p>
+                <ul><li>Investor relations</li><li>IPO readiness</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="2">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+            <article id="offering-3" class="wd-panel" aria-labelledby="name-3">
+              <h3 id="name-3">Landing pages &amp; microsites</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">orbit.example</text>
+                  <g class="wd-screen">
+                    <defs>
+                      <linearGradient id="dusk-3" x1="0" y1="0" x2="0" y2="1">
+                        <stop stop-color="#111" stop-opacity="1"/>
+                      <stop offset=".11" stop-color="#131313"/>
+                        <stop offset=".26" stop-color="#111" stop-opacity=".58"/>
+                        <stop offset=".55" stop-color="#090909" stop-opacity=".05"/>
+                        <stop offset="1" stop-color="#090909" stop-opacity=".72"/>
+                      </linearGradient>
+                    </defs>
+                    <g id="photo-3">
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="#131313"/>
+                                    <svg x="94" y="74" width="332" height="326" overflow="hidden">
+                                    <image href="assets/web-development/services.jpg" x="0" y="-335.0" width="996" height="664"/>
+                                    </svg>
+                                    <linearGradient id="phone-shade">
+                            <stop stop-color="#131313"/>
+                                    <stop offset=".31" stop-color="#131313"/>
+                            <stop offset=".55" stop-color="#131313" stop-opacity="0"/>
+                          </linearGradient>
+                                    <rect x="0" y="74" width="400" height="326" rx="0" fill="url(#phone-shade)"/>
+                                    <rect x="0" y="34" width="400" height="366" rx="0" fill="url(#dusk-3)"/>
+                                    </g>
+                    <text x="20" y="67" fill="#fff" font-size="19" font-weight="700" letter-spacing="-1">Orbit</text>
+                                    <text x="253" y="66" fill="#fff" font-size="12" font-weight="400" letter-spacing="0">Overview</text>
+                                    <path d="M360 57h20m-20 6h20" fill="none" stroke="#fff" stroke-width="1.6"/>
+                                    <defs>
+                      <clipPath id="frost-3">
+                                    <rect x="16" y="136" width="195" height="205" rx="19"/>
+                                    </clipPath>
+                      <filter id="soft-3" color-interpolation-filters="sRGB">
+                                    <feGaussianBlur stdDeviation="9"/>
+                                    </filter>
+                      <linearGradient id="glass-3" x1="0" y1="0" x2="1" y2="1">
+                        <stop stop-color="#575757" stop-opacity=".64"/>
+                        <stop offset=".48" stop-color="#202020" stop-opacity=".8"/>
+                        <stop offset="1" stop-color="#121212" stop-opacity=".66"/>
+                      </linearGradient>
+                      <linearGradient id="edge-3" x1="0" y1="0" x2=".84" y2="1">
+                        <stop stop-color="white" stop-opacity=".62"/>
+                        <stop offset=".55" stop-color="white" stop-opacity=".08"/>
+                        <stop offset="1" stop-color="white" stop-opacity=".35"/>
+                      </linearGradient>
+                    </defs>
+                    <g clip-path="url(#frost-3)">
+                      <use href="#photo-3" filter="url(#soft-3)"/>
+                      <rect x="16" y="136" width="195" height="205" rx="19" fill="#000" opacity=".46"/>
+                    </g>
+                    <rect x="16" y="136" width="195" height="205" rx="19" fill="url(#glass-3)" stroke="url(#edge-3)"/>
+                    <text x="34" y="166" fill="#e5ff52" font-size="11.5" font-weight="600" letter-spacing="1">NEW RELEASE</text>
+                                    <text x="33" y="210" fill="white" font-size="38" font-weight="500" letter-spacing="-1.71">Meet</text>
+                                    <text x="33" y="247" fill="white" font-size="34" font-weight="500" letter-spacing="-1.53">Orbit One.</text>
+                                    <rect x="34" y="279" width="145" height="36" rx="18" fill="#e5ff52"/>
+                                    <text x="50" y="302" fill="#111" font-size="13" font-weight="600" letter-spacing="0">Pre-order</text>
+                                    <path d="M154 301l9 -9m-9 0h9v9" fill="none" stroke="#111" stroke-width="1.5"/>
+                                    <circle cx="34" cy="372" r="3" fill="#e5ff52"/>
+                                    <circle cx="46" cy="372" r="3" fill="#777"/>
+                                    <circle cx="58" cy="372" r="3" fill="#777"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Give a product launch, campaign or event a focused destination. We bring the message, creative and enquiry form together so visitors know what to do next.</p>
+                <ul><li>Campaigns</li><li>Lead generation</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="3">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+            <article id="offering-4" class="wd-panel" aria-labelledby="name-4">
+              <h3 id="name-4">Web apps &amp; portals</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">app.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Workspace</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Overview</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Last 30 days</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Active users</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">2,468</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">New orders</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">584</text></g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Give customers and staff a single place to get work done. We build dashboards and portals around the tasks, permissions and systems your teams already use.</p>
+                <ul><li>Dashboards</li><li>Custom workflows</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="4">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+            <article id="offering-5" class="wd-panel" aria-labelledby="name-5">
+              <h3 id="name-5">Headless &amp; API front ends</h3>
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">api.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#161616"/><rect x="20" y="56" width="360" height="158" rx="10" fill="#242424"/><text x="38" y="86" fill="#e5ff52" font-size="15" font-weight="600" letter-spacing="0">GET</text><text x="82" y="86" fill="white" font-size="15" font-weight="400" letter-spacing="0">/api/products/01</text><text x="316" y="86" fill="#e5ff52" font-size="13" font-weight="400" letter-spacing="0">200 OK</text><path d="M20 103H380" fill="none" stroke="#444" stroke-width="1"/><g font-family="monospace"><text x="40" y="126" fill="#ccc" font-size="16" font-weight="400" letter-spacing="0">{</text><text x="58" y="151" fill="white" font-size="16" font-weight="400" letter-spacing="0">"title": "Studio set",</text><text x="58" y="175" fill="#e5ff52" font-size="16" font-weight="400" letter-spacing="0">"price": 2490</text><text x="40" y="196" fill="#ccc" font-size="16" font-weight="400" letter-spacing="0">}</text></g><path d="M200 214v33m-7 -7 7 7 7-7" fill="none" stroke="#e5ff52" stroke-width="2"/><rect x="20" y="257" width="360" height="123" rx="9" fill="#fff"/><svg x="30" y="267" width="103" height="103" overflow="hidden"><image href="assets/web-development/services.jpg" x="-103" y="0.0" width="309" height="206"/></svg><text x="151" y="288" fill="#555" font-size="11" font-weight="600" letter-spacing="0.4">STOREFRONT</text><text x="150" y="321" fill="#111" font-size="24" font-weight="600" letter-spacing="-1">Studio set</text><text x="151" y="352" fill="#111" font-size="17" font-weight="400" letter-spacing="0">₹2,490</text><circle cx="342" cy="318" r="19" fill="#e5ff52"/><path d="M334 318h16m-8-8v16" fill="none" stroke="#111" stroke-width="2"/></g>
+                </svg>
+              </div>
+              <div class="wd-info">
+                <p>Connect a fast, custom interface to your existing CMS or backend. Your editors can publish once and reuse content across sites, apps and other digital channels.</p>
+                <ul><li>Headless CMS</li><li>API integration</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="5">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wd-build" data-fluid aria-labelledby="build-title">
+    <div class="ab-wrap">
+      <div class="wd-build-head">
+        <h2 id="build-title">How we build<em>.</em></h2>
+        <p>We choose tools your team can use, whether you’re moving to a new platform, publishing in several languages or connecting a custom app.</p>
+      </div>
+      <div class="wd-cards">
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-0" style="--tile:0%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 12 3l8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>CMS &amp; commerce</span>
+              <strong>Built to manage.</strong><span class="wd-summary">Publish a story, edit a page or update a product without waiting for a developer.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-0" aria-hidden="true">
+              <span class="wd-card-label">01 / CMS &amp; commerce</span>
+              <span class="wd-detail"><span><strong>WordPress + Elementor</strong>Edit pages and publish content in-house.</span><span><strong>Shopify</strong>Manage products, orders and online sales.</span><span><strong>ACF content models</strong>Update structured fields while keeping layouts intact.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-1" style="--tile:50%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M15 3 9 21"/></svg>Custom development</span>
+              <strong>Built to fit.</strong><span class="wd-summary">Bring your tools and workflows together in a site that works the way your team does.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-1" aria-hidden="true">
+              <span class="wd-card-label">02 / Custom development</span>
+              <span class="wd-detail"><span><strong>PHP, CodeIgniter &amp; Laravel</strong>Build custom backend logic around your business.</span><span><strong>React &amp; Node.js</strong>Create interactive tools and web applications.</span><span><strong>APIs &amp; integrations</strong>Keep data in sync across your platforms.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-2" style="--tile:100%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6c0 5 6 9 9 10 3-1 9-5 9-10V6zM8 12l3 3 5-6"/></svg>Performance &amp; standards</span>
+              <strong>Built to last.</strong><span class="wd-summary">Give people a fast, accessible experience and keep your website easier to maintain.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-2" aria-hidden="true">
+              <span class="wd-card-label">03 / Performance &amp; standards</span>
+              <span class="wd-detail"><span><strong>Core Web Vitals &amp; SEO</strong>Optimise loading, page structure and search markup.</span><span><strong>WCAG accessibility</strong>Check contrast, keyboard use and screen reader support.</span><span><strong>Speed &amp; security</strong>Tune performance and protect the site as it grows.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="ab-light wd-proposal" id="proposal" aria-labelledby="proposal-title">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg>Start a project</p>
+      <h2 id="proposal-title">What are we building?</h2>
+      <div class="wd-request">
+        <label for="project-type">I need</label>
+        <div class="wd-picker">
+          <select id="project-type">
+            <option>a corporate website</option>
+            <option>an online store</option>
+            <option>an investor or IPO website</option>
+            <option>a landing page</option>
+            <option>a web application</option>
+            <option>a headless website</option>
+            <option>a website redesign</option>
+            <option>a website audit</option>
+          </select>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8"/></svg>
+        </div>
+        <a class="wd-quote" target="_blank" rel="noopener noreferrer" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20need%20a%20corporate%20website.%20Could%20you%20send%20me%20a%20proposal%3F">Request a proposal <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
+   <div class="dd-footer-top">
+    <div class="dd-footer-intro">
+     <p class="dd-footer-eyebrow">DECODE DIGITAL</p>
+     <h2 class="dd-footer-title" id="dd-footer-title">Helping<br>businesses<br>scale &amp; grow.</h2>
+     <nav class="dd-footer-socials" aria-label="Social links">
+      <a href="https://www.linkedin.com/company/decodedigitalagency/?originalSubdomain=in" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="3"/><path d="M6.5 8.5v5M6.5 6.25v.01M10 13.5v-5M10 10.5c0-2.6 3.5-2.6 3.5 0v3"/></svg></a>
+      <a href="https://api.whatsapp.com/send/?phone=919833263344&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.7 9.6a6.7 6.7 0 0 1-9.9 5.9L3 16.5l1-3.5a6.7 6.7 0 1 1 12.7-3.4Z"/><path d="M7.2 7.1c.3-.6.7-.5 1-.2l.8 1.4c.2.3 0 .6-.3.9l-.4.4c.5 1 1.3 1.8 2.4 2.3l.4-.5c.2-.3.5-.4.8-.2l1.3.7c.4.2.5.6.2 1-.4.6-1.1.8-1.8.6-2.2-.7-4.3-2.7-4.8-4.8-.2-.6 0-1.2.4-1.6Z"/></svg></a>
+      <a href="https://www.facebook.com/decodedigitalcom/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11.5 17v-6h2l.3-2.4h-2.3V7.1c0-.7.2-1.2 1.2-1.2H14V3.8c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.6H7v2.4h1.9v6"/></svg></a>
+      <a href="https://www.instagram.com/decode.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="4"/><circle cx="10" cy="10" r="3.3"/><circle cx="14.7" cy="5.6" r=".7" class="dd-footer-icon-dot"/></svg></a>
+     </nav>
+    </div>
+    <nav class="dd-footer-quicklinks" aria-label="Quick links">
+     <h3>Quick links</h3>
+     <div class="dd-footer-pills">
+      <div class="dd-footer-pill-row dd-footer-main-links">
+       <a href="index.html#home">Home</a>
+       <a href="about.html">About</a>
+       <a href="index.html#portfolio">Our Work</a>
+       <a href="mailto:hello@decodedigital.com">Contact</a>
+      </div>
+      <div class="dd-footer-pill-row dd-footer-service-links">
+       <a href="web-development.html">Web Development</a>
+       <a href="https://new.decode.digital/digital-marketing/">Digital Marketing</a>
+       <a href="https://new.decode.digital/automation-and-ai/">Automation &amp; AI</a>
+       <a href="https://new.decode.digital/website-care-and-amc/">Website Care (AMC)</a>
+       <a href="https://new.decode.digital/ipo-website-audits-revamp/">IPO Audits &amp; Revamp</a>
+      </div>
+     </div>
+    </nav>
+    <div class="dd-footer-contact">
+     <h3>Contact</h3>
+     <a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a>
+     <a href="tel:+919833263344">+91 9833263344</a>
+    </div>
+   </div>
+   <a class="dd-footer-wordmark" href="index.html#home" aria-label="Decode Digital home">
+    <span class="dd-footer-wordmark-track" aria-hidden="true">
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+    </span>
+   </a>
+   <div class="dd-footer-bottom">
+    <span>© DECODE DIGITAL · SINCE 2018</span>
+    <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+   </div>
+  </footer>
+    </main>
+<script src="web-development.js?v=2"></script>
+<script src="cursor-fluid.js?v=wd-scroll-1"></script>
+<script>
+(() => {
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (forced-colors: none)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const dot = document.createElement('div');
+  dot.id = 'dd-pointer-dot';
+  dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = true;
+  document.body.append(dot);
+
+  let x, y, targetX, targetY, frame = 0, last = 0;
+  function hide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    dot.hidden = true;
+  }
+  function update(now) {
+    frame = 0;
+    const dt = Math.min(64, now - last);
+    last = now;
+    const follow = reduce.matches ? 1 : 1 - Math.exp(-dt / 65);
+    x += (targetX - x) * follow;
+    y += (targetY - y) * follow;
+    if (Math.hypot(targetX - x, targetY - y) < .25) {
+      x = targetX;
+      y = targetY;
+    } else {
+      frame = requestAnimationFrame(update);
+    }
+    const under = document.elementFromPoint(x, y);
+    if (!under) return hide();
+    const layer = under.closest('dialog[open]') || document.body;
+    if (dot.parentNode !== layer) layer.append(dot);
+    dot.style.backgroundColor = getComputedStyle(under).getPropertyValue('--dd-dot');
+    dot.style.transform = 'translate3d(' + (x - 7) + 'px,' + (y - 7) + 'px,0)';
+  }
+  function schedule() {
+    if (frame || dot.hidden) return;
+    last = performance.now();
+    frame = requestAnimationFrame(update);
+  }
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || !enabled.matches) return hide();
+    targetX = e.clientX;
+    targetY = e.clientY;
+    if (dot.hidden) {
+      x = targetX;
+      y = targetY;
+      dot.hidden = false;
+    }
+    schedule();
+  }, {passive:true});
+  addEventListener('scroll', schedule, {passive:true, capture:true});
+  addEventListener('pointerout', e => { if (!e.relatedTarget) hide(); });
+  addEventListener('blur', hide);
+  addEventListener('pointercancel', hide);
+  document.addEventListener('visibilitychange', hide);
+  document.addEventListener('close', hide, true);
+  enabled.addEventListener('change', hide);
+})();
+</script>
+</body>
+
+</html>

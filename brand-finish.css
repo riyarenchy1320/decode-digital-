@@ -2,9 +2,17 @@
 :root{--brand-font:Arial,Helvetica,sans-serif;--brand-lime:#e5ff52}
 body,button,input,textarea,select,h1,h2,h3,h4,h5,h6,p,a,span,li,small,strong{font-family:var(--brand-font)!important}
 /* Subtle texture belongs to each surface, behind its text and artwork. */
-.hero,.about,.marquee-section,.services-title-stage,.dd-sticky,.pf-stage,.di-section,.dp-stage,.dx-process-stage,.dx-why-panel,.dx-why-reveal,#menu{background-image:radial-gradient(circle,var(--surface-dot,rgba(16,18,12,.06)) .7px,transparent 1px)!important;background-size:24px 24px}
-.hero,.about,.marquee-section,.dx-process-stage,.dx-why-panel,.dx-why-reveal,#menu{--surface-dot:rgba(235,242,219,.065)}
-.di-section{--surface-dot:rgba(18,23,8,.085)}
+.hero,.about,.marquee-section,.services-title-stage,.dd-sticky,.dx-process-stage,.dx-why-reveal,#menu{background-image:radial-gradient(circle,var(--surface-dot,rgba(16,18,12,.06)) .7px,transparent 1px)!important;background-size:24px 24px}
+.hero,.about,.marquee-section,.dx-process-stage,.dx-why-reveal,#menu{--surface-dot:rgba(235,242,219,.065)}
+/* Match the white Web Development sections on each visible surface. */
+:root { --paper-dots:radial-gradient(circle,rgba(16,18,12,.06) .7px,transparent 1px); }
+.pf-stage,.di-stage,.dp-stage,.dx-why-panel,.ab-story,.ab-values,.ab-highlights {
+  background-image:var(--paper-dots)!important;
+  background-size:24px 24px!important;
+}
+@media (pointer:fine) {
+  .ab-story,.ab-values,.ab-highlights { background-attachment:fixed; }
+}
 .dx-dotfield{display:none}
 .dx-why-intro .dx-why-copy{top:35%}
 .dx-why-intro h3{font-size:clamp(40px,6.5vw,108px);letter-spacing:-.06em}
