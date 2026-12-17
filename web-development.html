@@ -33,8 +33,20 @@
 </style>
 <link rel="stylesheet" href="about.css?v=9">
 <link rel="stylesheet" href="web-development.css?v=8">
+<link rel="stylesheet" href="about-hero.css?v=2">
+<style>
+  /* Reuse the About hero without the former vertical heading drift. */
+  #top.inside-about h1 { translate: none; text-align: center; margin: 0; }
+  @media (max-width: 760px) {
+    #top.inside-about h1 { font-size: clamp(38px, 10vw, 76px); white-space: normal; padding-inline: 20px; }
+  }
+  @media (max-width: 560px) {
+    #top.inside-about h1 span, #top.inside-about h1 em { display: block; }
+  }
+</style>
+<script defer src="about-hero.js?v=2"></script>
 </head>
-<body>
+<body class="at-about-hero">
     <header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
                 alt="Decode Digital"></a>
         <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
@@ -79,8 +91,9 @@
         </div>
     </nav>
 <main>
-  <section class="hero ab-hero" id="top" aria-labelledby="page-title">
-    <h1 class="ab-wrap" id="page-title">Web <em>Development</em></h1>
+  <section class="inside-about ab-hero" id="top" aria-labelledby="page-title">
+    <canvas aria-hidden="true"></canvas>
+    <h1 id="page-title"><span>Web</span> <em>Development</em></h1>
   </section>
   <section class="ab-light wd-intro" aria-labelledby="approach">
     <div class="ab-wrap">
