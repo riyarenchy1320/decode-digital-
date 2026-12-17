@@ -44,31 +44,9 @@
   }
 </style>
 <script defer src="about-hero.js?v=2"></script>
-<style>
-#top.inside-about h1{max-width:94%;font-size:clamp(46px,7.4vw,104px)}
-#top.inside-about.is-long h1{font-size:clamp(38px,5.9vw,90px)}
-@media(max-width:760px){#top.inside-about h1,#top.inside-about.is-long h1{font-size:clamp(36px,8vw,68px);white-space:normal}}
-.svc-intro{padding:clamp(70px,8vw,130px) 0}.svc-intro h2{max-width:1050px}
-.svc-intro .svc-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,6vw,96px);margin-top:40px;max-width:950px}
-.svc-services{background:#000;color:white;padding:clamp(70px,8vw,130px) 0;--dd-dot:var(--brand-lime)}
-.svc-services h2,.svc-capabilities h2,.svc-process h2,.svc-cta h2{font:400 var(--section-title-size)/1.04 var(--brand-font);letter-spacing:-.055em;margin:0}
-.svc-service-grid{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px);margin-top:46px}
-.svc-tabs{display:flex;flex-direction:column;border-top:1px solid #ffffff40}
-.svc-tabs button{font:inherit;font-size:clamp(16px,2vw,23px);color:#a6a6a6;background:none;text-align:left;border:0;border-bottom:1px solid #ffffff40;padding:20px 10px;cursor:pointer;display:flex;gap:12px;justify-content:space-between;align-items:center}
-.svc-tabs button[aria-selected=true]{color:var(--brand-lime)}.svc-tabs button[aria-selected=true] span{transform:rotate(45deg)}
-.svc-panel{min-height:300px;display:flex;flex-direction:column;justify-content:center;border:1px solid #ffffff35;border-radius:22px;padding:clamp(24px,4vw,58px);background:#101010}
-.svc-panel[hidden]{display:none}.svc-panel h3{font:400 clamp(29px,4vw,54px)/1.05 var(--brand-font);letter-spacing:-.05em;margin:0 0 20px}.svc-panel p{font-size:var(--body-copy-size);line-height:1.6;color:#ccc;margin:0 0 18px}
-.svc-panel ul{margin:0 0 22px;padding-left:20px;color:#ddd;line-height:1.7}.svc-panel li::marker{color:var(--brand-lime)}
-.svc-link{display:inline-flex;gap:12px;align-items:center;width:fit-content;color:var(--brand-lime);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px;line-height:1.35}
-.svc-capabilities{padding:clamp(70px,8vw,130px) 0;background:#000;color:#fff}
-.svc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:42px}
-.svc-card{min-height:260px;padding:clamp(24px,3vw,42px);border:1px solid #393939;border-radius:20px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;transition:background .3s,color .3s;background:#121212}
-.svc-card:hover,.svc-card:focus-within{background:var(--brand-lime);color:#000}.svc-card h3{font:400 clamp(26px,3vw,42px)/1.04 var(--brand-font);letter-spacing:-.05em;margin:0}.svc-card p{font-size:var(--body-copy-size);line-height:1.5;margin:0}.svc-card small{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
-.svc-process{padding:clamp(70px,8vw,130px) 0}.svc-steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.svc-steps li{border-top:2px solid #000;padding-top:22px}.svc-steps strong{font-weight:400;font-size:clamp(23px,2.5vw,36px);letter-spacing:-.04em}.svc-steps p{margin-top:13px!important}
-.svc-cta{padding:clamp(70px,8vw,130px) 0;text-align:center;background:#111;color:#fff;--dd-dot:var(--brand-lime)}.svc-cta h2{max-width:900px;margin:0 auto 28px}.svc-cta .svc-cta-btn{display:inline-flex;align-items:center;gap:30px;background:var(--brand-lime);border:1px solid var(--brand-lime);color:#000;padding:16px 26px;border-radius:60px;text-decoration:none;font-size:16px}.svc-cta .svc-cta-btn:hover{background:#fff;color:#000}
-@media(max-width:760px){.svc-intro .svc-copy,.svc-service-grid,.svc-cards{grid-template-columns:1fr}.svc-steps{grid-template-columns:1fr 1fr;gap:28px 18px}.svc-panel{min-height:0}.svc-card{min-height:190px}.svc-tabs button{padding:14px 4px}.svc-service-grid{margin-top:28px}}@media(max-width:370px){.svc-steps{grid-template-columns:1fr}}
-</style></head>
-<body class="at-about-hero"><header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+</head>
+<body class="at-about-hero">
+    <header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
                 alt="Decode Digital"></a>
         <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
                 id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
@@ -111,7 +89,211 @@
             </div>
         </div>
     </nav>
-<main><section class="inside-about" id="top" aria-labelledby="page-title"><canvas aria-hidden="true"></canvas><h1 id="page-title"><span>Digital</span> <em>Marketing</em></h1></section><section class="ab-light svc-intro" aria-labelledby="approach"><div class="ab-wrap"><p class="ab-label">Our approach</p><h2 id="approach">Visibility that compounds, not campaigns that expire.</h2><div class="svc-copy"><p>Marketing budgets get wasted when search, social and paid media are managed separately. We bring every channel together under one strategy and one shared content calendar.</p><p>Connected reporting means every campaign supports the next, building more consistent visibility over time.</p></div></div></section><section class="svc-services" id="services" aria-labelledby="service-heading"><div class="ab-wrap"><p class="ab-label">What we do</p><h2 id="service-heading">Digital Marketing services.</h2><div class="svc-service-grid"><div class="svc-tabs" role="tablist" aria-label="Service offerings"><button type="button" role="tab" id="tab-0" aria-controls="detail-0" aria-selected="true" tabindex="0">SEO <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-1" aria-controls="detail-1" aria-selected="false" tabindex="-1">GEO <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-2" aria-controls="detail-2" aria-selected="false" tabindex="-1">Social Media <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-3" aria-controls="detail-3" aria-selected="false" tabindex="-1">Paid Advertising <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-4" aria-controls="detail-4" aria-selected="false" tabindex="-1">Content <span aria-hidden="true">↗</span></button></div><div><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-0" aria-labelledby="tab-0"><h3>SEO</h3><p>Technical audits, on-page fixes, internal linking, keyword mapping and local search.</p><ul><li>Schema and Google Business Profile optimisation</li><li>Content strategy and digital PR</li><li>Monthly performance reporting</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-1" aria-labelledby="tab-1" hidden><h3>GEO</h3><p>Improve how your brand appears in AI-powered search and discovery.</p><ul><li>AI visibility audits across answer engines</li><li>Entity consistency and structured content</li><li>Authority signals and AI mention tracking</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-2" aria-labelledby="tab-2" hidden><h3>Social Media</h3><p>Create consistent, relevant content across the platforms your audience uses.</p><ul><li>Profile optimisation and content calendars</li><li>Reels, carousels and short-form video</li><li>Community and founder-led content</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-3" aria-labelledby="tab-3" hidden><h3>Paid Advertising</h3><p>Connect campaigns to clear business objectives and measurable conversions.</p><ul><li>Google, Meta and LinkedIn campaigns</li><li>Remarketing and funnel optimisation</li><li>GA4, GTM and conversion tracking</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-4" aria-labelledby="tab-4" hidden><h3>Content</h3><p>Develop useful copy around customer needs and business goals.</p><ul><li>Website, landing page and product copy</li><li>Blogs, thought leadership and case studies</li><li>Email and newsletter content</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article></div></div></div></section><section class="svc-capabilities" aria-labelledby="capabilities"><div class="ab-wrap"><p class="ab-label">How we work</p><h2 id="capabilities">Built around your business.</h2><div class="svc-cards"><article class="svc-card"><small>Search &amp; visibility</small><h3>Built to be found.</h3><p>SEO, GEO, audience intent and authority signals.</p></article><article class="svc-card"><small>Content &amp; social</small><h3>Built to stay relevant.</h3><p>Content planning, creative, community and advocacy.</p></article><article class="svc-card"><small>Paid &amp; performance</small><h3>Built to convert.</h3><p>Campaign management, tracking and continuous optimisation.</p></article></div></div></section><section class="ab-light svc-process" aria-labelledby="process-title"><div class="ab-wrap"><p class="ab-label">Our process</p><h2 id="process-title">From discovery to delivery.</h2><ol class="svc-steps"><li><strong>Audit</strong><p>Review channels, tracking, audience and existing content.</p></li><li><strong>Plan</strong><p>Agree growth goals, priorities and a connected content calendar.</p></li><li><strong>Launch</strong><p>Execute across search, social, paid media and content.</p></li><li><strong>Optimise</strong><p>Review performance and improve campaigns through regular reporting.</p></li></ol></div></section><section class="svc-cta" id="proposal" aria-labelledby="proposal-title"><div class="ab-wrap"><h2 id="proposal-title">Request a growth plan.</h2><a class="svc-cta-btn" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20would%20like%20a%20digital%20marketing%20growth%20plan." target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a></div></section><footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
+<main>
+  <section class="inside-about ab-hero" id="top" aria-labelledby="page-title">
+    <canvas aria-hidden="true"></canvas>
+    <h1 id="page-title"><span>Digital</span> <em>Marketing</em></h1>
+  </section>
+  <section class="ab-light wd-intro" aria-labelledby="approach">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6 2 12l6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>Our approach</p>
+      <h2 id="approach">Visibility that compounds, <span>not campaigns</span> <mark>that expire.</mark></h2>
+      <div class="wd-intro-row">
+        <svg class="wd-code" viewBox="0 0 240 120" aria-hidden="true"><path pathLength="1" d="M75 18 19 60l56 42M165 18l56 42-56 42M136 4l-32 112"/></svg>
+        <div><p>Marketing budgets get wasted when search, social and paid media are managed separately. We bring every channel together under one strategy and one shared content calendar.</p>
+          <p>Connected reporting means every campaign supports the next, building more consistent visibility over time.</p>
+          <a class="wd-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="services" class="wd-services" data-fluid aria-labelledby="services-title">
+    <div class="wd-stage">
+      <div class="ab-wrap">
+        <div class="wd-head">
+          <h2 id="services-title">What we do<em>.</em></h2>
+          <div class="wd-controls">
+            <output aria-live="polite">01 / 05</output>
+            <button type="button" aria-label="Previous service">↑</button>
+            <button type="button" aria-label="Next service">↓</button>
+          </div>
+        </div>
+        <div class="wd-browser">
+          <nav class="wd-index" aria-label="Digital Marketing services">
+            <button type="button" aria-controls="offering-0" aria-pressed="true">SEO</button>
+            <button type="button" aria-controls="offering-1" aria-pressed="false">GEO</button>
+            <button type="button" aria-controls="offering-2" aria-pressed="false">Social Media</button>
+            <button type="button" aria-controls="offering-3" aria-pressed="false">Paid Advertising</button>
+            <button type="button" aria-controls="offering-4" aria-pressed="false">Content</button>
+          </nav>
+          <div class="wd-panels">
+<article id="offering-0" class="wd-panel is-active" aria-labelledby="name-0">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Search visibility</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">SEO audit</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-0" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-0)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Keywords</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Pages</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-0">SEO</h3>
+              <div class="wd-info">
+                <p>Technical audits, on-page fixes, internal linking, keyword mapping and local search.</p>
+                <ul><li>Schema and Google Business Profile optimisation</li><li>Content strategy and digital PR</li><li>Monthly performance reporting</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="0">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-1" class="wd-panel" aria-labelledby="name-1">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">AI discovery</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">GEO review</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-1" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-1)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Entities</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Citations</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-1">GEO</h3>
+              <div class="wd-info">
+                <p>Improve how your brand appears in AI-powered search and discovery.</p>
+                <ul><li>AI visibility audits across answer engines</li><li>Entity consistency and structured content</li><li>Authority signals and AI mention tracking</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="1">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-2" class="wd-panel" aria-labelledby="name-2">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Social studio</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Content plan</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-2" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-2)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Posts</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Channels</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-2">Social Media</h3>
+              <div class="wd-info">
+                <p>Create consistent, relevant content across the platforms your audience uses.</p>
+                <ul><li>Profile optimisation and content calendars</li><li>Reels, carousels and short-form video</li><li>Community and founder-led content</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="2">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-3" class="wd-panel" aria-labelledby="name-3">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Paid campaigns</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Performance</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-3" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-3)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Campaigns</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Conversions</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-3">Paid Advertising</h3>
+              <div class="wd-info">
+                <p>Connect campaigns to clear business objectives and measurable conversions.</p>
+                <ul><li>Google, Meta and LinkedIn campaigns</li><li>Remarketing and funnel optimisation</li><li>GA4, GTM and conversion tracking</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="3">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-4" class="wd-panel" aria-labelledby="name-4">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Content calendar</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Publishing</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-4" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-4)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Articles</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Topics</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-4">Content</h3>
+              <div class="wd-info">
+                <p>Develop useful copy around customer needs and business goals.</p>
+                <ul><li>Website, landing page and product copy</li><li>Blogs, thought leadership and case studies</li><li>Email and newsletter content</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="4">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wd-build" data-fluid aria-labelledby="build-title">
+    <div class="ab-wrap">
+      <div class="wd-build-head">
+        <h2 id="build-title">How we build<em>.</em></h2>
+        <p>We connect search, content, social and paid media so every channel supports the same growth goals.</p>
+      </div>
+      <div class="wd-cards">
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-0" style="--tile:0%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 12 3l8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Search &amp; visibility</span>
+              <strong>Built to be found.</strong><span class="wd-summary">SEO, GEO, audience intent and authority signals.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-0" aria-hidden="true">
+              <span class="wd-card-label">01 / Search &amp; visibility</span>
+              <span class="wd-detail"><span><strong>SEO + GEO</strong>Search and AI visibility built together.</span><span><strong>Intent &amp; content</strong>Align keywords, topics and content with audience demand.</span><span><strong>Authority signals</strong>Structured data, citations and brand consistency.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-1" style="--tile:50%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M15 3 9 21"/></svg>Content &amp; social</span>
+              <strong>Built to stay relevant.</strong><span class="wd-summary">Content planning, creative, community and advocacy.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-1" aria-hidden="true">
+              <span class="wd-card-label">02 / Content &amp; social</span>
+              <span class="wd-detail"><span><strong>Content strategy</strong>Plan themes, calendars and publishing priorities.</span><span><strong>Social &amp; creative</strong>Create posts, carousels, reels and short-form content.</span><span><strong>Community &amp; advocacy</strong>Build engagement and founder-led content.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-2" style="--tile:100%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6c0 5 6 9 9 10 3-1 9-5 9-10V6zM8 12l3 3 5-6"/></svg>Paid &amp; performance</span>
+              <strong>Built to convert.</strong><span class="wd-summary">Campaign management, tracking and continuous optimisation.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-2" aria-hidden="true">
+              <span class="wd-card-label">03 / Paid &amp; performance</span>
+              <span class="wd-detail"><span><strong>Paid media</strong>Google, Meta and LinkedIn campaigns.</span><span><strong>Tracking &amp; analytics</strong>GA4, GTM, conversions and attribution.</span><span><strong>Optimisation &amp; reporting</strong>Review budgets, funnels and performance.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="ab-light wd-process" id="process" aria-labelledby="process-title">
+    <div class="wd-process-frame">
+      <div class="ab-wrap">
+        <p class="ab-label">Our process</p>
+        <div class="wd-process-body">
+          <h2 id="process-title">From strategy to <mark>growth</mark>.</h2>
+          <p class="wd-process-intro">A connected strategy, clear reporting and regular optimisation.</p>
+          <ol class="wd-steps">
+<li><span>Step – 01</span><h3>Audit &amp; plan</h3><p>Review channels, tracking and audience. Agree goals, budgets and a content calendar.</p></li>
+<li><span>Step – 02</span><h3>Launch campaigns</h3><p>Execute across search, social, paid media and content.</p></li>
+<li><span>Step – 03</span><h3>Measure &amp; optimise</h3><p>Review results and refine activities over time.</p></li>
+</ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="ab-light wd-proposal" id="proposal" aria-labelledby="proposal-title">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg>Start a project</p>
+      <h2 id="proposal-title">What do you want to grow?</h2>
+      <div class="wd-request">
+        <label for="project-type">I need</label>
+        <div class="wd-picker">
+          <select id="project-type">
+<option>SEO services</option>
+<option>GEO services</option>
+<option>social media marketing</option>
+<option>paid advertising</option>
+<option>content marketing</option>
+</select>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8"/></svg>
+        </div>
+        <a class="wd-quote" target="_blank" rel="noopener noreferrer" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20need%20SEO%20services.%20Could%20you%20send%20me%20a%20proposal%3F">Request a growth plan <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
    <div class="dd-footer-top">
     <div class="dd-footer-intro">
      <p class="dd-footer-eyebrow">DECODE DIGITAL</p>
@@ -157,45 +339,71 @@
     <span>© DECODE DIGITAL · SINCE 2018</span>
     <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
    </div>
-  </footer></main>
-<script>(() => {
-  const find = selector => document.querySelector(selector);
-  const root = document.documentElement;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const menu = find('#menu'), toggle = find('#menu-toggle'), close = find('#menu-close');
-  const services = find('#menu-services-toggle'), list = find('#menu-services-list');
-  function showServices(open) {
-    services.setAttribute('aria-expanded', String(open));
-    list.hidden = !open;
+  </footer>
+    </main>
+<script src="web-development.js?v=compact-menu-1"></script>
+<script src="cursor-fluid.js?v=wd-scroll-1"></script>
+<script>
+(() => {
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (forced-colors: none)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const dot = document.createElement('div');
+  dot.id = 'dd-pointer-dot';
+  dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = true;
+  document.body.append(dot);
+
+  let x, y, targetX, targetY, frame = 0, last = 0;
+  function hide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    dot.hidden = true;
   }
-  function showMenu(open) {
-    menu.hidden = !open;
-    toggle.setAttribute('aria-expanded', String(open));
-    document.body.classList.toggle('menu-open', open);
-    if (open) close.focus();
-    else showServices(false);
-  }
-  toggle.onclick = () => showMenu(menu.hidden);
-  services.onclick = () => showServices(list.hidden);
-  close.onclick = () => { showMenu(false); toggle.focus(); };
-  menu.addEventListener('click', e => { if (e.target.closest('a')) showMenu(false); });
-  document.addEventListener('pointerdown', e => {
-    if (!menu.hidden && !menu.contains(e.target) && !toggle.contains(e.target)) showMenu(false);
-  });
-  document.addEventListener('keydown', e => {
-    if (menu.hidden) return;
-    if (e.key === 'Escape') close.click();
-    if (e.key === 'Tab') {
-      const last = menu.querySelector('.menu-social a:last-child');
-      if (e.shiftKey && document.activeElement === close) { e.preventDefault(); last.focus(); }
-      if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); close.focus(); }
+  function update(now) {
+    frame = 0;
+    const dt = Math.min(64, now - last);
+    last = now;
+    const follow = reduce.matches ? 1 : 1 - Math.exp(-dt / 65);
+    x += (targetX - x) * follow;
+    y += (targetY - y) * follow;
+    if (Math.hypot(targetX - x, targetY - y) < .25) {
+      x = targetX;
+      y = targetY;
+    } else {
+      frame = requestAnimationFrame(update);
     }
-  });
+    const under = document.elementFromPoint(x, y);
+    if (!under) return hide();
+    const layer = under.closest('dialog[open]') || document.body;
+    if (dot.parentNode !== layer) layer.append(dot);
+    dot.style.backgroundColor = getComputedStyle(under).getPropertyValue('--dd-dot');
+    dot.style.transform = 'translate3d(' + (x - 7) + 'px,' + (y - 7) + 'px,0)';
+  }
+  function schedule() {
+    if (frame || dot.hidden) return;
+    last = performance.now();
+    frame = requestAnimationFrame(update);
+  }
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || !enabled.matches) return hide();
+    targetX = e.clientX;
+    targetY = e.clientY;
+    if (dot.hidden) {
+      x = targetX;
+      y = targetY;
+      dot.hidden = false;
+    }
+    schedule();
+  }, {passive:true});
+  addEventListener('scroll', schedule, {passive:true, capture:true});
+  addEventListener('pointerout', e => { if (!e.relatedTarget) hide(); });
+  addEventListener('blur', hide);
+  addEventListener('pointercancel', hide);
+  document.addEventListener('visibilitychange', hide);
+  document.addEventListener('close', hide, true);
+  enabled.addEventListener('change', hide);
+})();
+</script>
+</body>
 
-
-const tabs=[...document.querySelectorAll('.svc-tabs [role=tab]')];function selectTab(i,focus){tabs.forEach((tab,j)=>{tab.setAttribute('aria-selected',String(i===j));tab.tabIndex=i===j?0:-1;document.getElementById(tab.getAttribute('aria-controls')).hidden=i!==j;});if(focus)tabs[i].focus();}
-tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectTab(i,false));tab.addEventListener('keydown',e=>{let n=i;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();selectTab(n,true);});});
-function headerTone(){document.body.classList.toggle('white-services',[...document.querySelectorAll('.ab-light')].some(el=>{const r=el.getBoundingClientRect();return r.top<=44&&r.bottom>44;}));}
-addEventListener('scroll',headerTone,{passive:true});addEventListener('resize',headerTone);headerTone();
-})();</script>
-</body></html>
+</html>
