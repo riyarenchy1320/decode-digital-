@@ -16,11 +16,7 @@
 <link rel="stylesheet" href="entrance-motion.css?v=9">
 <link rel="stylesheet" href="call.css?v=1">
 <style>
-body.work{margin:0;background:#000;color:#e7e7e7;overflow-x:hidden}
-.work header.sp-head{position:absolute;inset:0 auto auto 0;width:61.1%;height:58px;padding:0 1.3vw;display:flex;align-items:center;justify-content:space-between;background:transparent;border:0;box-shadow:none;backdrop-filter:none;transform:none;z-index:50}
-.sp-head .sp-home img{width:24px;height:24px;display:block}
-.sp-head #menu-toggle{display:grid;align-content:center;gap:6px;width:44px;height:44px;border:none;background:none;padding:6px;cursor:pointer}
-.sp-head #menu-toggle:before,.sp-head #menu-toggle:after{content:"";height:1px;width:100%;background:white;display:block;position:static;transform:none}
+body.work{margin:0;background:#000;color:#fff;overflow-x:hidden}
 .sp,.sp *{box-sizing:border-box}
 .sp{display:grid;grid-template-columns:61.1% 1fr;min-height:100svh;background:black;letter-spacing:-.04em}
 .sp a{color:inherit;text-decoration:none}
@@ -31,11 +27,11 @@ body.work{margin:0;background:#000;color:#e7e7e7;overflow-x:hidden}
 .sp-bg img{object-position:center top}
 .sp-shot{position:relative;display:block;width:64.2%;aspect-ratio:1.65;overflow:hidden;transform:translateY(8.7svh)}
 .sp-shot img{object-position:top}
-.sp-side{display:flex;flex-direction:column;justify-content:space-between;padding:1.5vw 1.65vw 2.2vw;gap:3rem}
-.sp-index{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #242424;padding-bottom:clamp(28px,7.5svh,100px)}
-.sp-count{font-size:9vw;font-weight:500;line-height:.88;letter-spacing:-.075em;margin-right:.04em}
-.sp .wk-row{display:flex;align-items:center;border:0;cursor:pointer;background:none;padding:0;color:#777;text-align:left;text-transform:uppercase;letter-spacing:-.035em;font-family:inherit;font-size:clamp(12px,.76vw,19px);font-weight:500;line-height:1.58;transition:color .2s}
-.sp .wk-row[aria-pressed=true]{color:#fff}
+.sp-side{display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--work-header,100px) + 1.5vw) 1.65vw 2.2vw;gap:3rem}
+.sp-index{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #242424;padding-bottom:clamp(28px,4svh,100px)}
+.sp-count{font-size:9vw;font-weight:400;line-height:.88;letter-spacing:-.075em;margin-right:.04em}
+.sp .wk-row{display:flex;align-items:center;border:0;cursor:pointer;background:none;padding:0;color:#777;text-align:left;text-transform:uppercase;letter-spacing:-.035em;font-family:inherit;font-size:clamp(12px,.76vw,19px);font-weight:400;line-height:1.58;transition:color .2s}
+.sp .wk-row[aria-pressed=true]{color:var(--brand-lime,#e5ff52)}
 .wk-row small{width:3.55em;font-size:inherit;white-space:nowrap;position:relative}
 .wk-row[aria-pressed=true] small:before{content:"{ ";position:absolute;right:calc(100% + .15em)}
 .wk-row[aria-pressed=true] small:after{content:" }"}
@@ -43,12 +39,11 @@ body.work{margin:0;background:#000;color:#e7e7e7;overflow-x:hidden}
 .sp-more span{height:1px;width:1.9em;background:currentColor;position:relative;margin-right:3px;transition:width .3s}
 .sp-more span:after{content:"";position:absolute;width:6px;height:6px;border:solid currentColor;border-width:1px 1px 0 0;right:0;top:-3px;transform:rotate(45deg)}
 .sp-more:hover{color:#e5ff52}.sp-more:hover span{width:3em}
-.sp h1{font:inherit;font-weight:500;font-size:4.68vw;line-height:.93;letter-spacing:-.073em;margin:1.3vw 0 0;color:inherit;text-transform:none}
+.sp h1{font:inherit;font-weight:400;font-size:4.68vw;line-height:.93;letter-spacing:-.073em;margin:1.3vw 0 0;color:inherit;text-transform:none}
 @media(max-width:1000px){.sp .wk-row{font-size:11px;line-height:2}.sp-count{font-size:8vw}}
 @media(max-width:760px){
-.work header.sp-head{width:100%;padding:0 4vw}
-.sp{grid-template-columns:100%;grid-template-rows:45svh auto}
-.sp-shot{width:min(77%,51svh);transform:translateY(1.5rem)}
+.sp{grid-template-columns:100%;grid-template-rows:max(45svh,calc(var(--work-header,82px) + 56vw)) auto}
+.sp-shot{width:min(77%,51svh);transform:translateY(calc(var(--work-header,82px) / 2))}
 .sp-side{padding:18px 5vw 26px;gap:18px}
 .sp-index{padding:0;border:0}
 .sp .wk-row{font-size:12px;line-height:2.2}
@@ -58,12 +53,37 @@ body.work{margin:0;background:#000;color:#e7e7e7;overflow-x:hidden}
 }
 @media(prefers-reduced-motion:reduce){.sp *{transition:none!important}}
 body.work > footer.dx-why-reveal.dd-footer{position:relative;inset:auto;min-height:0;height:auto;overflow:hidden}
+.work-band{background:#fff;color:#000;padding:clamp(70px,8vw,135px) 0;text-align:left}
+.work-wrap{width:min(1200px,calc(100% - var(--site-gutter,6vw) * 2));margin:auto}
+.work-band a{color:inherit;text-decoration:none;display:block}
+.work-kicker{font:400 12px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.work-kicker:before{content:"";background:currentColor;width:10px;height:10px;transform:skew(-18deg)}
+.work-band h2,.work-band h3{font:400 clamp(40px,5.4vw,84px)/1 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:25px 0 0;color:inherit;text-transform:none}
+.work-pair{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:clamp(34px,4vw,65px)}
+.work-frame{overflow:hidden;aspect-ratio:1.6;background:#eee}
+.work-frame img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .55s}
+.work-pair a:hover img{transform:scale(1.04)}
+.work-band h3{font-size:clamp(27px,2.6vw,42px);display:flex;align-items:center;justify-content:space-between}
+.work-band p{font:400 clamp(16px,1.2vw,20px)/1.42 Arial,Helvetica,sans-serif;letter-spacing:-.025em;color:#444;max-width:48ch;margin:16px 0 0}
+.work-services{background:black;color:white}
+.work-services .work-kicker,.work-offers a:hover,.work-offers a:focus-visible{color:var(--brand-lime,#e5ff52)}
+.work-offers{margin-top:clamp(38px,5vw,76px);border-bottom:1px solid #333}
+.work-offers a{display:flex;align-items:center;gap:4vw;padding:clamp(20px,2vw,34px) 0;border-top:1px solid #333;font-size:clamp(24px,3.3vw,54px);letter-spacing:-.05em;line-height:1.06;transition:color .25s}
+.work-offers small{font-size:13px;letter-spacing:0}
+.work-offers span{margin-left:auto;font-size:.8em}
+.work-next h2{font-size:clamp(36px,9vw,145px);letter-spacing:-.075em}
+.work-next a{display:flex;justify-content:space-between;align-items:center}
+.work-next span{display:grid;place-items:center;width:1.57em;height:1.57em;background:var(--brand-lime,#e5ff52);border-radius:50%;font-size:.64em;letter-spacing:0;transition:transform .35s}
+.work-next a:hover span{transform:rotate(45deg)}
+@media(max-width:760px){.work-pair{grid-template-columns:1fr;gap:44px}.work-wrap{width:88%}.work-band h3{margin-top:18px}.work-next h2{font-size:10.5vw}}
+@media(prefers-reduced-motion:reduce){.work-band *{transition:none!important}}
 </style></head>
 <body id="top" class="work">
-<header class="sp-head">
-<a class="sp-home" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg" alt=""></a>
-<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button>
-</header>
+<header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+                alt="Decode Digital"></a>
+        <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
+                id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
+    </header>
 <nav id="menu" aria-label="Main navigation" hidden>
         <div class="menu-drawer-top">
             <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
@@ -102,7 +122,8 @@ body.work > footer.dx-why-reveal.dd-footer{position:relative;inset:auto;min-heig
             </div>
         </div>
     </nav>
-<main class="sp" id="projects" aria-label="Selected work">
+<main>
+<section class="sp" id="projects" aria-label="Selected work">
 <div class="sp-stage">
 <div class="sp-bg" aria-hidden="true"><img class="on" src="assets/portfolio/saffron.png" alt="">
 <img class="" src="assets/portfolio/gilles.png" alt="">
@@ -134,6 +155,44 @@ body.work > footer.dx-why-reveal.dd-footer{position:relative;inset:auto;min-heig
 <h1 aria-live="polite">Saffron<br>Magicworks</h1>
 </div>
 </div>
+</section>
+<section class="work-band work-focus">
+  <div class="work-wrap">
+    <div class="work-kicker">Project spotlights</div>
+    <h2>Two different briefs.</h2>
+    <div class="work-pair">
+      <a href="https://laserpowerinfra.com/" target="_blank" rel="noopener">
+        <div class="work-frame"><img loading="lazy" src="assets/portfolio/laser.png" alt="Laser Power and Infra homepage"></div>
+        <h3>Laser Power &amp; Infra <span>↗</span></h3>
+        <p>How do you show the scale of an infrastructure business? The homepage opens with the number of villages electrified, then takes visitors into the company’s work.</p>
+      </a>
+      <a href="https://kedaara.com/" target="_blank" rel="noopener">
+        <div class="work-frame"><img loading="lazy" src="assets/portfolio/kedaara.png" alt="Kedaara homepage with a view across Mumbai’s sea link"></div>
+        <h3>Kedaara <span>↗</span></h3>
+        <p>For a private equity firm, the first question is what it invests in. Kedaara puts its focus on Indian businesses front and centre, framed by a view of Mumbai.</p>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="work-band work-services">
+  <div class="work-wrap">
+    <div class="work-kicker">Our services</div>
+    <h2>What can we help with?</h2>
+    <div class="work-offers">
+      <a href="web-development.html"><small>01</small>Web Development<span>↗</span></a>
+      <a href="digital-marketing.html"><small>02</small>Digital Marketing<span>↗</span></a>
+      <a href="automation-and-ai.html"><small>03</small>Automation &amp; AI<span>↗</span></a>
+      <a href="website-care-and-amc.html"><small>04</small>Website Care (AMC)<span>↗</span></a>
+      <a href="ipo-website-audits-revamp.html"><small>05</small>IPO Website Audit &amp; Revamp<span>↗</span></a>
+    </div>
+  </div>
+</section>
+<section class="work-band work-next">
+  <div class="work-wrap">
+    <div class="work-kicker">Get in touch</div>
+    <h2><a href="contact.html#enquiry">Start a project<span>↗</span></a></h2>
+  </div>
+</section>
 </main>
 <footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
    <div class="dd-footer-top">
@@ -183,6 +242,13 @@ body.work > footer.dx-why-reveal.dd-footer{position:relative;inset:auto;min-heig
    </div>
   </footer>
 <script>
+const workHeader = document.querySelector('header');
+function sizeWorkHeader(){
+ document.documentElement.style.setProperty('--work-header',workHeader.offsetHeight+'px');
+}
+sizeWorkHeader();
+new ResizeObserver(sizeWorkHeader).observe(workHeader);
+
 (() => {
   const find = selector => document.querySelector(selector);
   const root = document.documentElement;
