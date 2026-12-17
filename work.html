@@ -61,23 +61,56 @@ body.work > footer.dx-why-reveal.dd-footer{position:relative;inset:auto;min-heig
 .work-kicker{font:400 12px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
 .work-kicker:before{content:"";background:currentColor;width:10px;height:10px;transform:skew(-18deg)}
 .work-band h2,.work-band h3{font:400 clamp(40px,5.4vw,84px)/1 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:25px 0 0;color:inherit;text-transform:none}
-.work-pair{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:clamp(34px,4vw,65px)}
-.work-frame{overflow:hidden;aspect-ratio:1.6;background:#eee}
-.work-frame img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .55s}
-.work-pair a:hover img{transform:scale(1.04)}
-.work-band h3{font-size:clamp(27px,2.6vw,42px);display:flex;align-items:center;justify-content:space-between}
-.work-band p{font:400 clamp(16px,1.2vw,20px)/1.42 Arial,Helvetica,sans-serif;letter-spacing:-.025em;color:#444;max-width:48ch;margin:16px 0 0}
-.work-services{background:black;color:white}
-.work-services .work-kicker,.work-offers a:hover,.work-offers a:focus-visible{color:var(--brand-lime,#e5ff52)}
-.work-offers{margin-top:clamp(38px,5vw,76px);border-bottom:1px solid #333}
-.work-offers a{display:flex;align-items:center;gap:4vw;padding:clamp(20px,2vw,34px) 0;border-top:1px solid #333;font-size:clamp(24px,3.3vw,54px);letter-spacing:-.05em;line-height:1.06;transition:color .25s}
-.work-offers small{font-size:13px;letter-spacing:0}
-.work-offers span{margin-left:auto;font-size:.8em}
+.work-band{--lime:var(--brand-lime,#e5ff52)}
+.work-band p{font:400 clamp(16px,1.3vw,20px)/1.45 Arial,Helvetica,sans-serif;letter-spacing:-.025em;color:#444;max-width:54ch;margin:0}
+.fol-intro h2{font-size:clamp(35px,4.75vw,72px);max-width:27ch;line-height:1.09;text-wrap:balance}
+.fol-intro mark{background:linear-gradient(transparent 61%,var(--lime) 61%,var(--lime) 94%,transparent 94%);color:inherit}
+.fol-note,.fol-filters,.fol-card h3,.fol-questions summary{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.fol-note{margin-top:3rem;align-items:flex-end}
+.fol-note a{white-space:nowrap;border-bottom:1px solid;padding-bottom:6px;letter-spacing:-.04em}
+.fol-note span{margin-left:1em}
+#work-grid{scroll-margin-top:var(--work-header,98px)}
+.fol-filters{justify-content:flex-start;gap:8px;flex-wrap:wrap;margin:40px 0}
+.fol-filters button{cursor:pointer;font:inherit;letter-spacing:-.025em;color:black;border:1px solid #bbb;background:white;border-radius:40px;padding:10px 18px}
+.fol-filters button:hover{border-color:black}
+.fol-filters button[aria-pressed=true]{color:var(--lime);background:black;border-color:black}
+.fol-filters span{margin-left:auto;font-size:14px}
+.fol-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5vw 3vw;align-items:start}
+.fol-card{grid-column:span 7}
+.fol-card:nth-child(4n+2),.fol-card:nth-child(4n+3){grid-column:span 5;align-self:end}
+.fol-card figure{margin:0;overflow:hidden;aspect-ratio:1024/700;background:#eee}
+.fol-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fol-card:hover img,.fol-card:focus-visible img{transform:scale(1.045)}
+.fol-card h3{font-size:clamp(25px,2.4vw,38px);margin:20px 0 7px}
+.fol-card h3 span{border-radius:50%;width:1.65em;flex:none;aspect-ratio:1;display:grid;place-items:center;font-size:.75em;transition:background .2s}
+.fol-card:is(:hover,:focus-visible) h3 span{background:var(--lime)}
+.fol-card small{font-size:15px;color:#555;letter-spacing:-.02em}
+.fol-faq{background:black;color:white}
+.fol-faq .work-wrap{display:grid;grid-template-columns:38% 56%;gap:6%}
+.fol-faq h2{font-size:clamp(42px,4.5vw,70px);max-width:9ch}
+.fol-faq .work-kicker,.fol-questions details[open] summary,.fol-questions summary:hover{color:var(--lime)}
+.fol-questions{border-top:1px solid #393939}
+.fol-questions details{border-bottom:1px solid #393939}
+.fol-questions summary{cursor:pointer;list-style:none;padding:24px 0;letter-spacing:-.04em;line-height:1.16;font-size:clamp(20px,1.75vw,28px)}
+.fol-questions summary::-webkit-details-marker{display:none}
+.fol-questions summary:after{content:'+';font-size:1.2em}
+.fol-questions details[open] summary:after{content:'−'}
+.fol-questions p{color:#ccc;padding-bottom:26px;font-size:clamp(16px,1.16vw,18px)}
+@media(max-width:760px){
+ .fol-note{flex-direction:column;align-items:flex-start;margin-top:26px;gap:28px}
+ .fol-filters{margin:26px 0;gap:6px}
+ .fol-filters button{padding:9px 12px;font-size:14px}
+ .fol-filters span{font-size:12px}
+ .fol-grid,.fol-faq .work-wrap{display:flex;flex-direction:column;gap:40px}
+ .fol-card,.fol-questions{width:100%}
+ .fol-faq h2{max-width:none}
+ .fol-questions summary{padding:20px 0}
+}
 .work-next h2{font-size:clamp(36px,9vw,145px);letter-spacing:-.075em}
 .work-next a{display:flex;justify-content:space-between;align-items:center}
 .work-next span{display:grid;place-items:center;width:1.57em;height:1.57em;background:var(--brand-lime,#e5ff52);border-radius:50%;font-size:.64em;letter-spacing:0;transition:transform .35s}
 .work-next a:hover span{transform:rotate(45deg)}
-@media(max-width:760px){.work-pair{grid-template-columns:1fr;gap:44px}.work-wrap{width:88%}.work-band h3{margin-top:18px}.work-next h2{font-size:10.5vw}}
+@media(max-width:760px){.work-wrap{width:88%}.work-band h3{margin-top:18px}.work-next h2{font-size:10.5vw}}
 @media(prefers-reduced-motion:reduce){.work-band *{transition:none!important}}
 body.work:not(.menu-open){overflow-x:clip}
 body.work main{overflow:visible}
@@ -160,6 +193,16 @@ body.work main{overflow:visible}
   <canvas aria-hidden="true"></canvas>
   <h1 id="page-title"><span>Our</span> <em>Work</em></h1>
 </section>
+<section class="work-band fol-intro">
+  <div class="work-wrap">
+    <div class="work-kicker">Inside the portfolio</div>
+    <h2>For a photographer, we open with <mark>an image.</mark> For a power company, <mark>a number.</mark></h2>
+    <div class="fol-note">
+      <p>A single photograph introduces Gilles Nicolet’s photography. The number of villages electrified shows the scale of Laser Power &amp; Infra’s work. Across these six websites, see how we chose what visitors should see first.</p>
+      <a href="#work-grid">Browse all projects <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
 <div class="project-run">
 <section class="sp" id="projects" aria-label="Selected work">
 <div class="sp-stage">
@@ -195,34 +238,52 @@ body.work main{overflow:visible}
 </div>
 </section>
 </div>
-<section class="work-band work-focus">
+<section class="work-band fol-library" id="work-grid">
   <div class="work-wrap">
-    <div class="work-kicker">Project spotlights</div>
-    <h2>Two different briefs.</h2>
-    <div class="work-pair">
-      <a href="https://laserpowerinfra.com/" target="_blank" rel="noopener">
-        <div class="work-frame"><img loading="lazy" src="assets/portfolio/laser.png" alt="Laser Power and Infra homepage"></div>
-        <h3>Laser Power &amp; Infra <span>↗</span></h3>
-        <p>How do you show the scale of an infrastructure business? The homepage opens with the number of villages electrified, then takes visitors into the company’s work.</p>
-      </a>
-      <a href="https://kedaara.com/" target="_blank" rel="noopener">
-        <div class="work-frame"><img loading="lazy" src="assets/portfolio/kedaara.png" alt="Kedaara homepage with a view across Mumbai’s sea link"></div>
-        <h3>Kedaara <span>↗</span></h3>
-        <p>For a private equity firm, the first question is what it invests in. Kedaara puts its focus on Indian businesses front and centre, framed by a view of Mumbai.</p>
-      </a>
+    <div class="work-kicker">Project index</div>
+    <h2>Explore the work.</h2>
+    <div class="fol-filters" role="group" aria-label="Filter projects">
+      <button type="button" aria-pressed="true" data-filter="all">All</button>
+      <button type="button" aria-pressed="false" data-filter="creative">Film &amp; photography</button>
+      <button type="button" aria-pressed="false" data-filter="corporate">Corporate</button>
+      <button type="button" aria-pressed="false" data-filter="property">Real estate</button>
+      <span aria-live="polite">6 projects</span>
     </div>
+    <div class="fol-grid"><a class="fol-card" data-category="property" target="_blank" rel="noopener" href="https://novaaone.com/">
+<figure><img src="assets/portfolio/novaa.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Novaa One <span aria-hidden="true">↗</span></h3>
+<small>Luxury real estate website</small></a>
+<a class="fol-card" data-category="creative" target="_blank" rel="noopener" href="https://cinerdee.com/">
+<figure><img src="assets/portfolio/cinerdee.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Cinerdee <span aria-hidden="true">↗</span></h3>
+<small>Cinematography portfolio</small></a>
+<a class="fol-card" data-category="creative" target="_blank" rel="noopener" href="https://gillesnicolet.com/">
+<figure><img src="assets/portfolio/gilles.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Gilles Nicolet <span aria-hidden="true">↗</span></h3>
+<small>Photographer portfolio</small></a>
+<a class="fol-card" data-category="corporate" target="_blank" rel="noopener" href="https://kedaara.com/">
+<figure><img src="assets/portfolio/kedaara.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Kedaara <span aria-hidden="true">↗</span></h3>
+<small>Private equity website</small></a>
+<a class="fol-card" data-category="creative" target="_blank" rel="noopener" href="https://saffronmagicworks.com/">
+<figure><img src="assets/portfolio/saffron.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Saffron Magicworks <span aria-hidden="true">↗</span></h3>
+<small>Film production website</small></a>
+<a class="fol-card" data-category="corporate" target="_blank" rel="noopener" href="https://laserpowerinfra.com/">
+<figure><img src="assets/portfolio/laser.png" width="1024" height="700" alt="" loading="lazy"></figure>
+<h3>Laser Power &amp; Infra <span aria-hidden="true">↗</span></h3>
+<small>Power infrastructure website</small></a></div>
   </div>
 </section>
-<section class="work-band work-services">
+<section class="work-band fol-faq">
   <div class="work-wrap">
-    <div class="work-kicker">Our services</div>
-    <h2>What can we help with?</h2>
-    <div class="work-offers">
-      <a href="web-development.html"><small>01</small>Web Development<span>↗</span></a>
-      <a href="digital-marketing.html"><small>02</small>Digital Marketing<span>↗</span></a>
-      <a href="automation-and-ai.html"><small>03</small>Automation &amp; AI<span>↗</span></a>
-      <a href="website-care-and-amc.html"><small>04</small>Website Care (AMC)<span>↗</span></a>
-      <a href="ipo-website-audits-revamp.html"><small>05</small>IPO Website Audit &amp; Revamp<span>↗</span></a>
+    <div><div class="work-kicker">FAQs</div><h2>About the work.</h2></div>
+    <div class="fol-questions">
+      <details><summary>Can I explore the live websites?</summary><p>Yes. Select a project in the grid or use View More in the gallery. The client’s site opens in a new tab. Some sites may have changed since we captured these previews.</p></details>
+      <details><summary>Which projects are closest to my industry?</summary><p>For film and photography, start with Saffron Magicworks, Cinerdee or Gilles Nicolet. For real estate, take a look at Novaa One. The corporate collection pairs Kedaara’s investment business with Laser Power &amp; Infra’s infrastructure work.</p></details>
+      <details><summary>Can you adapt a design I like here?</summary><p>Tell us which project caught your eye and what you liked about it. A full-screen photograph, a project index or a particular interaction can be a starting point for a design that fits your brand.</p></details>
+      <details><summary>Can you redesign our existing website?</summary><p>Yes. Send us the current link and tell us what visitors struggle to find or do. We can review the navigation, content and layout with you and decide which parts to keep.</p></details>
+      <details><summary>What should I send to get started?</summary><p>Share what your business does, who the site is for and what you want people to do there. Include any reference projects, your preferred launch date and a budget range if you have one.</p></details>
     </div>
   </div>
 </section>
@@ -382,6 +443,20 @@ new ResizeObserver(sizeWorkHeader).observe(workHeader);
    const dx=e.changedTouches[0].clientX-x;
    if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y))jump(current+(dx<0?1:-1));
  },{passive:true});
+})();
+(() => {
+ const grid = document.querySelector('.fol-grid');
+ const filters = document.querySelector('.fol-filters');
+ const cards = [...grid.children];
+ filters.addEventListener('click',e=>{
+   const button=e.target.closest('button');
+   if(!button)return;
+   const filter=button.dataset.filter;
+   filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===button));
+   const matches=cards.filter(card=>filter==='all'||card.dataset.category===filter);
+   grid.replaceChildren(...matches);
+   filters.querySelector('span').textContent=matches.length+(matches.length===1?' project':' projects');
+ });
 })();
 </script>
 </body></html>
