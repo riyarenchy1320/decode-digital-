@@ -24,7 +24,7 @@ body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
 .wk a,.wk button{color:inherit;text-decoration:none;font:inherit;letter-spacing:inherit;cursor:pointer}
 .wk button{background:none;border:0;padding:0;text-align:left}
 .wk-cover{position:relative;height:100svh;min-height:560px;display:grid;place-items:center;isolation:isolate;overflow:hidden}
-.wk-cover>img{position:absolute;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.44);z-index:-2;animation:wkZoom 16s ease-in-out infinite alternate}
+.wk-cover>img{position:absolute;width:335%;max-width:none;height:190%;top:-29%;left:-117.5%;object-fit:cover;filter:grayscale(1) brightness(.44);z-index:-2;animation:wkZoom 16s ease-in-out infinite alternate}
 @keyframes wkZoom{to{transform:scale(1.12)}}
 .wk-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0009,transparent 40%,#0005);z-index:-1}
 .wk .wk-sheet{width:min(42vw,55svh,600px);aspect-ratio:.85;background:white;color:black;display:flex;flex-direction:column;justify-content:space-between;padding:1.6%;container-type:inline-size;transition:transform .5s}
@@ -34,7 +34,7 @@ body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
 .wk-mark{width:11cqw;height:11cqw;display:grid;place-items:center;background:var(--acid);border-radius:50%;font-size:6cqw}
 .wk-foot{position:absolute;bottom:4%;left:4%;right:4%}
 .wk-foot span:last-child{color:var(--acid)}
-.wk-gallery{min-height:100svh;position:relative;display:grid;grid-template-columns:42% 53%;gap:5%;align-content:center;padding:9rem 5vw 7rem;background:#090909}
+.wk-gallery{scroll-margin-top:0;min-height:100svh;position:relative;display:grid;grid-template-columns:42% 53%;gap:5%;align-content:center;padding:9rem 5vw 7rem;background:#090909}
 .wk-list{align-self:center}
 .wk-label{padding-bottom:2rem}
 .wk-label span,.wk button[aria-pressed=true] small,.wk .wk-visit:hover{color:var(--acid)}
@@ -233,7 +233,12 @@ body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
  rows.forEach((row,i)=>{
    row.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')choose(row,i)});
    row.addEventListener('focus',()=>choose(row,i));
-   row.addEventListener('click',()=>choose(row,i));
+   row.addEventListener('click',()=>{
+     choose(row,i);
+     const preview=document.querySelector('.wk-image');
+     if(innerWidth<=800 && preview.getBoundingClientRect().top<80)
+       document.querySelector('#projects').scrollIntoView({block:'start'});
+   });
  });
 })();
 </script>
