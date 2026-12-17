@@ -1,3 +1,8 @@
+// Shared navigation across the home, service, about and contact pages.
+document.querySelectorAll('#menu a[href$="#portfolio"], footer a[href$="#portfolio"]').forEach(link => {
+  if (/^(Our )?Work$/i.test(link.textContent.trim())) link.href = 'work.html';
+});
+
 /* Scroll-driven lime fluid, rendered as a fine dot field on dark surfaces only. */
 (() => {
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),fine=matchMedia('(pointer:fine)');
