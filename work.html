@@ -16,54 +16,54 @@
 <link rel="stylesheet" href="entrance-motion.css?v=9">
 <link rel="stylesheet" href="call.css?v=1">
 <style>
-body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
-.work header{z-index:80}
-.wk,.wk *{box-sizing:border-box}
-.wk{--acid:var(--brand-lime,#e5ff52);font-weight:500;letter-spacing:-.035em}
-.wk :is(h1,p,figure){margin:0}
-.wk a,.wk button{color:inherit;text-decoration:none;font:inherit;letter-spacing:inherit;cursor:pointer}
-.wk button{background:none;border:0;padding:0;text-align:left}
-.wk-cover{position:relative;height:100svh;min-height:560px;display:grid;place-items:center;isolation:isolate;overflow:hidden}
-.wk-cover>img{position:absolute;width:335%;max-width:none;height:190%;top:-29%;left:-117.5%;object-fit:cover;filter:grayscale(1) brightness(.44);z-index:-2;animation:wkZoom 16s ease-in-out infinite alternate}
-@keyframes wkZoom{to{transform:scale(1.12)}}
-.wk-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0009,transparent 40%,#0005);z-index:-1}
-.wk .wk-sheet{width:min(42vw,55svh,600px);aspect-ratio:.85;background:white;color:black;display:flex;flex-direction:column;justify-content:space-between;padding:1.6%;container-type:inline-size;transition:transform .5s}
-.wk-sheet:hover{transform:rotate(-2deg)}
-.wk-meta,.wk-foot,.wk-label{display:flex;justify-content:space-between;align-items:center;font-size:clamp(13px,1vw,18px);letter-spacing:-.035em}
-.wk h1{font:inherit;font-size:10.4cqw;line-height:.95;letter-spacing:-.075em;margin-top:.45rem;text-transform:none;color:black}
-.wk-mark{width:11cqw;height:11cqw;display:grid;place-items:center;background:var(--acid);border-radius:50%;font-size:6cqw}
-.wk-foot{position:absolute;bottom:4%;left:4%;right:4%}
-.wk-foot span:last-child{color:var(--acid)}
-.wk-gallery{scroll-margin-top:0;min-height:100svh;position:relative;display:grid;grid-template-columns:42% 53%;gap:5%;align-content:center;padding:9rem 5vw 7rem;background:#090909}
-.wk-list{align-self:center}
-.wk-label{padding-bottom:2rem}
-.wk-label span,.wk button[aria-pressed=true] small,.wk .wk-visit:hover{color:var(--acid)}
-.wk .wk-row{display:flex;align-items:center;width:100%;gap:1.2vw;border-top:1px solid #ffffff30;padding:1.1vw 0;color:#999;font-size:3.05vw;letter-spacing:-.065em;line-height:1.1;transition:color .25s}
-.wk .wk-row[aria-pressed=true]{color:white}
-.wk-row small{font-size:clamp(11px,.9vw,16px);letter-spacing:-.02em}
-.wk-image{display:block;position:relative;aspect-ratio:1024/700;overflow:hidden;background:#161616}
-.wk-image img{position:absolute;width:100%;height:100%;inset:0;opacity:0;transform:scale(1.06);transition:opacity .35s,transform .7s}
-.wk-image img.active{opacity:1;transform:none}
-.wk-image:hover img.active{transform:scale(1.035)}
-.wk figcaption{padding-top:1rem;gap:12px}
-.wk-visit{border-bottom:1px solid;white-space:nowrap}
-.work .dd-footer{opacity:1;transform:none;visibility:visible}
-@media(max-width:800px){
-.wk .wk-sheet{width:min(78vw,54svh);padding:4vw}
-.wk-gallery{display:flex;flex-direction:column-reverse;gap:2rem;padding:6rem 5vw 4rem;justify-content:center}
-.wk-list{width:100%}
-.wk .wk-row{font-size:clamp(23px,6vw,36px);gap:18px;padding:12px 0}
-.wk-label{padding-bottom:1rem}
+body.work{margin:0;background:#000;color:#e7e7e7;overflow-x:hidden}
+.work header.sp-head{position:absolute;inset:0 auto auto 0;width:61.1%;height:58px;padding:0 1.3vw;display:flex;align-items:center;justify-content:space-between;background:transparent;border:0;box-shadow:none;backdrop-filter:none;transform:none;z-index:50}
+.sp-head .sp-home img{width:24px;height:24px;display:block}
+.sp-head #menu-toggle{display:grid;align-content:center;gap:6px;width:44px;height:44px;border:none;background:none;padding:6px;cursor:pointer}
+.sp-head #menu-toggle:before,.sp-head #menu-toggle:after{content:"";height:1px;width:100%;background:white;display:block;position:static;transform:none}
+.sp,.sp *{box-sizing:border-box}
+.sp{display:grid;grid-template-columns:61.1% 1fr;min-height:100svh;background:black;letter-spacing:-.04em}
+.sp a{color:inherit;text-decoration:none}
+.sp-stage{display:grid;place-items:center;position:relative;overflow:hidden;isolation:isolate;touch-action:pan-y}
+.sp-stage img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .4s,transform .7s;transform:scale(1.045)}
+.sp-stage img.on{opacity:1;transform:none}
+.sp-bg{position:absolute;inset:0;filter:grayscale(1);opacity:.115;z-index:-1}
+.sp-bg img{object-position:center top}
+.sp-shot{position:relative;display:block;width:64.2%;aspect-ratio:1.65;overflow:hidden;transform:translateY(8.7svh)}
+.sp-shot img{object-position:top}
+.sp-side{display:flex;flex-direction:column;justify-content:space-between;padding:1.5vw 1.65vw 2.2vw;gap:3rem}
+.sp-index{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #242424;padding-bottom:clamp(28px,7.5svh,100px)}
+.sp-count{font-size:9vw;font-weight:500;line-height:.88;letter-spacing:-.075em;margin-right:.04em}
+.sp .wk-row{display:flex;align-items:center;border:0;cursor:pointer;background:none;padding:0;color:#777;text-align:left;text-transform:uppercase;letter-spacing:-.035em;font-family:inherit;font-size:clamp(12px,.76vw,19px);font-weight:500;line-height:1.58;transition:color .2s}
+.sp .wk-row[aria-pressed=true]{color:#fff}
+.wk-row small{width:3.55em;font-size:inherit;white-space:nowrap;position:relative}
+.wk-row[aria-pressed=true] small:before{content:"{ ";position:absolute;right:calc(100% + .15em)}
+.wk-row[aria-pressed=true] small:after{content:" }"}
+.sp-more{display:flex;align-items:center;justify-content:space-between;font-size:clamp(15px,.87vw,22px);border-bottom:1px solid #222;padding:1rem 0}
+.sp-more span{height:1px;width:1.9em;background:currentColor;position:relative;margin-right:3px;transition:width .3s}
+.sp-more span:after{content:"";position:absolute;width:6px;height:6px;border:solid currentColor;border-width:1px 1px 0 0;right:0;top:-3px;transform:rotate(45deg)}
+.sp-more:hover{color:#e5ff52}.sp-more:hover span{width:3em}
+.sp h1{font:inherit;font-weight:500;font-size:4.68vw;line-height:.93;letter-spacing:-.073em;margin:1.3vw 0 0;color:inherit;text-transform:none}
+@media(max-width:1000px){.sp .wk-row{font-size:11px;line-height:2}.sp-count{font-size:8vw}}
+@media(max-width:760px){
+.work header.sp-head{width:100%;padding:0 4vw}
+.sp{grid-template-columns:100%;grid-template-rows:45svh auto}
+.sp-shot{width:min(77%,51svh);transform:translateY(1.5rem)}
+.sp-side{padding:18px 5vw 26px;gap:18px}
+.sp-index{padding:0;border:0}
+.sp .wk-row{font-size:12px;line-height:2.2}
+.sp-count{font-size:18vw}
+.sp h1{font-size:10vw;margin:16px 0 0}
+.sp-more{padding:10px 0}
 }
-@media(prefers-reduced-motion:reduce){.wk *{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){.sp *{transition:none!important}}
 </style></head>
-<body class="work" id="top">
-<header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
-                alt="Decode Digital"></a>
-        <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
-                id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
-    </header>
-    <nav id="menu" aria-label="Main navigation" hidden>
+<body id="top" class="work">
+<header class="sp-head">
+<a class="sp-home" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg" alt=""></a>
+<button type="button" id="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button>
+</header>
+<nav id="menu" aria-label="Main navigation" hidden>
         <div class="menu-drawer-top">
             <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
             <a class="menu-talk" href="contact.html#enquiry">LET’S TALK</a>
@@ -101,38 +101,38 @@ body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
             </div>
         </div>
     </nav>
-<main class="wk">
-<section class="wk-cover">
-<img src="assets/portfolio/gilles.png" alt="" fetchpriority="high">
-<a class="wk-sheet" href="#projects">
-<div class="wk-meta"><span>Decode Digital</span><span>Mumbai, India</span></div>
-<div><div class="wk-meta">Web design &amp; development<span class="wk-mark" aria-hidden="true">↓</span></div>
-<h1>Work that speaks<br>for itself.</h1></div>
-</a>
-<a class="wk-foot" href="#projects"><span>Selected work</span><span>Explore projects (06) ↓</span></a>
-</section>
-<section class="wk-gallery" id="projects" aria-label="Selected work">
-<div class="wk-list">
-<div class="wk-label">Project index <span id="wk-count">01 / 06</span></div>
-<button class="wk-row" type="button" aria-pressed="true" data-site="https://saffronmagicworks.com/" data-description="Film production website"><small>{ 01 }</small>Saffron Magicworks</button>
-<button class="wk-row" type="button" aria-pressed="false" data-site="https://gillesnicolet.com/" data-description="Photographer portfolio"><small>{ 02 }</small>Gilles Nicolet</button>
-<button class="wk-row" type="button" aria-pressed="false" data-site="https://laserpowerinfra.com/" data-description="Power infrastructure website"><small>{ 03 }</small>Laser Power &amp; Infra</button>
-<button class="wk-row" type="button" aria-pressed="false" data-site="https://cinerdee.com/" data-description="Cinematography portfolio"><small>{ 04 }</small>Cinerdee</button>
-<button class="wk-row" type="button" aria-pressed="false" data-site="https://novaaone.com/" data-description="Luxury real estate website"><small>{ 05 }</small>Novaa One</button>
-<button class="wk-row" type="button" aria-pressed="false" data-site="https://kedaara.com/" data-description="Private equity website"><small>{ 06 }</small>Kedaara</button>
+<main class="sp" id="projects" aria-label="Selected work">
+<div class="sp-stage">
+<div class="sp-bg" aria-hidden="true"><img class="on" src="assets/portfolio/saffron.png" alt="">
+<img class="" src="assets/portfolio/gilles.png" alt="">
+<img class="" src="assets/portfolio/laser.png" alt="">
+<img class="" src="assets/portfolio/cinerdee.png" alt="">
+<img class="" src="assets/portfolio/novaa.png" alt="">
+<img class="" src="assets/portfolio/kedaara.png" alt=""></div>
+<a class="sp-shot" href="https://saffronmagicworks.com/" target="_blank" rel="noopener" aria-label="View Saffron Magicworks"><img class="on" src="assets/portfolio/saffron.png" alt="">
+<img class="" src="assets/portfolio/gilles.png" alt="">
+<img class="" src="assets/portfolio/laser.png" alt="">
+<img class="" src="assets/portfolio/cinerdee.png" alt="">
+<img class="" src="assets/portfolio/novaa.png" alt="">
+<img class="" src="assets/portfolio/kedaara.png" alt=""></a>
 </div>
-<figure>
-<a class="wk-image" href="https://saffronmagicworks.com/" target="_blank" rel="noopener" aria-label="Visit Saffron Magicworks">
-<img class="active" src="assets/portfolio/saffron.png" alt="" width="1024" height="700">
-<img class="" src="assets/portfolio/gilles.png" alt="" width="1024" height="700">
-<img class="" src="assets/portfolio/laser.png" alt="" width="1024" height="700">
-<img class="" src="assets/portfolio/cinerdee.png" alt="" width="1024" height="700">
-<img class="" src="assets/portfolio/novaa.png" alt="" width="1024" height="700">
-<img class="" src="assets/portfolio/kedaara.png" alt="" width="1024" height="700">
-</a>
-<figcaption class="wk-meta"><span aria-live="polite">Film production website</span><a class="wk-visit" href="https://saffronmagicworks.com/" target="_blank" rel="noopener">Visit site ↗</a></figcaption>
-</figure>
-</section>
+<div class="sp-side">
+<div class="sp-index">
+<div role="group" aria-label="Choose a project">
+<button class="wk-row" type="button" aria-pressed="true" data-site="https://saffronmagicworks.com/" data-description="Film production website"><small>N.01</small>Saffron Magicworks</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://gillesnicolet.com/" data-description="Photographer portfolio"><small>N.02</small>Gilles Nicolet</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://laserpowerinfra.com/" data-description="Power infrastructure website"><small>N.03</small>Laser Power &amp; Infra</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://cinerdee.com/" data-description="Cinematography portfolio"><small>N.04</small>Cinerdee</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://novaaone.com/" data-description="Luxury real estate website"><small>N.05</small>Novaa One</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://kedaara.com/" data-description="Private equity website"><small>N.06</small>Kedaara</button>
+</div>
+<span class="sp-count" aria-hidden="true">01</span>
+</div>
+<div>
+<a class="sp-more" href="https://saffronmagicworks.com/" target="_blank" rel="noopener">View More<span aria-hidden="true"></span></a>
+<h1 aria-live="polite">Saffron<br>Magicworks</h1>
+</div>
+</div>
 </main>
 <footer class="dd-footer" id="contact" aria-labelledby="dd-footer-title">
    <div class="dd-footer-top">
@@ -219,27 +219,39 @@ body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
 })();
 (() => {
  const rows = [...document.querySelectorAll('.wk-row')];
- const images = document.querySelectorAll('.wk-image img');
- function choose(row,i){
-   rows.forEach((item,j)=>{
-     item.setAttribute('aria-pressed', i===j);
-     images[j].classList.toggle('active',i===j);
+ const stage = document.querySelector('.sp-stage');
+ const title = document.querySelector('.sp h1');
+ const count = document.querySelector('.sp-count');
+ let current = 0;
+ function choose(i){
+   current = (i+rows.length)%rows.length;
+   const row = rows[current];
+   rows.forEach((item,j)=>item.setAttribute('aria-pressed',current===j));
+   stage.querySelectorAll('img').forEach((img,j)=>img.classList.toggle('on',j%rows.length===current));
+   const name = row.lastChild.textContent;
+   count.textContent = String(current+1).padStart(2,'0');
+   title.replaceChildren(name.split(' ')[0],document.createElement('br'),name.includes(' ')?name.slice(name.indexOf(' ')+1):row.dataset.description.replace(' website','').replace(' portfolio',''));
+   document.querySelectorAll('.sp-shot,.sp-more').forEach(a=>{
+     a.href=row.dataset.site;
+     a.setAttribute('aria-label','View more about '+name+' (opens in new tab)');
    });
-   document.querySelector('#wk-count').textContent='0'+(i+1)+' / 06';
-   document.querySelector('.wk-image').setAttribute('aria-label','Visit '+row.lastChild.textContent);
-   document.querySelectorAll('.wk-image,.wk-visit').forEach(a=>a.href=row.dataset.site);
-   document.querySelector('.wk-meta [aria-live]').textContent=row.dataset.description;
  }
  rows.forEach((row,i)=>{
-   row.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')choose(row,i)});
-   row.addEventListener('focus',()=>choose(row,i));
-   row.addEventListener('click',()=>{
-     choose(row,i);
-     const preview=document.querySelector('.wk-image');
-     if(innerWidth<=800 && preview.getBoundingClientRect().top<80)
-       document.querySelector('#projects').scrollIntoView({block:'start'});
+   row.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')choose(i)});
+   row.addEventListener('focus',()=>choose(i));
+   row.addEventListener('click',()=>choose(i));
+   row.addEventListener('keydown',e=>{
+     if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;
+     e.preventDefault();
+     rows[(i+rows.length+(['ArrowLeft','ArrowUp'].includes(e.key)?-1:1))%rows.length].focus();
    });
  });
+ let x,y;
+ stage.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+ stage.addEventListener('touchend',e=>{
+   const dx=e.changedTouches[0].clientX-x;
+   if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y))choose(current+(dx<0?1:-1));
+ },{passive:true});
 })();
 </script>
 </body></html>
