@@ -7,7 +7,7 @@
   background:linear-gradient(transparent 71%,var(--brand-lime) 71% 93%,transparent 93%);
 }
 .wd-intro-row { display:grid; grid-template-columns:1fr 1fr; margin-top:clamp(45px,6vw,90px); align-items:center; }
-.wd-code { width:min(62%,314px); fill:none; stroke:#efefef; stroke-width:20; }
+.wd-code { visibility:hidden; width:min(62%,314px); fill:none; stroke:#efefef; stroke-width:20; }
 .wd-intro-row p+p { margin-top:1em; }
 .wd-link,.wd-quote { display:inline-flex; align-items:center; justify-content:center; gap:25px; background:#000; color:white; border-radius:100px; padding:15px 22px; transition:background .25s,color .25s; letter-spacing:-.025em; font-size:15px; --dd-dot:var(--brand-lime); }
 .wd-link { margin-top:28px; }
