@@ -44,31 +44,9 @@
   }
 </style>
 <script defer src="about-hero.js?v=2"></script>
-<style>
-#top.inside-about h1{max-width:94%;font-size:clamp(46px,7.4vw,104px)}
-#top.inside-about.is-long h1{font-size:clamp(38px,5.9vw,90px)}
-@media(max-width:760px){#top.inside-about h1,#top.inside-about.is-long h1{font-size:clamp(36px,8vw,68px);white-space:normal}}
-.svc-intro{padding:clamp(70px,8vw,130px) 0}.svc-intro h2{max-width:1050px}
-.svc-intro .svc-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,6vw,96px);margin-top:40px;max-width:950px}
-.svc-services{background:#000;color:white;padding:clamp(70px,8vw,130px) 0;--dd-dot:var(--brand-lime)}
-.svc-services h2,.svc-capabilities h2,.svc-process h2,.svc-cta h2{font:400 var(--section-title-size)/1.04 var(--brand-font);letter-spacing:-.055em;margin:0}
-.svc-service-grid{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px);margin-top:46px}
-.svc-tabs{display:flex;flex-direction:column;border-top:1px solid #ffffff40}
-.svc-tabs button{font:inherit;font-size:clamp(16px,2vw,23px);color:#a6a6a6;background:none;text-align:left;border:0;border-bottom:1px solid #ffffff40;padding:20px 10px;cursor:pointer;display:flex;gap:12px;justify-content:space-between;align-items:center}
-.svc-tabs button[aria-selected=true]{color:var(--brand-lime)}.svc-tabs button[aria-selected=true] span{transform:rotate(45deg)}
-.svc-panel{min-height:300px;display:flex;flex-direction:column;justify-content:center;border:1px solid #ffffff35;border-radius:22px;padding:clamp(24px,4vw,58px);background:#101010}
-.svc-panel[hidden]{display:none}.svc-panel h3{font:400 clamp(29px,4vw,54px)/1.05 var(--brand-font);letter-spacing:-.05em;margin:0 0 20px}.svc-panel p{font-size:var(--body-copy-size);line-height:1.6;color:#ccc;margin:0 0 18px}
-.svc-panel ul{margin:0 0 22px;padding-left:20px;color:#ddd;line-height:1.7}.svc-panel li::marker{color:var(--brand-lime)}
-.svc-link{display:inline-flex;gap:12px;align-items:center;width:fit-content;color:var(--brand-lime);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px;line-height:1.35}
-.svc-capabilities{padding:clamp(70px,8vw,130px) 0;background:#000;color:#fff}
-.svc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:42px}
-.svc-card{min-height:260px;padding:clamp(24px,3vw,42px);border:1px solid #393939;border-radius:20px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;transition:background .3s,color .3s;background:#121212}
-.svc-card:hover,.svc-card:focus-within{background:var(--brand-lime);color:#000}.svc-card h3{font:400 clamp(26px,3vw,42px)/1.04 var(--brand-font);letter-spacing:-.05em;margin:0}.svc-card p{font-size:var(--body-copy-size);line-height:1.5;margin:0}.svc-card small{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
-.svc-process{padding:clamp(70px,8vw,130px) 0}.svc-steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.svc-steps li{border-top:2px solid #000;padding-top:22px}.svc-steps strong{font-weight:400;font-size:clamp(23px,2.5vw,36px);letter-spacing:-.04em}.svc-steps p{margin-top:13px!important}
-.svc-cta{padding:clamp(70px,8vw,130px) 0;text-align:center;background:#111;color:#fff;--dd-dot:var(--brand-lime)}.svc-cta h2{max-width:900px;margin:0 auto 28px}.svc-cta .svc-cta-btn{display:inline-flex;align-items:center;gap:30px;background:var(--brand-lime);border:1px solid var(--brand-lime);color:#000;padding:16px 26px;border-radius:60px;text-decoration:none;font-size:16px}.svc-cta .svc-cta-btn:hover{background:#fff;color:#000}
-@media(max-width:760px){.svc-intro .svc-copy,.svc-service-grid,.svc-cards{grid-template-columns:1fr}.svc-steps{grid-template-columns:1fr 1fr;gap:28px 18px}.svc-panel{min-height:0}.svc-card{min-height:190px}.svc-tabs button{padding:14px 4px}.svc-service-grid{margin-top:28px}}@media(max-width:370px){.svc-steps{grid-template-columns:1fr}}
-</style></head>
-<body class="at-about-hero"><header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+</head>
+<body class="at-about-hero">
+    <header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
                 alt="Decode Digital"></a>
         <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
                 id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
@@ -111,7 +89,195 @@
             </div>
         </div>
     </nav>
-<main><section class="inside-about" id="top" aria-labelledby="page-title"><canvas aria-hidden="true"></canvas><h1 id="page-title"><span>Automation</span> <em>&amp; AI</em></h1></section><section class="ab-light svc-intro" aria-labelledby="approach"><div class="ab-wrap"><p class="ab-label">Our approach</p><h2 id="approach">Stop paying people to copy and paste.</h2><div class="svc-copy"><p>Many businesses rely on spreadsheets, WhatsApp forwards and someone’s memory. We find repetitive processes and turn them into systems that run more reliably.</p><p>We build the workflows you actually need, connect your tools, and hand them over with clear documentation.</p></div></div></section><section class="svc-services" id="services" aria-labelledby="service-heading"><div class="ab-wrap"><p class="ab-label">What we do</p><h2 id="service-heading">Automation &amp; AI services.</h2><div class="svc-service-grid"><div class="svc-tabs" role="tablist" aria-label="Service offerings"><button type="button" role="tab" id="tab-0" aria-controls="detail-0" aria-selected="true" tabindex="0">Leads, CRM &amp; client workflows <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-1" aria-controls="detail-1" aria-selected="false" tabindex="-1">Operations &amp; business processes <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-2" aria-controls="detail-2" aria-selected="false" tabindex="-1">AI assistants &amp; document automation <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-3" aria-controls="detail-3" aria-selected="false" tabindex="-1">AI content &amp; multi-agent workflows <span aria-hidden="true">↗</span></button></div><div><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-0" aria-labelledby="tab-0"><h3>Leads, CRM &amp; client workflows</h3><p>Capture, route and follow up with enquiries without repetitive manual steps.</p><ul><li>Website and form integrations</li><li>Lead routing and follow-up</li><li>CRM and client workflow automation</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-1" aria-labelledby="tab-1" hidden><h3>Operations &amp; business processes</h3><p>Connect quotations, orders, inventory, fulfilment, approvals and reporting.</p><ul><li>Approvals and escalations</li><li>Recurring reports and alerts</li><li>Order and inventory workflows</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-2" aria-labelledby="tab-2" hidden><h3>AI assistants &amp; document automation</h3><p>Build assistants using your business documents and information.</p><ul><li>Document processing and extraction</li><li>Summarisation and internal knowledge</li><li>Human review and relevant access controls</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-3" aria-labelledby="tab-3" hidden><h3>AI content &amp; multi-agent workflows</h3><p>Create AI-assisted pipelines with human review and clear quality checks.</p><ul><li>Research and drafting workflows</li><li>Content review and validation</li><li>Multi-agent coordination</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article></div></div></div></section><section class="svc-capabilities" aria-labelledby="capabilities"><div class="ab-wrap"><p class="ab-label">How we work</p><h2 id="capabilities">Built around your business.</h2><div class="svc-cards"><article class="svc-card"><small>Workflows &amp; operations</small><h3>Built to run.</h3><p>Lead capture, approvals, alerts, tasks and reporting.</p></article><article class="svc-card"><small>Integrations &amp; systems</small><h3>Built to connect.</h3><p>CRMs, forms, APIs, dashboards and spreadsheet automation.</p></article><article class="svc-card"><small>Platforms &amp; infrastructure</small><h3>Built to integrate.</h3><p>Google Workspace, Zoho, WordPress and custom backend systems.</p></article></div></div></section><section class="ab-light svc-process" aria-labelledby="process-title"><div class="ab-wrap"><p class="ab-label">Our process</p><h2 id="process-title">From discovery to delivery.</h2><ol class="svc-steps"><li><strong>Audit</strong><p>Identify time-consuming processes and repetitive manual work.</p></li><li><strong>Map</strong><p>Define integrations, data flows and review points.</p></li><li><strong>Build</strong><p>Develop and test automation around real business workflows.</p></li><li><strong>Handover</strong><p>Document the system and support continued improvements.</p></li></ol></div></section><section class="svc-cta" id="proposal" aria-labelledby="proposal-title"><div class="ab-wrap"><h2 id="proposal-title">Let’s automate it.</h2><a class="svc-cta-btn" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20would%20like%20to%20discuss%20an%20automation%20and%20AI%20project." target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a></div></section><footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
+<main>
+  <section class="inside-about ab-hero" id="top" aria-labelledby="page-title">
+    <canvas aria-hidden="true"></canvas>
+    <h1 id="page-title"><span>Automation</span> <em>&amp; AI</em></h1>
+  </section>
+  <section class="ab-light wd-intro" aria-labelledby="approach">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6 2 12l6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>Our approach</p>
+      <h2 id="approach">Stop paying people <span>to copy</span> <mark>and paste.</mark></h2>
+      <div class="wd-intro-row">
+        <svg class="wd-code" viewBox="0 0 240 120" aria-hidden="true"><path pathLength="1" d="M75 18 19 60l56 42M165 18l56 42-56 42M136 4l-32 112"/></svg>
+        <div><p>Many businesses rely on spreadsheets, WhatsApp forwards and someone’s memory. We find repetitive processes and turn them into systems that run more reliably.</p>
+          <p>We build the workflows you actually need, connect your tools, and hand them over with clear documentation.</p>
+          <a class="wd-link" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="services" class="wd-services" data-fluid aria-labelledby="services-title">
+    <div class="wd-stage">
+      <div class="ab-wrap">
+        <div class="wd-head">
+          <h2 id="services-title">What we do<em>.</em></h2>
+          <div class="wd-controls">
+            <output aria-live="polite">01 / 04</output>
+            <button type="button" aria-label="Previous service">↑</button>
+            <button type="button" aria-label="Next service">↓</button>
+          </div>
+        </div>
+        <div class="wd-browser">
+          <nav class="wd-index" aria-label="Automation &amp; AI services">
+            <button type="button" aria-controls="offering-0" aria-pressed="true">Leads, CRM &amp; client workflows</button>
+            <button type="button" aria-controls="offering-1" aria-pressed="false">Operations &amp; business processes</button>
+            <button type="button" aria-controls="offering-2" aria-pressed="false">AI assistants &amp; document automation</button>
+            <button type="button" aria-controls="offering-3" aria-pressed="false">AI content &amp; multi-agent workflows</button>
+          </nav>
+          <div class="wd-panels">
+<article id="offering-0" class="wd-panel is-active" aria-labelledby="name-0">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Lead pipeline</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">CRM workflow</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-0" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-0)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">New leads</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Follow-ups</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-0">Leads, CRM &amp; client workflows</h3>
+              <div class="wd-info">
+                <p>Capture, route and follow up with enquiries without repetitive manual steps.</p>
+                <ul><li>Website and form integrations</li><li>Lead routing and follow-up</li><li>CRM and client workflow automation</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="0">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-1" class="wd-panel" aria-labelledby="name-1">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">Operations</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Process monitor</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-1" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-1)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Tasks</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Approvals</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-1">Operations &amp; business processes</h3>
+              <div class="wd-info">
+                <p>Connect quotations, orders, inventory, fulfilment, approvals and reporting.</p>
+                <ul><li>Approvals and escalations</li><li>Recurring reports and alerts</li><li>Order and inventory workflows</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="1">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-2" class="wd-panel" aria-labelledby="name-2">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">AI assistant</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Document review</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-2" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-2)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Sources</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Answers</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-2">AI assistants &amp; document automation</h3>
+              <div class="wd-info">
+                <p>Build assistants using your business documents and information.</p>
+                <ul><li>Document processing and extraction</li><li>Summarisation and internal knowledge</li><li>Human review and relevant access controls</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="2">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+<article id="offering-3" class="wd-panel" aria-labelledby="name-3">
+              <div class="wd-picture" aria-hidden="true">
+                <svg viewBox="0 0 400 400" focusable="false">
+                  <rect x="0" y="0" width="400" height="34" rx="0" fill="#2a2a2a"/><circle cx="17" cy="17" r="4" fill="#888"/><circle cx="31" cy="17" r="4" fill="#888"/><circle cx="45" cy="17" r="4" fill="#888"/><rect x="84" y="7" width="232" height="20" rx="10" fill="#393939"/><path d="M371 17h12m-6-6v12" fill="none" stroke="#ccc" stroke-width="1.5"/><text x="200" y="21" fill="#ddd" font-size="11" text-anchor="middle">demo.example</text>
+                  <g class="wd-screen"><rect x="0" y="34" width="400" height="366" rx="0" fill="#171717"/><text x="19" y="73" fill="white" font-size="23" font-weight="600" letter-spacing="-1">AI workflow</text><circle cx="363" cy="65" r="17" fill="#e5ff52"/><text x="354" y="70" fill="#111" font-size="13" font-weight="600" letter-spacing="0">JD</text><path d="M0 95H400M68 95V400" fill="none" stroke="#393939" stroke-width="1"/><rect x="13" y="109" width="42" height="42" rx="10" fill="#e5ff52"/><path d="M26 139v-10m8 10v-17m8 17v-13" fill="none" stroke="#111" stroke-width="3"/><path d="M24 179h19v16H24zM24 185h19M24 218h19m-19 7h19m-19 7h13M24 259h19v16H24zM30 259v16" fill="none" stroke="#aaa" stroke-width="1.8"/><text x="93" y="130" fill="white" font-size="22" font-weight="500" letter-spacing="-0.8">Content pipeline</text><text x="304" y="128" fill="#ccc" font-size="12" font-weight="400" letter-spacing="0">Demo</text><path d="M94 166H376M94 203H376M94 240H376M94 275H376" fill="none" stroke="#393939" stroke-width="1"/><defs><linearGradient id="chart-fill-3" x2="0" y2="1"><stop stop-color="#e5ff52" stop-opacity=".45"/><stop offset="1" stop-color="#e5ff52" stop-opacity="0"/></linearGradient></defs><path d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146V276H104Z" fill="url(#chart-fill-3)"/><path class="wd-graph" pathLength="1" fill="none" stroke="#e5ff52" stroke-width="3" d="M104 257 127 235 145 241 178 206 203 216 230 185 245 204 288 176 310 190 363 146"/><circle cx="363" cy="146" r="5" fill="#e5ff52"/><rect x="93" y="298" width="133" height="80" rx="10" fill="#292929"/><rect x="238" y="298" width="138" height="80" rx="10" fill="#292929"/><text x="107" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Drafts</text><text x="107" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text><text x="252" y="323" fill="#ccc" font-size="14" font-weight="400" letter-spacing="0">Review</text><text x="252" y="360" fill="white" font-size="30" font-weight="500" letter-spacing="-1">—</text></g>
+                </svg>
+              </div>
+              <h3 id="name-3">AI content &amp; multi-agent workflows</h3>
+              <div class="wd-info">
+                <p>Create AI-assisted pipelines with human review and clear quality checks.</p>
+                <ul><li>Research and drafting workflows</li><li>Content review and validation</li><li>Multi-agent coordination</li></ul>
+                <a href="#proposal" class="wd-link" data-choice="3">Get a quote <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wd-build" data-fluid aria-labelledby="build-title">
+    <div class="ab-wrap">
+      <div class="wd-build-head">
+        <h2 id="build-title">How we build<em>.</em></h2>
+        <p>We automate around the way your business actually works, from moving data between tools to reducing repetitive administration.</p>
+      </div>
+      <div class="wd-cards">
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-0" style="--tile:0%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 12 3l8 4-8 4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>Workflows &amp; operations</span>
+              <strong>Built to run.</strong><span class="wd-summary">Lead capture, approvals, alerts, tasks and reporting.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-0" aria-hidden="true">
+              <span class="wd-card-label">01 / Workflows &amp; operations</span>
+              <span class="wd-detail"><span><strong>Lead workflows</strong>Capture, route and follow up automatically.</span><span><strong>Internal operations</strong>Approvals, alerts and recurring administration.</span><span><strong>Reporting automation</strong>Generate regular reports and summaries.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-1" style="--tile:50%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M15 3 9 21"/></svg>Integrations &amp; systems</span>
+              <strong>Built to connect.</strong><span class="wd-summary">CRMs, forms, APIs, dashboards and spreadsheet automation.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-1" aria-hidden="true">
+              <span class="wd-card-label">02 / Integrations &amp; systems</span>
+              <span class="wd-detail"><span><strong>CRM, forms &amp; website</strong>Sync leads across your key tools.</span><span><strong>APIs &amp; integrations</strong>Connect platforms and custom workflows.</span><span><strong>Spreadsheet to system</strong>Replace manual tasks with structured automation.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="wd-card" aria-expanded="false" aria-controls="details-2" style="--tile:100%">
+          <span class="wd-inner">
+            <span class="wd-face wd-front">
+              <span class="wd-art" aria-hidden="true"></span>
+              <span class="wd-card-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6c0 5 6 9 9 10 3-1 9-5 9-10V6zM8 12l3 3 5-6"/></svg>Platforms &amp; infrastructure</span>
+              <strong>Built to integrate.</strong><span class="wd-summary">Google Workspace, Zoho, WordPress and custom backend systems.</span>
+              <span class="wd-action">View details <span aria-hidden="true">＋</span></span>
+            </span>
+            <span class="wd-face wd-back" id="details-2" aria-hidden="true">
+              <span class="wd-card-label">03 / Platforms &amp; infrastructure</span>
+              <span class="wd-detail"><span><strong>Google Workspace &amp; Zoho</strong>Apps Script and platform automation.</span><span><strong>Web &amp; backend systems</strong>WordPress, Node.js, Postgres, APIs and webhooks.</span><span><strong>In-house systems</strong>Build around your requirements and data boundaries.</span></span>
+              <span class="wd-action">Back <span aria-hidden="true">↩</span></span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="ab-light wd-process" id="process" aria-labelledby="process-title">
+    <div class="wd-process-frame">
+      <div class="ab-wrap">
+        <p class="ab-label">Our process</p>
+        <div class="wd-process-body">
+          <h2 id="process-title">From manual work to <mark>automation</mark>.</h2>
+          <p class="wd-process-intro">We map, build and document systems around your actual workflows.</p>
+          <ol class="wd-steps">
+<li><span>Step – 01</span><h3>Audit &amp; map</h3><p>Identify repetitive work, integrations, data flows and review points.</p></li>
+<li><span>Step – 02</span><h3>Build &amp; test</h3><p>Develop workflows and validate them using realistic tasks.</p></li>
+<li><span>Step – 03</span><h3>Handover &amp; support</h3><p>Document the system, train your team and improve it over time.</p></li>
+</ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="ab-light wd-proposal" id="proposal" aria-labelledby="proposal-title">
+    <div class="ab-wrap">
+      <p class="ab-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg>Start a project</p>
+      <h2 id="proposal-title">What should we automate?</h2>
+      <div class="wd-request">
+        <label for="project-type">I need</label>
+        <div class="wd-picker">
+          <select id="project-type">
+<option>lead and CRM automation</option>
+<option>business process automation</option>
+<option>an AI assistant</option>
+<option>AI content workflows</option>
+</select>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8"/></svg>
+        </div>
+        <a class="wd-quote" target="_blank" rel="noopener noreferrer" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20need%20lead%20and%20CRM%20automation.%20Could%20you%20send%20me%20a%20proposal%3F">Let’s automate it <svg class="wd-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
    <div class="dd-footer-top">
     <div class="dd-footer-intro">
      <p class="dd-footer-eyebrow">DECODE DIGITAL</p>
@@ -157,45 +323,71 @@
     <span>© DECODE DIGITAL · SINCE 2018</span>
     <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
    </div>
-  </footer></main>
-<script>(() => {
-  const find = selector => document.querySelector(selector);
-  const root = document.documentElement;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const menu = find('#menu'), toggle = find('#menu-toggle'), close = find('#menu-close');
-  const services = find('#menu-services-toggle'), list = find('#menu-services-list');
-  function showServices(open) {
-    services.setAttribute('aria-expanded', String(open));
-    list.hidden = !open;
+  </footer>
+    </main>
+<script src="web-development.js?v=compact-menu-1"></script>
+<script src="cursor-fluid.js?v=wd-scroll-1"></script>
+<script>
+(() => {
+  const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (forced-colors: none)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const dot = document.createElement('div');
+  dot.id = 'dd-pointer-dot';
+  dot.setAttribute('aria-hidden', 'true');
+  dot.hidden = true;
+  document.body.append(dot);
+
+  let x, y, targetX, targetY, frame = 0, last = 0;
+  function hide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    dot.hidden = true;
   }
-  function showMenu(open) {
-    menu.hidden = !open;
-    toggle.setAttribute('aria-expanded', String(open));
-    document.body.classList.toggle('menu-open', open);
-    if (open) close.focus();
-    else showServices(false);
-  }
-  toggle.onclick = () => showMenu(menu.hidden);
-  services.onclick = () => showServices(list.hidden);
-  close.onclick = () => { showMenu(false); toggle.focus(); };
-  menu.addEventListener('click', e => { if (e.target.closest('a')) showMenu(false); });
-  document.addEventListener('pointerdown', e => {
-    if (!menu.hidden && !menu.contains(e.target) && !toggle.contains(e.target)) showMenu(false);
-  });
-  document.addEventListener('keydown', e => {
-    if (menu.hidden) return;
-    if (e.key === 'Escape') close.click();
-    if (e.key === 'Tab') {
-      const last = menu.querySelector('.menu-social a:last-child');
-      if (e.shiftKey && document.activeElement === close) { e.preventDefault(); last.focus(); }
-      if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); close.focus(); }
+  function update(now) {
+    frame = 0;
+    const dt = Math.min(64, now - last);
+    last = now;
+    const follow = reduce.matches ? 1 : 1 - Math.exp(-dt / 65);
+    x += (targetX - x) * follow;
+    y += (targetY - y) * follow;
+    if (Math.hypot(targetX - x, targetY - y) < .25) {
+      x = targetX;
+      y = targetY;
+    } else {
+      frame = requestAnimationFrame(update);
     }
-  });
+    const under = document.elementFromPoint(x, y);
+    if (!under) return hide();
+    const layer = under.closest('dialog[open]') || document.body;
+    if (dot.parentNode !== layer) layer.append(dot);
+    dot.style.backgroundColor = getComputedStyle(under).getPropertyValue('--dd-dot');
+    dot.style.transform = 'translate3d(' + (x - 7) + 'px,' + (y - 7) + 'px,0)';
+  }
+  function schedule() {
+    if (frame || dot.hidden) return;
+    last = performance.now();
+    frame = requestAnimationFrame(update);
+  }
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || !enabled.matches) return hide();
+    targetX = e.clientX;
+    targetY = e.clientY;
+    if (dot.hidden) {
+      x = targetX;
+      y = targetY;
+      dot.hidden = false;
+    }
+    schedule();
+  }, {passive:true});
+  addEventListener('scroll', schedule, {passive:true, capture:true});
+  addEventListener('pointerout', e => { if (!e.relatedTarget) hide(); });
+  addEventListener('blur', hide);
+  addEventListener('pointercancel', hide);
+  document.addEventListener('visibilitychange', hide);
+  document.addEventListener('close', hide, true);
+  enabled.addEventListener('change', hide);
+})();
+</script>
+</body>
 
-
-const tabs=[...document.querySelectorAll('.svc-tabs [role=tab]')];function selectTab(i,focus){tabs.forEach((tab,j)=>{tab.setAttribute('aria-selected',String(i===j));tab.tabIndex=i===j?0:-1;document.getElementById(tab.getAttribute('aria-controls')).hidden=i!==j;});if(focus)tabs[i].focus();}
-tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectTab(i,false));tab.addEventListener('keydown',e=>{let n=i;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();selectTab(n,true);});});
-function headerTone(){document.body.classList.toggle('white-services',[...document.querySelectorAll('.ab-light')].some(el=>{const r=el.getBoundingClientRect();return r.top<=44&&r.bottom>44;}));}
-addEventListener('scroll',headerTone,{passive:true});addEventListener('resize',headerTone);headerTone();
-})();</script>
-</body></html>
+</html>
