@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Selected Work — Decode Digital</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=2">
+    <meta name="description"
+        content="Explore six websites designed and built by Decode Digital, from film and photography portfolios to finance and infrastructure.">
+    <link rel="stylesheet" href="style.css?v=white-menu-2">
+<link rel="stylesheet" href="process-why.css?v=mobile-footer-37">
+<link rel="stylesheet" href="brand-finish.css?v=compact-menu-1">
+<link rel="stylesheet" href="entrance-motion.css?v=9">
+<link rel="stylesheet" href="call.css?v=1">
+<style>
+body.work{margin:0;background:#080808;color:white;overflow-x:hidden}
+.work header{z-index:80}
+.wk,.wk *{box-sizing:border-box}
+.wk{--acid:var(--brand-lime,#e5ff52);font-weight:500;letter-spacing:-.035em}
+.wk :is(h1,p,figure){margin:0}
+.wk a,.wk button{color:inherit;text-decoration:none;font:inherit;letter-spacing:inherit;cursor:pointer}
+.wk button{background:none;border:0;padding:0;text-align:left}
+.wk-cover{position:relative;height:100svh;min-height:560px;display:grid;place-items:center;isolation:isolate;overflow:hidden}
+.wk-cover>img{position:absolute;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.44);z-index:-2;animation:wkZoom 16s ease-in-out infinite alternate}
+@keyframes wkZoom{to{transform:scale(1.12)}}
+.wk-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0009,transparent 40%,#0005);z-index:-1}
+.wk .wk-sheet{width:min(42vw,55svh,600px);aspect-ratio:.85;background:white;color:black;display:flex;flex-direction:column;justify-content:space-between;padding:1.6%;container-type:inline-size;transition:transform .5s}
+.wk-sheet:hover{transform:rotate(-2deg)}
+.wk-meta,.wk-foot,.wk-label{display:flex;justify-content:space-between;align-items:center;font-size:clamp(13px,1vw,18px);letter-spacing:-.035em}
+.wk h1{font:inherit;font-size:10.4cqw;line-height:.95;letter-spacing:-.075em;margin-top:.45rem;text-transform:none;color:black}
+.wk-mark{width:11cqw;height:11cqw;display:grid;place-items:center;background:var(--acid);border-radius:50%;font-size:6cqw}
+.wk-foot{position:absolute;bottom:4%;left:4%;right:4%}
+.wk-foot span:last-child{color:var(--acid)}
+.wk-gallery{min-height:100svh;position:relative;display:grid;grid-template-columns:42% 53%;gap:5%;align-content:center;padding:9rem 5vw 7rem;background:#090909}
+.wk-list{align-self:center}
+.wk-label{padding-bottom:2rem}
+.wk-label span,.wk button[aria-pressed=true] small,.wk .wk-visit:hover{color:var(--acid)}
+.wk .wk-row{display:flex;align-items:center;width:100%;gap:1.2vw;border-top:1px solid #ffffff30;padding:1.1vw 0;color:#999;font-size:3.05vw;letter-spacing:-.065em;line-height:1.1;transition:color .25s}
+.wk .wk-row[aria-pressed=true]{color:white}
+.wk-row small{font-size:clamp(11px,.9vw,16px);letter-spacing:-.02em}
+.wk-image{display:block;position:relative;aspect-ratio:1024/700;overflow:hidden;background:#161616}
+.wk-image img{position:absolute;width:100%;height:100%;inset:0;opacity:0;transform:scale(1.06);transition:opacity .35s,transform .7s}
+.wk-image img.active{opacity:1;transform:none}
+.wk-image:hover img.active{transform:scale(1.035)}
+.wk figcaption{padding-top:1rem;gap:12px}
+.wk-visit{border-bottom:1px solid;white-space:nowrap}
+.work .dd-footer{opacity:1;transform:none;visibility:visible}
+@media(max-width:800px){
+.wk .wk-sheet{width:min(78vw,54svh);padding:4vw}
+.wk-gallery{display:flex;flex-direction:column-reverse;gap:2rem;padding:6rem 5vw 4rem;justify-content:center}
+.wk-list{width:100%}
+.wk .wk-row{font-size:clamp(23px,6vw,36px);gap:18px;padding:12px 0}
+.wk-label{padding-bottom:1rem}
+}
+@media(prefers-reduced-motion:reduce){.wk *{animation:none!important;transition:none!important}}
+</style></head>
+<body class="work" id="top">
+<header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+                alt="Decode Digital"></a>
+        <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
+                id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
+    </header>
+    <nav id="menu" aria-label="Main navigation" hidden>
+        <div class="menu-drawer-top">
+            <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
+            <a class="menu-talk" href="contact.html#enquiry">LET’S TALK</a>
+        </div>
+        <div class="menu-primary">
+            <a href="index.html#home">Home</a>
+            <a href="about.html">About</a>
+            <div class="menu-services">
+                <button type="button" id="menu-services-toggle" class="menu-services-toggle" aria-expanded="false" aria-controls="menu-services-list">
+                    Services <span aria-hidden="true">＋</span>
+                </button>
+                <div class="menu-services-list" id="menu-services-list" hidden>
+                    <a href="web-development.html">Web Development</a>
+                    <a href="digital-marketing.html">Digital Marketing</a>
+                    <a href="automation-and-ai.html">Automation &amp; AI</a>
+                    <a href="website-care-and-amc.html">Website Care (AMC)</a>
+                    <a href="ipo-website-audits-revamp.html">IPO Website Audit &amp; Revamp</a>
+                </div>
+            </div>
+            <a href="work.html" aria-current="page">Work</a>
+            <a href="contact.html">Contact</a>
+            <a class="menu-story" href="about.html#story"><span aria-hidden="true">✦</span>THE DECODE DIGITAL STORY</a>
+        </div>
+        <div class="menu-contact">
+            <span class="menu-contact-label">BUSINESS ENQUIRY</span>
+            <div><span>E.</span><a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a></div>
+            <div><span>P.</span><a href="tel:+919833263344">+91 9833263344</a></div>
+        </div>
+        <div class="menu-social">
+            <span class="menu-contact-label">SOCIAL</span>
+            <div>
+                <a href="https://www.linkedin.com/company/decodedigitalagency/?originalSubdomain=in" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.facebook.com/decodedigitalcom/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.instagram.com/decode.digital/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+    </nav>
+<main class="wk">
+<section class="wk-cover">
+<img src="assets/portfolio/gilles.png" alt="" fetchpriority="high">
+<a class="wk-sheet" href="#projects">
+<div class="wk-meta"><span>Decode Digital</span><span>Mumbai, India</span></div>
+<div><div class="wk-meta">Web design &amp; development<span class="wk-mark" aria-hidden="true">↓</span></div>
+<h1>Work that speaks<br>for itself.</h1></div>
+</a>
+<a class="wk-foot" href="#projects"><span>Selected work</span><span>Explore projects (06) ↓</span></a>
+</section>
+<section class="wk-gallery" id="projects" aria-label="Selected work">
+<div class="wk-list">
+<div class="wk-label">Project index <span id="wk-count">01 / 06</span></div>
+<button class="wk-row" type="button" aria-pressed="true" data-site="https://saffronmagicworks.com/" data-description="Film production website"><small>{ 01 }</small>Saffron Magicworks</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://gillesnicolet.com/" data-description="Photographer portfolio"><small>{ 02 }</small>Gilles Nicolet</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://laserpowerinfra.com/" data-description="Power infrastructure website"><small>{ 03 }</small>Laser Power &amp; Infra</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://cinerdee.com/" data-description="Cinematography portfolio"><small>{ 04 }</small>Cinerdee</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://novaaone.com/" data-description="Luxury real estate website"><small>{ 05 }</small>Novaa One</button>
+<button class="wk-row" type="button" aria-pressed="false" data-site="https://kedaara.com/" data-description="Private equity website"><small>{ 06 }</small>Kedaara</button>
+</div>
+<figure>
+<a class="wk-image" href="https://saffronmagicworks.com/" target="_blank" rel="noopener" aria-label="Visit Saffron Magicworks">
+<img class="active" src="assets/portfolio/saffron.png" alt="" width="1024" height="700">
+<img class="" src="assets/portfolio/gilles.png" alt="" width="1024" height="700">
+<img class="" src="assets/portfolio/laser.png" alt="" width="1024" height="700">
+<img class="" src="assets/portfolio/cinerdee.png" alt="" width="1024" height="700">
+<img class="" src="assets/portfolio/novaa.png" alt="" width="1024" height="700">
+<img class="" src="assets/portfolio/kedaara.png" alt="" width="1024" height="700">
+</a>
+<figcaption class="wk-meta"><span aria-live="polite">Film production website</span><a class="wk-visit" href="https://saffronmagicworks.com/" target="_blank" rel="noopener">Visit site ↗</a></figcaption>
+</figure>
+</section>
+</main>
+<footer class="dd-footer" id="contact" aria-labelledby="dd-footer-title">
+   <div class="dd-footer-top">
+    <div class="dd-footer-intro">
+     <p class="dd-footer-eyebrow">DECODE DIGITAL</p>
+     <h2 class="dd-footer-title" id="dd-footer-title">Helping<br>businesses<br>scale &amp; grow.</h2>
+     <nav class="dd-footer-socials" aria-label="Social links">
+      <a href="https://www.linkedin.com/company/decodedigitalagency/?originalSubdomain=in" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="3"/><path d="M6.5 8.5v5M6.5 6.25v.01M10 13.5v-5M10 10.5c0-2.6 3.5-2.6 3.5 0v3"/></svg></a>
+      <a href="https://api.whatsapp.com/send/?phone=919833263344&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.7 9.6a6.7 6.7 0 0 1-9.9 5.9L3 16.5l1-3.5a6.7 6.7 0 1 1 12.7-3.4Z"/><path d="M7.2 7.1c.3-.6.7-.5 1-.2l.8 1.4c.2.3 0 .6-.3.9l-.4.4c.5 1 1.3 1.8 2.4 2.3l.4-.5c.2-.3.5-.4.8-.2l1.3.7c.4.2.5.6.2 1-.4.6-1.1.8-1.8.6-2.2-.7-4.3-2.7-4.8-4.8-.2-.6 0-1.2.4-1.6Z"/></svg></a>
+      <a href="https://www.facebook.com/decodedigitalcom/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11.5 17v-6h2l.3-2.4h-2.3V7.1c0-.7.2-1.2 1.2-1.2H14V3.8c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.6H7v2.4h1.9v6"/></svg></a>
+      <a href="https://www.instagram.com/decode.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="4"/><circle cx="10" cy="10" r="3.3"/><circle cx="14.7" cy="5.6" r=".7" class="dd-footer-icon-dot"/></svg></a>
+     </nav>
+    </div>
+    <nav class="dd-footer-quicklinks" aria-label="Quick links">
+     <h3>Quick links</h3>
+     <div class="dd-footer-pills">
+      <div class="dd-footer-pill-row dd-footer-main-links">
+       <a href="index.html#home">Home</a>
+       <a href="about.html">About</a>
+       <a href="work.html">Our Work</a>
+       <a href="contact.html">Contact</a>
+      </div>
+      <div class="dd-footer-pill-row dd-footer-service-links">
+       <a href="web-development.html">Web Development</a>
+       <a href="digital-marketing.html">Digital Marketing</a>
+       <a href="automation-and-ai.html">Automation &amp; AI</a>
+       <a href="website-care-and-amc.html">Website Care (AMC)</a>
+       <a href="ipo-website-audits-revamp.html">IPO Audits &amp; Revamp</a>
+      </div>
+     </div>
+    </nav>
+    <div class="dd-footer-contact">
+     <h3>Contact</h3>
+     <a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a>
+     <a href="tel:+919833263344">+91 9833263344</a>
+    </div>
+   </div>
+   <a class="dd-footer-wordmark" href="index.html#home" aria-label="Decode Digital home">
+    <span class="dd-footer-wordmark-track" aria-hidden="true">
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+    </span>
+   </a>
+   <div class="dd-footer-bottom">
+    <span>© DECODE DIGITAL · SINCE 2018</span>
+    <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+   </div>
+  </footer>
+<script>
+(() => {
+  const find = selector => document.querySelector(selector);
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const menu = find('#menu'), toggle = find('#menu-toggle'), close = find('#menu-close');
+  const services = find('#menu-services-toggle'), list = find('#menu-services-list');
+  function showServices(open) {
+    services.setAttribute('aria-expanded', String(open));
+    list.hidden = !open;
+  }
+  function showMenu(open) {
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('menu-open', open);
+    if (open) close.focus();
+    else showServices(false);
+  }
+  toggle.onclick = () => showMenu(menu.hidden);
+  services.onclick = () => showServices(list.hidden);
+  close.onclick = () => { showMenu(false); toggle.focus(); };
+  menu.addEventListener('click', e => { if (e.target.closest('a')) showMenu(false); });
+  document.addEventListener('pointerdown', e => {
+    if (!menu.hidden && !menu.contains(e.target) && !toggle.contains(e.target)) showMenu(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (menu.hidden) return;
+    if (e.key === 'Escape') close.click();
+    if (e.key === 'Tab') {
+      const last = menu.querySelector('.menu-social a:last-child');
+      if (e.shiftKey && document.activeElement === close) { e.preventDefault(); last.focus(); }
+      if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); close.focus(); }
+    }
+  });
+
+})();
+(() => {
+ const rows = [...document.querySelectorAll('.wk-row')];
+ const images = document.querySelectorAll('.wk-image img');
+ function choose(row,i){
+   rows.forEach((item,j)=>{
+     item.setAttribute('aria-pressed', i===j);
+     images[j].classList.toggle('active',i===j);
+   });
+   document.querySelector('#wk-count').textContent='0'+(i+1)+' / 06';
+   document.querySelector('.wk-image').setAttribute('aria-label','Visit '+row.lastChild.textContent);
+   document.querySelectorAll('.wk-image,.wk-visit').forEach(a=>a.href=row.dataset.site);
+   document.querySelector('.wk-meta [aria-live]').textContent=row.dataset.description;
+ }
+ rows.forEach((row,i)=>{
+   row.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')choose(row,i)});
+   row.addEventListener('focus',()=>choose(row,i));
+   row.addEventListener('click',()=>choose(row,i));
+ });
+})();
+</script>
+</body></html>
