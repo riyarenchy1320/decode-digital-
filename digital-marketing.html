@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Digital Marketing — Decode Digital</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon.png?v=2">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg?v=2">
+    <meta name="description" content="Marketing budgets get wasted when search, social and paid media are managed separately. We bring every channel together under one strategy and one shared content calendar.">
+    <link rel="stylesheet" href="style.css?v=white-menu-2">
+<link rel="stylesheet" href="process-why.css?v=mobile-footer-37">
+<link rel="stylesheet" href="brand-finish.css?v=compact-menu-1">
+<link rel="stylesheet" href="entrance-motion.css?v=9">
+<link rel="stylesheet" href="call.css?v=1">
+<style>
+/* Keep the native pointer and let a separate dot follow its tip. */
+:root { --dd-dot: var(--brand-lime, #e5ff52); }
+:is(.pf-section, .pf-dialog, .di-section, .dx-why-track, #menu, .dd-book, .talk, .dx-process-card),
+:is(.white-services, .services-white, .why-white-header) header,
+.dd-footer :is(.dd-footer-pills, .dd-footer-socials) a:hover { --dd-dot: #000; }
+:is(.white-services, .services-white, .why-white-header) header .talk { --dd-dot: var(--brand-lime); }
+#dd-pointer-dot {
+  position: fixed; top: 0; left: 0; z-index: 10000;
+  width: 14px; height: 14px; border-radius: 50%;
+  transform: translate(-100%,-100%); pointer-events: none; user-select: none; will-change: transform;
+}
+@media (any-hover: hover) and (any-pointer: fine) {
+  body { cursor: default; }
+}
+</style>
+<link rel="stylesheet" href="about.css?v=9">
+<link rel="stylesheet" href="web-development.css?v=8">
+<link rel="stylesheet" href="about-hero.css?v=2">
+<style>
+  /* Reuse the About hero without the former vertical heading drift. */
+  #top.inside-about h1 { translate: none; text-align: center; margin: 0; }
+  @media (max-width: 760px) {
+    #top.inside-about h1 { font-size: clamp(38px, 10vw, 76px); white-space: normal; padding-inline: 20px; }
+  }
+  @media (max-width: 560px) {
+    #top.inside-about h1 span, #top.inside-about h1 em { display: block; }
+  }
+</style>
+<script defer src="about-hero.js?v=2"></script>
+<style>
+#top.inside-about h1{max-width:94%;font-size:clamp(46px,7.4vw,104px)}
+#top.inside-about.is-long h1{font-size:clamp(38px,5.9vw,90px)}
+@media(max-width:760px){#top.inside-about h1,#top.inside-about.is-long h1{font-size:clamp(36px,8vw,68px);white-space:normal}}
+.svc-intro{padding:clamp(70px,8vw,130px) 0}.svc-intro h2{max-width:1050px}
+.svc-intro .svc-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,6vw,96px);margin-top:40px;max-width:950px}
+.svc-services{background:#000;color:white;padding:clamp(70px,8vw,130px) 0;--dd-dot:var(--brand-lime)}
+.svc-services h2,.svc-capabilities h2,.svc-process h2,.svc-cta h2{font:400 var(--section-title-size)/1.04 var(--brand-font);letter-spacing:-.055em;margin:0}
+.svc-service-grid{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px);margin-top:46px}
+.svc-tabs{display:flex;flex-direction:column;border-top:1px solid #ffffff40}
+.svc-tabs button{font:inherit;font-size:clamp(16px,2vw,23px);color:#a6a6a6;background:none;text-align:left;border:0;border-bottom:1px solid #ffffff40;padding:20px 10px;cursor:pointer;display:flex;gap:12px;justify-content:space-between;align-items:center}
+.svc-tabs button[aria-selected=true]{color:var(--brand-lime)}.svc-tabs button[aria-selected=true] span{transform:rotate(45deg)}
+.svc-panel{min-height:300px;display:flex;flex-direction:column;justify-content:center;border:1px solid #ffffff35;border-radius:22px;padding:clamp(24px,4vw,58px);background:#101010}
+.svc-panel[hidden]{display:none}.svc-panel h3{font:400 clamp(29px,4vw,54px)/1.05 var(--brand-font);letter-spacing:-.05em;margin:0 0 20px}.svc-panel p{font-size:var(--body-copy-size);line-height:1.6;color:#ccc;margin:0 0 18px}
+.svc-panel ul{margin:0 0 22px;padding-left:20px;color:#ddd;line-height:1.7}.svc-panel li::marker{color:var(--brand-lime)}
+.svc-link{display:inline-flex;gap:12px;align-items:center;width:fit-content;color:var(--brand-lime);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px;line-height:1.35}
+.svc-capabilities{padding:clamp(70px,8vw,130px) 0;background:#000;color:#fff}
+.svc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:42px}
+.svc-card{min-height:260px;padding:clamp(24px,3vw,42px);border:1px solid #393939;border-radius:20px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;transition:background .3s,color .3s;background:#121212}
+.svc-card:hover,.svc-card:focus-within{background:var(--brand-lime);color:#000}.svc-card h3{font:400 clamp(26px,3vw,42px)/1.04 var(--brand-font);letter-spacing:-.05em;margin:0}.svc-card p{font-size:var(--body-copy-size);line-height:1.5;margin:0}.svc-card small{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.svc-process{padding:clamp(70px,8vw,130px) 0}.svc-steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.svc-steps li{border-top:2px solid #000;padding-top:22px}.svc-steps strong{font-weight:400;font-size:clamp(23px,2.5vw,36px);letter-spacing:-.04em}.svc-steps p{margin-top:13px!important}
+.svc-cta{padding:clamp(70px,8vw,130px) 0;text-align:center;background:#111;color:#fff;--dd-dot:var(--brand-lime)}.svc-cta h2{max-width:900px;margin:0 auto 28px}.svc-cta .svc-cta-btn{display:inline-flex;align-items:center;gap:30px;background:var(--brand-lime);border:1px solid var(--brand-lime);color:#000;padding:16px 26px;border-radius:60px;text-decoration:none;font-size:16px}.svc-cta .svc-cta-btn:hover{background:#fff;color:#000}
+@media(max-width:760px){.svc-intro .svc-copy,.svc-service-grid,.svc-cards{grid-template-columns:1fr}.svc-steps{grid-template-columns:1fr 1fr;gap:28px 18px}.svc-panel{min-height:0}.svc-card{min-height:190px}.svc-tabs button{padding:14px 4px}.svc-service-grid{margin-top:28px}}@media(max-width:370px){.svc-steps{grid-template-columns:1fr}}
+</style></head>
+<body class="at-about-hero"><header><a class="logo" href="index.html#home" aria-label="Decode Digital home"><img src="assets/mark.svg"
+                alt="Decode Digital"></a>
+        <div class="nav-right"><a class="talk" href="contact.html">LET’S TALK</a><button
+                id="menu-toggle" aria-expanded="false" aria-controls="menu">MENU <span>＋</span></button></div>
+    </header>
+    <nav id="menu" aria-label="Main navigation" hidden>
+        <div class="menu-drawer-top">
+            <button type="button" id="menu-close" aria-label="Close menu">MENU <span aria-hidden="true">×</span></button>
+            <a class="menu-talk" href="contact.html#enquiry">LET’S TALK</a>
+        </div>
+        <div class="menu-primary">
+            <a href="index.html#home">Home</a>
+            <a href="about.html">About</a>
+            <div class="menu-services">
+                <button type="button" id="menu-services-toggle" class="menu-services-toggle" aria-expanded="false" aria-controls="menu-services-list">
+                    Services <span aria-hidden="true">＋</span>
+                </button>
+                <div class="menu-services-list" id="menu-services-list" hidden>
+                    <a href="web-development.html">Web Development</a>
+                    <a href="#top" aria-current="page">Digital Marketing</a>
+                    <a href="automation-and-ai.html">Automation &amp; AI</a>
+                    <a href="website-care-and-amc.html">Website Care (AMC)</a>
+                    <a href="ipo-website-audits-revamp.html">IPO Website Audit &amp; Revamp</a>
+                </div>
+            </div>
+            <a href="index.html#portfolio">Work</a>
+            <a href="contact.html">Contact</a>
+            <a class="menu-story" href="about.html#story"><span aria-hidden="true">✦</span>THE DECODE DIGITAL STORY</a>
+        </div>
+        <div class="menu-contact">
+            <span class="menu-contact-label">BUSINESS ENQUIRY</span>
+            <div><span>E.</span><a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a></div>
+            <div><span>P.</span><a href="tel:+919833263344">+91 9833263344</a></div>
+        </div>
+        <div class="menu-social">
+            <span class="menu-contact-label">SOCIAL</span>
+            <div>
+                <a href="https://www.linkedin.com/company/decodedigitalagency/?originalSubdomain=in" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.facebook.com/decodedigitalcom/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.instagram.com/decode.digital/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+    </nav>
+<main><section class="inside-about" id="top" aria-labelledby="page-title"><canvas aria-hidden="true"></canvas><h1 id="page-title"><span>Digital</span> <em>Marketing</em></h1></section><section class="ab-light svc-intro" aria-labelledby="approach"><div class="ab-wrap"><p class="ab-label">Our approach</p><h2 id="approach">Visibility that compounds, not campaigns that expire.</h2><div class="svc-copy"><p>Marketing budgets get wasted when search, social and paid media are managed separately. We bring every channel together under one strategy and one shared content calendar.</p><p>Connected reporting means every campaign supports the next, building more consistent visibility over time.</p></div></div></section><section class="svc-services" id="services" aria-labelledby="service-heading"><div class="ab-wrap"><p class="ab-label">What we do</p><h2 id="service-heading">Digital Marketing services.</h2><div class="svc-service-grid"><div class="svc-tabs" role="tablist" aria-label="Service offerings"><button type="button" role="tab" id="tab-0" aria-controls="detail-0" aria-selected="true" tabindex="0">SEO <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-1" aria-controls="detail-1" aria-selected="false" tabindex="-1">GEO <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-2" aria-controls="detail-2" aria-selected="false" tabindex="-1">Social Media <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-3" aria-controls="detail-3" aria-selected="false" tabindex="-1">Paid Advertising <span aria-hidden="true">↗</span></button><button type="button" role="tab" id="tab-4" aria-controls="detail-4" aria-selected="false" tabindex="-1">Content <span aria-hidden="true">↗</span></button></div><div><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-0" aria-labelledby="tab-0"><h3>SEO</h3><p>Technical audits, on-page fixes, internal linking, keyword mapping and local search.</p><ul><li>Schema and Google Business Profile optimisation</li><li>Content strategy and digital PR</li><li>Monthly performance reporting</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-1" aria-labelledby="tab-1" hidden><h3>GEO</h3><p>Improve how your brand appears in AI-powered search and discovery.</p><ul><li>AI visibility audits across answer engines</li><li>Entity consistency and structured content</li><li>Authority signals and AI mention tracking</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-2" aria-labelledby="tab-2" hidden><h3>Social Media</h3><p>Create consistent, relevant content across the platforms your audience uses.</p><ul><li>Profile optimisation and content calendars</li><li>Reels, carousels and short-form video</li><li>Community and founder-led content</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-3" aria-labelledby="tab-3" hidden><h3>Paid Advertising</h3><p>Connect campaigns to clear business objectives and measurable conversions.</p><ul><li>Google, Meta and LinkedIn campaigns</li><li>Remarketing and funnel optimisation</li><li>GA4, GTM and conversion tracking</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article><article class="svc-panel" role="tabpanel" tabindex="0" id="detail-4" aria-labelledby="tab-4" hidden><h3>Content</h3><p>Develop useful copy around customer needs and business goals.</p><ul><li>Website, landing page and product copy</li><li>Blogs, thought leadership and case studies</li><li>Email and newsletter content</li></ul><a class="svc-link" href="#proposal">Discuss this service ↗</a></article></div></div></div></section><section class="svc-capabilities" aria-labelledby="capabilities"><div class="ab-wrap"><p class="ab-label">How we work</p><h2 id="capabilities">Built around your business.</h2><div class="svc-cards"><article class="svc-card"><small>Search &amp; visibility</small><h3>Built to be found.</h3><p>SEO, GEO, audience intent and authority signals.</p></article><article class="svc-card"><small>Content &amp; social</small><h3>Built to stay relevant.</h3><p>Content planning, creative, community and advocacy.</p></article><article class="svc-card"><small>Paid &amp; performance</small><h3>Built to convert.</h3><p>Campaign management, tracking and continuous optimisation.</p></article></div></div></section><section class="ab-light svc-process" aria-labelledby="process-title"><div class="ab-wrap"><p class="ab-label">Our process</p><h2 id="process-title">From discovery to delivery.</h2><ol class="svc-steps"><li><strong>Audit</strong><p>Review channels, tracking, audience and existing content.</p></li><li><strong>Plan</strong><p>Agree growth goals, priorities and a connected content calendar.</p></li><li><strong>Launch</strong><p>Execute across search, social, paid media and content.</p></li><li><strong>Optimise</strong><p>Review performance and improve campaigns through regular reporting.</p></li></ol></div></section><section class="svc-cta" id="proposal" aria-labelledby="proposal-title"><div class="ab-wrap"><h2 id="proposal-title">Request a growth plan.</h2><a class="svc-cta-btn" href="https://wa.me/919833263344?text=Hi%20Decode%20Digital%2C%20I%20would%20like%20a%20digital%20marketing%20growth%20plan." target="_blank" rel="noopener noreferrer">Let’s talk <span aria-hidden="true">↗</span></a></div></section><footer class="dx-why-reveal dd-footer" id="contact" aria-labelledby="dd-footer-title">
+   <div class="dd-footer-top">
+    <div class="dd-footer-intro">
+     <p class="dd-footer-eyebrow">DECODE DIGITAL</p>
+     <h2 class="dd-footer-title" id="dd-footer-title">Helping<br>businesses<br>scale &amp; grow.</h2>
+     <nav class="dd-footer-socials" aria-label="Social links">
+      <a href="https://www.linkedin.com/company/decodedigitalagency/?originalSubdomain=in" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="3"/><path d="M6.5 8.5v5M6.5 6.25v.01M10 13.5v-5M10 10.5c0-2.6 3.5-2.6 3.5 0v3"/></svg></a>
+      <a href="https://api.whatsapp.com/send/?phone=919833263344&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.7 9.6a6.7 6.7 0 0 1-9.9 5.9L3 16.5l1-3.5a6.7 6.7 0 1 1 12.7-3.4Z"/><path d="M7.2 7.1c.3-.6.7-.5 1-.2l.8 1.4c.2.3 0 .6-.3.9l-.4.4c.5 1 1.3 1.8 2.4 2.3l.4-.5c.2-.3.5-.4.8-.2l1.3.7c.4.2.5.6.2 1-.4.6-1.1.8-1.8.6-2.2-.7-4.3-2.7-4.8-4.8-.2-.6 0-1.2.4-1.6Z"/></svg></a>
+      <a href="https://www.facebook.com/decodedigitalcom/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11.5 17v-6h2l.3-2.4h-2.3V7.1c0-.7.2-1.2 1.2-1.2H14V3.8c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.6H7v2.4h1.9v6"/></svg></a>
+      <a href="https://www.instagram.com/decode.digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="4"/><circle cx="10" cy="10" r="3.3"/><circle cx="14.7" cy="5.6" r=".7" class="dd-footer-icon-dot"/></svg></a>
+     </nav>
+    </div>
+    <nav class="dd-footer-quicklinks" aria-label="Quick links">
+     <h3>Quick links</h3>
+     <div class="dd-footer-pills">
+      <div class="dd-footer-pill-row dd-footer-main-links">
+       <a href="index.html#home">Home</a>
+       <a href="about.html">About</a>
+       <a href="index.html#portfolio">Our Work</a>
+       <a href="contact.html">Contact</a>
+      </div>
+      <div class="dd-footer-pill-row dd-footer-service-links">
+       <a href="web-development.html">Web Development</a>
+       <a href="digital-marketing.html">Digital Marketing</a>
+       <a href="automation-and-ai.html">Automation &amp; AI</a>
+       <a href="website-care-and-amc.html">Website Care (AMC)</a>
+       <a href="ipo-website-audits-revamp.html">IPO Audits &amp; Revamp</a>
+      </div>
+     </div>
+    </nav>
+    <div class="dd-footer-contact">
+     <h3>Contact</h3>
+     <a href="mailto:hello@decodedigital.com">hello@decodedigital.com</a>
+     <a href="tel:+919833263344">+91 9833263344</a>
+    </div>
+   </div>
+   <a class="dd-footer-wordmark" href="index.html#home" aria-label="Decode Digital home">
+    <span class="dd-footer-wordmark-track" aria-hidden="true">
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+     <span class="dd-footer-wordmark-unit"><span>DEC</span><span class="dd-footer-wordmark-o"><img src="assets/mark.svg" alt=""></span><span>DE</span><span class="dd-footer-wordmark-digital">DIGITAL</span></span>
+    </span>
+   </a>
+   <div class="dd-footer-bottom">
+    <span>© DECODE DIGITAL · SINCE 2018</span>
+    <a href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+   </div>
+  </footer></main>
+<script>(() => {
+  const find = selector => document.querySelector(selector);
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const menu = find('#menu'), toggle = find('#menu-toggle'), close = find('#menu-close');
+  const services = find('#menu-services-toggle'), list = find('#menu-services-list');
+  function showServices(open) {
+    services.setAttribute('aria-expanded', String(open));
+    list.hidden = !open;
+  }
+  function showMenu(open) {
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('menu-open', open);
+    if (open) close.focus();
+    else showServices(false);
+  }
+  toggle.onclick = () => showMenu(menu.hidden);
+  services.onclick = () => showServices(list.hidden);
+  close.onclick = () => { showMenu(false); toggle.focus(); };
+  menu.addEventListener('click', e => { if (e.target.closest('a')) showMenu(false); });
+  document.addEventListener('pointerdown', e => {
+    if (!menu.hidden && !menu.contains(e.target) && !toggle.contains(e.target)) showMenu(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (menu.hidden) return;
+    if (e.key === 'Escape') close.click();
+    if (e.key === 'Tab') {
+      const last = menu.querySelector('.menu-social a:last-child');
+      if (e.shiftKey && document.activeElement === close) { e.preventDefault(); last.focus(); }
+      if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); close.focus(); }
+    }
+  });
+
+
+const tabs=[...document.querySelectorAll('.svc-tabs [role=tab]')];function selectTab(i,focus){tabs.forEach((tab,j)=>{tab.setAttribute('aria-selected',String(i===j));tab.tabIndex=i===j?0:-1;document.getElementById(tab.getAttribute('aria-controls')).hidden=i!==j;});if(focus)tabs[i].focus();}
+tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectTab(i,false));tab.addEventListener('keydown',e=>{let n=i;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();selectTab(n,true);});});
+function headerTone(){document.body.classList.toggle('white-services',[...document.querySelectorAll('.ab-light')].some(el=>{const r=el.getBoundingClientRect();return r.top<=44&&r.bottom>44;}));}
+addEventListener('scroll',headerTone,{passive:true});addEventListener('resize',headerTone);headerTone();
+})();</script>
+</body></html>
